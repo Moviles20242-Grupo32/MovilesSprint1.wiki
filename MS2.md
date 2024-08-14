@@ -111,15 +111,321 @@ a) Interview 1    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
                   [Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview1.m4a)   
 a) Interview 2    [Summary]()
                   [Original]()
-c) Interview 3    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview3-Summary.m4a)   
+c) Interview 3    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview3-Summary.m4a)     
                   [Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview3.m4a)
 d) Interview 4    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview4-Summary.m4a)   
-                  [Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview4.m4a)   
-e) Interview 5    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview5-Summary.m4a)   
+                  [Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview4.m4a)
+e) Interview 5    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview5-Summary.m4a)     
                   [Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview5.m4a)
 f) Interview 6    [Summary]()
                   [Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview6.m4a)   
 
 
+ 
+
+# **4. Identify insights** 
+
+**a) Interview 1**
+
+> Situation 1: Generation of a product 
+
+> What: A product is being prepared by a restaurant  
+
+> How: Through demand estimation, restaurants decide upon the quantity that they are going to produce of a product. This considers the weekday, the month, the hours, special events and location of the restaurant.  
+
+> Why: Without a demand estimations, there are 2 situations that can happen. Firstly, the restaurant could generate a lot of surpluses of a specific product, which translated into economic loss. On the other hand, if not enough quantity of a product is generated, there is a loss of possible income, and the brand image and customer satisfaction can be affected. 
+
+> Who: Restaurants preparing products 
+
+> Situation 2: Surplus disposal 
+
+> What: A product surplus is being disposed 
+
+> How: Restaurants keep track of when a product is produced and according to its specifications, they know for how many hours or days it can be consumed. Therefore, when that time expires, they dispose of the product. 
+
+> Why: Products have a lifetime, after a certain amount of time they must be disposed either for sanitary reasons or for quality reasons. Sanitary reasons are usually tied with regulations. Quality depends on at which stage the restaurant still considers a product can be consumed without raising enough quality concerns in the customer. 
+
+> Who: Restaurants that need to dispose products 
+
+> Situation 3: Economic resources waste 
+
+> What: A dead cost is generated from surplus products being disposed  
+
+> How: When a product is disposed of, no income is coming from it, so every cost related to it is not generating profit and therefore is a dead cost. 
+
+> Why: In the generation of a product, many costs are associated. For example, raw materials and labor. Those costs should be covered by the selling of the product. 
+
+> Who: Restaurants that lose money out of products disposal 
+
+> Situation 4: Food waste generation 
+
+> What: Food waste in Colombia is generated every day 
+
+> How: The waste comes from restaurants, supermarkets and companies that produce food. Approximately 9.6 million tons of food are wasted in Colombia each year. 
+
+> Why: In restaurants this happens due to surplus production or expired inputs, in supermarkets expired or damaged food and in factories because of expired inputs or mistakes in the value chain that make the product not able to reach quality standards. 
+
+> Who: Restaurants that generate food waste 
+
+ 
+
+**Interview 2** 
+
+> i. Situation 1: The Environmental Impact of Textile Waste 
+
+> What: The environmental consequences of textile waste are becoming more severe. 
+
+> How : The accumulation of non-biodegradable textiles in landfills contributes to soil and water contamination, and the decomposition process releases harmful greenhouse gases. 
+
+> Why: The fast fashion industry’s emphasis on constant consumption and the disposal of barely worn clothes exacerbate this issue. A lack of sustainable practices and widespread awareness compounds the problem. 
+
+> Who: The fashion industry and consumers. 
+
+>  
+
+> ii. Situation 2: Clothing Disposal in Landfills 
+
+> What: Clothes are being thrown away and end up in landfills. 
+
+> How : After being worn out or going out of fashion, individuals dispose of their clothes in regular trash, leading to them being sent to landfills where they contribute to environmental pollution. 
+
+> Why: Lack of awareness or convenience in finding alternative methods of disposal, such as donation or recycling, leads to this situation.  
+
+> Who: Consumers who are unaware of or indifferent to alternative disposal methods. 
+
+>  
+
+> iii. Situation 3: Charities Receiving Clothing Donations 
+
+> What: Charities receive donations of clothing from the public. 
+
+> How : : The charities sort and clean the donated clothes, ensuring they are in good condition before passing them on to beneficiaries or selling them in thrift stores. 
+
+> Why: They aim to redistribute these items to people in need or sell them to fund other charitable activities. 
+
+> Who: Donders, charity workers and volunteers who manage the donation process, beneficiaries who receive the clothes. 
+
+>  
+
+> iv. Situation 4: Barriers to Clothing Donation 
+
+> What: Many people face barriers when trying to donate clothes in good condition. 
+
+> How : Potential donors may feel discouraged by these barriers and opt to throw away clothes instead. 
+
+> Why: Common obstacles include a lack of information about donation centers, inconvenient donation processes, and misconceptions about the value of donated items. 
+
+> Who: Potential donors who are unsure of where or how to donate and charities that struggle to communicate their needs. 
+
+>  
+
+> v. Situation 5: Technology Facilitating Clothing Donations 
+
+> What: Technology could be used to connect people who want to donate clothes with organizations that can reuse or recycle them. 
+
+> How: Platforms and apps allow users to easily find nearby donation centers, schedule pickups, or learn about charities in need of specific items. 
+
+> Why: Simplifying the donation process and providing accessible information can encourage more people to donate instead of discarding clothes 
+
+> Who: Companies developing these solutions, users who want to donate clothes, and the charities that benefit from increased donations. 
+
+ 
+**Interview 3** 
+
+> i. Situation 1: Attracting new customers 
+
+> What: A new restaurant is trying to attract new customers  
+
+> How: Doing promotional offers and engaging with students through social media 
+
+> Why: They want to have a solid base of clients to increase their sales and being able to cover their costs 
+
+> Who: New restaurants around the university 
+
+>  
+
+> ii. Situation 2: Students try new restaurants 
+
+> What: Students go to try a new restaurant 
+
+> How: They heard it from some friends who recommended it to them 
+
+> Why: They want to have new experiences and try new things 
+
+> Who: University students who wants to experience new restaurants 
+
+>  
+
+> iii. Situation 3: Restaurants tracking customers opinions 
+
+> What: Restaurants ask the customers their opinion and suggestions 
+
+> How: By asking the customers who attended the restaurant to fill out a form 
+
+> Why: They want to know what they can improve and how to do it 
+
+> Who: Restaurants close to the university who want to improve their quality and service 
+
+>  
+
+> iv. Situation 4: Student give their opinion from a new restaurant 
+
+> What: A student enjoyed their meal and the service from a new restaurant that opened near the university and give their opinion 
+
+> How: By telling their friends about the new restaurant and the food 
+
+> Why: The student wants to help the restaurant to increase their customers. 
+
+> Who: The student who attended the restaurant 
+
+ 
+
+**Interview 4** 
+
+> i. Situation 1: Looking for a new place to eat at or near the university campus through word of mouth 
+
+> What: Looking for a new place to eat at or near the university campus. A small group of students is standing outside one of the campus buildings, at lunchtime, debating where to eat lunch near campus. 
+
+> How: Through word of mouth, by asking friends. They look undecided and quite bored by the task; it seems to be a recurring problem. 
+
+> Why: To discover hidden gems, popular spots, or places with good reviews that might not be widely advertised. 
+
+> Who: A group of young university students, both men and women, probably between 18-24 years old. 
+
+>  
+
+> ii. Situation 2: Looking for a new place to eat at or near the university campus through Instagram profiles like restaurandes 
+
+> What: Looking for a new place to eat at or near the university campus. A small group of students is standing outside one of the campuse buildings, at lunchtime, debating where to eat lunch near campus. 
+
+> How: Through looking at Instagram profiles like restaurandes in search of ideas for what to eat and where to go. They look undecided and quite bored by the task; it seems to be a recurring problem. 
+
+> Why: To discover hidden gems, popular spots, or places with good reviews that might not be widely advertised. 
+
+> Who: A group of young university students, both men and women, probably between 18-24 years old. 
+
+>  
+
+> iii. Situation 3: Trying a new restaurant and it didn't go well 
+
+> What: Trying a new restaurant in situ. A small group of students is silently finishing their meal in a restaurant they hadn’t tried before. Their faces are not expressive, the place looks dirty and overall, not very well maintained. 
+
+> How: By visiting the restaurant and experiencing its food, service, and atmosphere. They all look evidently unhappy with the overall quality of the restaurant. 
+
+> Why: To explore new dining options or to diversify their culinary experiences, but unfortunately, it didn’t meet expectations, leading to disappointment. 
+
+> Who: A group of young university students, both men and women, probably between 18-24 years old. 
+
+>  
+
+> iv. Situation 4: Trying a new restaurant and it did go well 
+
+> What: Trying a new restaurant in situ. A small group of students is finishing their meal in a restaurant they hadn’t tried before. Their faces express satisfaction with the food and the overall quality of the restaurant. They are all laughing. 
+
+> How: By visiting the restaurant and experiencing its food, service, and atmosphere. They all look evidently happy with the overall quality of the restaurant. 
+
+> Why: To explore new dining options or to diversify their culinary experiences, fortunately, it did meet expectations, leading to the discovery of a previously hidden gem. 
+
+> Who: A group of young university students, both men and women, probably between 18-24 years old. 
+
+ 
+
+**Interview 5** 
+
+> i. Situation 1: People are trying to donate some of their clothes 
+
+> What: A family is putting in the trash some old clothes they don't use anymore 
+
+> How: They look guilty because the clothes are in good condition, but they don't want to keep them because they never use them. 
+
+> Why: Because they didn't find a good alternative, but they wish the clothes somehow could be reused. 
+
+> Who: Families with clothes to spare. 
+
+>  
+
+> ii. Situation 2 People are donating their old clothes to a charity 
+
+> What: A family is giving their old clothes to a charity  
+
+> How: They look happy, and their expressions reveal satisfaction because of the donation they are making. 
+
+> Why: Because they did a good deed and helped people in need, and they gave a new purpose for the clothes they were no longer using instead of trashing them. 
+
+> Who: Families with clothes to spare. 
+
+>  
+
+> iii. Situation 3 People’s clothes get rejected by charity 
+
+> What: A family is at a church trying to donate some clothes they don't use any more, but the church rejects the clothes.  
+
+> How: They look frustrated and annoyed because the people in the church don't want to receive the clothes they want to donate. 
+
+> Why: The clothes are not sorted and some of them have some small stains and are not in perfect condition. And some of the clothes are for grown adults and they say they only receive children's clothes. 
+
+> Who: Families that have clothes to spare. 
+
+>  
+
+> iv. Situation 4 People are trying to look for information to donate their clothes  
+
+> What: A family is looking for information about a place where they can donate some spare clothes, they don't use anymore but are in good condition. Some of them are looking online and the others are asking other people they know. 
+
+> How: they look confused and overwhelmed because every web site says something different and there is not that much information. 
+
+> Why: There's not a centralized place where they can find all the info they need, and some places just recive an specific type of clothes. 
+
+> Who: A family that has clothes to spare. 
+
+ 
+
+**Interview 6** 
+
+> i. Situation 1: University students don’t have visibility about the locations where they can take reusable materials 
+
+> What: Students are unaware of where to dispose of recyclable and reusable materials on campus, leading to confusion and improper disposal of waste. 
+
+> How: The lack of clear information causes students to feel overwhelmed and uncertain about how to manage their recyclable materials. This often results in improper disposal or accumulation of waste. Providing a straightforward, accessible guide to recycling locations and processes would help reduce this confusion and streamline the recycling experience. 
+
+> Why: Improving visibility and accessibility for recycling supports better waste management and sustainability practices. It offers students a clear and convenient way to dispose of materials, thereby fostering more responsible environmental behavior. 
+
+> Who: Students gain from easier access to recycling options and resources for their projects, while the university benefits from enhanced waste management and sustainability outcomes. 
+
+>  
+
+> ii. Situation 2: A student wants to donate some materials at a reusable location 
+
+> What: Students have the intention to donate materials but struggle to find suitable locations or face challenges in the donation process. 
+
+> How: The student feels a sense of satisfaction and purpose when they can easily locate a donation spot. Knowing their materials are being reused rather than discarded positively impacts their motivation to contribute. 
+
+> Why: Providing accessible information about donation locations helps students participate in sustainability efforts, reduces waste, and supports their desire to make a positive impact. 
+
+> Who: Students benefit by having an easy way to donate items, while the university benefits from increased engagement in sustainability and reduced waste. 
+
+>  
+
+> iii. Situation 3: Stationery and similar businesses are significant producers of scrap materials 
+
+> What: Stationery stores and similar businesses generate a considerable amount of scrap materials, which often goes to waste. This waste contributes to environmental issues and reduces the potential for resource recovery. 
+
+> How: These businesses may struggle with managing and disposing of scrap materials effectively. They might not have efficient systems in place for recycling or reusing these materials, leading to unnecessary waste and missed opportunities for resource recovery. 
+
+> Why: Implementing effective recycling and reuse systems for scrap materials can help reduce waste and support sustainability goals. By managing scrap materials properly, businesses can contribute to environmental protection and potentially save on disposal costs. 
+
+> Who: Businesses benefit from reduced waste management costs and enhanced corporate sustainability. The community benefits from decreased environmental impact and increased availability of recycled resources. 
+
+>  
+
+> iv. Situation 4: Not all businesses are willing to collaborate on a recycling and reusable culture 
+
+> What: Some businesses are reluctant to participate in recycling and reuse initiatives. This resistance can hinder the establishment of a robust recycling culture and limit the effectiveness of sustainability programs. 
+
+> How: Businesses may feel that participating in recycling and reuse programs involves too much effort or cost without immediate benefits. They may also be concerned about the logistics and potential impact on their operations. 
+
+> Why: Overcoming reluctance and engaging more businesses in recycling efforts is crucial for creating a comprehensive and effective recycling culture. Addressing concerns and demonstrating the long-term benefits can lead to broader participation and improved sustainability outcomes. 
+
+> Who: Businesses gain from participating by enhancing their corporate social responsibility and potentially reducing waste management costs. The community benefits from a more widespread recycling culture and reduced environmental impact. 
 
 
