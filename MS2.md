@@ -109,14 +109,19 @@ f) Interview 6- Recyclable and reusable materials at the university
 
 a) Interview 1    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview1-Summary.m4a)
                   [Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview1.m4a)   
-a) Interview 2    [Summary]()
+
+b) Interview 2    [Summary]()
                   [Original]()
+
 c) Interview 3    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview3-Summary.m4a)     
                   [Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview3.m4a)
+
 d) Interview 4    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview4-Summary.m4a)   
                   [Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview4.m4a)
+
 e) Interview 5    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview5-Summary.m4a)     
                   [Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview5.m4a)
+
 f) Interview 6    [Summary]()
                   [Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview6.m4a)   
 
