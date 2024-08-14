@@ -118,7 +118,7 @@ d) Interview 4    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 
 e) Interview 5    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview5-Summary.m4a) [Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview5.m4a)
 
-f) Interview 6    [Summary]()[Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview6.m4a)   
+f) Interview 6    [Summary]() [Original](https://github.com/DanielaUribe2001/MovilesApp/blob/main/MS2/Interview6.m4a)   
 
 
  
