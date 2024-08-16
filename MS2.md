@@ -429,3 +429,16 @@ f) Interview 6    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 > Who: Businesses gain from participating by enhancing their corporate social responsibility and potentially reducing waste management costs. The community benefits from a more widespread recycling culture and reduced environmental impact. 
 
 
+**# 6. Brainstorming process prototype** 
+
+ 
+
+  6.1 Identify opportunities:   
+
+> a) Food Waste in Bogota:  Opportunities exist to significantly reduce food waste in Bogotá by focusing on optimizing food management and distribution practices. There is a chance to transform how restaurants predict and manage food production, which can lead to more efficient use of resources and less surplus waste. By improving how food freshness and quality are monitored, we can further enhance the sustainability of food operations. Additionally, there is potential to create a more effective system for redistributing excess food and connecting it with those in need. Exploring innovative ways to market and utilize unsold food can also contribute to a more sustainable food ecosystem. These opportunities collectively offer a path towards a more responsible and efficient approach to food waste management. 
+
+> b) University gastronomic offer: Opportunities can be identified from insights and feedback regarding the university's dining options. This includes developing systems that inform students about different dining options, highlight healthy and sustainable food choices, and provide clear information on where to find various eateries and their offerings. By improving awareness and accessibility, the students can be enhancing to the overall dining experience and encourage to explore and enjoy the full range of gastronomic options available. 
+
+> c) Clothes in Bogota: Opportunities can be identified from insights and interviews related to clothing management. One key opportunity is to enhance initiatives that educate the public on sustainable clothing practices. This includes creating campaigns to inform people about how to properly donate or recycle clothing and where to find donation centers. As well, as integrate facilities that helps on the donation clothe process. 
+
+> d) Recyclable and reusable materials at the university:  The derivatives opportunities from the insights and interviews on the problem of reusing academic materials can be focused on the lack of knowledge of the students. The key opportunity is to enhance campaigns, tools and activities that educate students on recycling and reusing practices. These campaigns should provide clear information on how to properly dispose of or donate academic materials, where to leave them, and effective ways to repurpose items. By improving awareness and providing practical guidance, the university can foster better recycling habits and support a more sustainable campus environment. 
