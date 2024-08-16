@@ -511,25 +511,54 @@ f) Interview 6    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 
 > Development of a University Reuse Resources: Implement a platform that facilitates the exchange and tracking of reusable academic resources among students and allows businesses to contribute their surplus materials as academic resources. 
 
-Converge:
+> Converge:
 
-<img width="763" alt="Captura de pantalla 2024-08-16 a la(s) 10 41 38 a  m" src="https://github.com/user-attachments/assets/e43f0202-4081-462b-9f87-fcd651db3375">
+<img width="350" alt="Captura de pantalla 2024-08-16 a la(s) 10 41 38 a  m" src="https://github.com/user-attachments/assets/e43f0202-4081-462b-9f87-fcd651db3375">
 
-<img width="769" alt="Captura de pantalla 2024-08-16 a la(s) 10 41 45 a  m" src="https://github.com/user-attachments/assets/ec6c79dc-7d53-437d-adf3-1a26a8c0bae8">
+<img width="350" alt="Captura de pantalla 2024-08-16 a la(s) 10 41 45 a  m" src="https://github.com/user-attachments/assets/ec6c79dc-7d53-437d-adf3-1a26a8c0bae8">
 
-<img width="774" alt="Captura de pantalla 2024-08-16 a la(s) 10 41 52 a  m" src="https://github.com/user-attachments/assets/6d39284c-2700-4c53-ae9a-6a3ebe80bdbd">
+<img width="350" alt="Captura de pantalla 2024-08-16 a la(s) 10 41 52 a  m" src="https://github.com/user-attachments/assets/6d39284c-2700-4c53-ae9a-6a3ebe80bdbd">
 
-<img width="658" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 05 a  m" src="https://github.com/user-attachments/assets/5aec9e1d-2cbc-4db8-8fed-c8d8b9fd0150">
+<img width="350" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 05 a  m" src="https://github.com/user-attachments/assets/5aec9e1d-2cbc-4db8-8fed-c8d8b9fd0150">
 
-<img width="423" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 13 a  m" src="https://github.com/user-attachments/assets/6e81627a-0aa7-4b75-91ee-130e622980ef">
+<img width="350" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 13 a  m" src="https://github.com/user-attachments/assets/6e81627a-0aa7-4b75-91ee-130e622980ef">
 
-<img width="467" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 22 a  m" src="https://github.com/user-attachments/assets/43e6a15d-975e-436a-a05b-f2596fb728ad">
+<img width="350" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 22 a  m" src="https://github.com/user-attachments/assets/43e6a15d-975e-436a-a05b-f2596fb728ad">
 
-<img width="429" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 29 a  m" src="https://github.com/user-attachments/assets/72e378f2-b2c9-47ce-9822-17e62c173704">
+<img width="350" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 29 a  m" src="https://github.com/user-attachments/assets/72e378f2-b2c9-47ce-9822-17e62c173704">
 
-<img width="195" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 35 a  m" src="https://github.com/user-attachments/assets/31b10baa-6b23-4ffd-be17-51105aad1e36">
+<img width="350" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 35 a  m" src="https://github.com/user-attachments/assets/31b10baa-6b23-4ffd-be17-51105aad1e36">
+
+> As a group we decided on focusing on the food waste problem in Bogotá because we think it's the most interesting one, so from the brainstorming we converge the ideas into these 4 solutions:  
+
+> Demand Estimation Optimization: Develop advanced prediction and data analysis tools to improve demand estimation in restaurants.  
+
+> Product Monitoring Systems: Create systems to monitor the freshness and quality of products in real time. 
+
+> Food Redistribution Programs: Implement programs to redistribute surplus food to charitable organizations or food banks.  
+
+> Demand-Surplus Food Redistribution Platform: Implement a digital platform where food that did not have demand during the predetermined selling hours can be marketed. 
+
+> Now from the solutions we came up with we sorted into the following categories:  
+
+> The rational choice: Food Redistribution Programs 
+
+> The most likely to delight: Demand Estimation Optimization 
+
+> The darling: Demand-Surplus Food Redistribution Platform 
+
+> The long shot: Product Monitoring Systems 
+
+ 
+
+6.3 Final prototype idea: 
+
+> We decided that the solution to the problem could be directly an app. Therefore, we decided that building a high-fidelity prototype with the main features could be a great idea to decipher if the main features would target the main issues of the problem. 
+
+> We started brainstorming and decided that the main features for the user (as a client, not the restaurant), would be to: see the variety of restaurants offering mystery boxes containing food waste, select the box, pay for the box and select a pickup point. 
 
 
+# **7. Video**
 
 
 
