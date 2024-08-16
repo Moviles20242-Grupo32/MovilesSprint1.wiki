@@ -431,10 +431,10 @@ f) Interview 6    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 
 # **5. Journey maps**
 
-<img width="462" alt="Captura de pantalla 2024-08-16 a la(s) 4 38 47 p  m" src="https://github.com/user-attachments/assets/def00d67-6614-43fa-bd4f-736a47104d21">
+<img width="650" alt="Captura de pantalla 2024-08-16 a la(s) 4 38 47 p  m" src="https://github.com/user-attachments/assets/def00d67-6614-43fa-bd4f-736a47104d21">
 
 
-<img width="673" alt="Captura de pantalla 2024-08-16 a la(s) 4 39 03 p  m" src="https://github.com/user-attachments/assets/4a4e2a8f-1c7c-4400-9406-f676aa56bb7e">
+<img width="650" alt="Captura de pantalla 2024-08-16 a la(s) 4 39 03 p  m" src="https://github.com/user-attachments/assets/4a4e2a8f-1c7c-4400-9406-f676aa56bb7e">
 
 
 # **6. Brainstorming process prototype**
