@@ -429,7 +429,7 @@ f) Interview 6    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 > Who: Businesses gain from participating by enhancing their corporate social responsibility and potentially reducing waste management costs. The community benefits from a more widespread recycling culture and reduced environmental impact. 
 
 
-**# 6. Brainstorming process prototype** 
+# **6. Brainstorming process prototype**
 
  
 
@@ -442,3 +442,95 @@ f) Interview 6    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 > c) Clothes in Bogota: Opportunities can be identified from insights and interviews related to clothing management. One key opportunity is to enhance initiatives that educate the public on sustainable clothing practices. This includes creating campaigns to inform people about how to properly donate or recycle clothing and where to find donation centers. As well, as integrate facilities that helps on the donation clothe process. 
 
 > d) Recyclable and reusable materials at the university:  The derivatives opportunities from the insights and interviews on the problem of reusing academic materials can be focused on the lack of knowledge of the students. The key opportunity is to enhance campaigns, tools and activities that educate students on recycling and reusing practices. These campaigns should provide clear information on how to properly dispose of or donate academic materials, where to leave them, and effective ways to repurpose items. By improving awareness and providing practical guidance, the university can foster better recycling habits and support a more sustainable campus environment. 
+
+
+
+6.2 Generate novel solutions: 
+
+> Diverge: 
+
+> a) Food Waste in Bogota: 
+
+> Advanced Prediction: Improve accuracy of demand forecasts 
+
+> Data Integration and Analysis Tools: Combine and analyze data from various sources to understand demand patterns better. 
+
+> Optimization Strategies for Resource Allocation: Optimize staff and inventory management based on demand predictions. 
+
+> Demand Estimation Optimization: Develop advanced prediction and data analysis tools to improve demand estimation in restaurants. 
+
+> Real-Time Freshness Monitoring: Develop systems to track the freshness of products continuously. 
+
+> Quality Assessment Tools: Implement tools to evaluate and report on product quality in real time 
+
+> Alert and Reporting System: Create alerts and reports for when product freshness or quality issues are detected. 
+
+> Product Monitoring Systems: Create systems to monitor the freshness and quality of products in real time. 
+
+> Surplus Food Identification: Develop systems to identify and track surplus food in real time. 
+
+> Partnerships with Charitable Organizations: Establish and manage partnerships with food banks and charities for redistribution. 
+
+> Logistics and Distribution Planning: Create efficient logistics and distribution plans to deliver surplus food to partner organizations. 
+
+> Food Redistribution Programs: Implement programs to redistribute surplus food to charitable organizations or food banks. 
+
+> Digital Marketplace Development: Create an online platform to list and market surplus food that didn't sell during predetermined hours. 
+
+> Automated Surplus Listing: Allow the platform to upload inventory to list and track unsold food. 
+
+> Demand-Surplus Food Redistribution Platform: Implement a digital platform where food that did not have demand during the predetermined selling hours can be marketed. 
+
+> Repurpose of the food: Take the food waste and through chemical methods transform it into biofertilizers for some plants.  
+
+> Reuse the food: Take the food and mix it with animal food to give it to animal farms such as pigs and chickens.  
+
+> b) University gastronomic offer: 
+
+> Development of a Campus Dining Recommendations App: Create a mobile app specifically designed for university students to discover dining options near the campus. 
+
+> Enhanced Restaurant Discovery Through Social Media Integration: Develop a platform or feature that integrates with Instagram and other social media to showcase restaurant recommendations and reviews. 
+
+>  
+
+> Feedback and Quality Assurance System for New Restaurants: Implement a system where new restaurants near campus can receive and respond to student feedback in real time. 
+
+> c) Clothes in Bogota: 
+
+> Development of a User-Friendly Donation Platform: Create a digital platform or mobile app that streamlines the process of donating clothes by connecting individuals with local donation centers and charities. 
+
+> Awareness Campaigns: Launch social media campaigns to raise awareness about the environmental impact of textile waste and promote sustainable practices on creative videos and posts. 
+
+> Enhanced Donation Experience for Charities: Develop tools and systems that help charities manage and process clothing donations more efficiently. 
+
+> d) Recyclable and reusable materials at the university: 
+
+> Development of a Campus Recycling and Donation Map: Create an interactive digital map or app that provides students with real-time information on recycling and donation locations across campus. 
+
+> Launch a Business Engagement and Incentive Program: Implement a program designed to engage and incentivize businesses to participate in recycling and reuse initiatives.  
+
+> Development of a University Reuse Resources: Implement a platform that facilitates the exchange and tracking of reusable academic resources among students and allows businesses to contribute their surplus materials as academic resources. 
+
+Converge:
+
+<img width="763" alt="Captura de pantalla 2024-08-16 a la(s) 10 41 38 a  m" src="https://github.com/user-attachments/assets/e43f0202-4081-462b-9f87-fcd651db3375">
+
+<img width="769" alt="Captura de pantalla 2024-08-16 a la(s) 10 41 45 a  m" src="https://github.com/user-attachments/assets/ec6c79dc-7d53-437d-adf3-1a26a8c0bae8">
+
+<img width="774" alt="Captura de pantalla 2024-08-16 a la(s) 10 41 52 a  m" src="https://github.com/user-attachments/assets/6d39284c-2700-4c53-ae9a-6a3ebe80bdbd">
+
+<img width="658" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 05 a  m" src="https://github.com/user-attachments/assets/5aec9e1d-2cbc-4db8-8fed-c8d8b9fd0150">
+
+<img width="423" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 13 a  m" src="https://github.com/user-attachments/assets/6e81627a-0aa7-4b75-91ee-130e622980ef">
+
+<img width="467" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 22 a  m" src="https://github.com/user-attachments/assets/43e6a15d-975e-436a-a05b-f2596fb728ad">
+
+<img width="429" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 29 a  m" src="https://github.com/user-attachments/assets/72e378f2-b2c9-47ce-9822-17e62c173704">
+
+<img width="195" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 35 a  m" src="https://github.com/user-attachments/assets/31b10baa-6b23-4ffd-be17-51105aad1e36">
+
+
+
+
+
+
