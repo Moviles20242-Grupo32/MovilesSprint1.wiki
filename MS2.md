@@ -560,6 +560,7 @@ f) Interview 6    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 
 # **7. Video**
 
+https://github.com/user-attachments/assets/dd748a4a-f479-4a78-abd6-caf665544516
 
 
 
