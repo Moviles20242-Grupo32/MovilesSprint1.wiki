@@ -455,71 +455,73 @@ f) Interview 6    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 
 6.2 Generate novel solutions: 
 
-> **Diverge:** For this process we did a brain storm of several ideas to solve the 4 problems, below is the summary of what we came up with.
+> **Diverge:** 
+
+> For this process we did a brain storm of several ideas to solve the 4 problems, below is the summary of what we came up with.
 
 > a) Food Waste in Bogota: 
 
-> Advanced Prediction: Improve accuracy of demand forecasts 
+> * Advanced Prediction: Improve accuracy of demand forecasts 
 
-> Data Integration and Analysis Tools: Combine and analyze data from various sources to understand demand patterns better. 
+> * Data Integration and Analysis Tools: Combine and analyze data from various sources to understand demand patterns better. 
 
-> Optimization Strategies for Resource Allocation: Optimize staff and inventory management based on demand predictions. 
+> * Optimization Strategies for Resource Allocation: Optimize staff and inventory management based on demand predictions. 
 
-> Demand Estimation Optimization: Develop advanced prediction and data analysis tools to improve demand estimation in restaurants. 
+> * Demand Estimation Optimization: Develop advanced prediction and data analysis tools to improve demand estimation in restaurants. 
 
-> Real-Time Freshness Monitoring: Develop systems to track the freshness of products continuously. 
+> * Real-Time Freshness Monitoring: Develop systems to track the freshness of products continuously. 
 
-> Quality Assessment Tools: Implement tools to evaluate and report on product quality in real time 
+> * Quality Assessment Tools: Implement tools to evaluate and report on product quality in real time 
 
-> Alert and Reporting System: Create alerts and reports for when product freshness or quality issues are detected. 
+> * Alert and Reporting System: Create alerts and reports for when product freshness or quality issues are detected. 
 
-> Product Monitoring Systems: Create systems to monitor the freshness and quality of products in real time. 
+> * Product Monitoring Systems: Create systems to monitor the freshness and quality of products in real time. 
 
-> Surplus Food Identification: Develop systems to identify and track surplus food in real time. 
+> * Surplus Food Identification: Develop systems to identify and track surplus food in real time. 
 
-> Partnerships with Charitable Organizations: Establish and manage partnerships with food banks and charities for redistribution. 
+> * Partnerships with Charitable Organizations: Establish and manage partnerships with food banks and charities for redistribution. 
 
-> Logistics and Distribution Planning: Create efficient logistics and distribution plans to deliver surplus food to partner organizations. 
+> * Logistics and Distribution Planning: Create efficient logistics and distribution plans to deliver surplus food to partner organizations. 
 
-> Food Redistribution Programs: Implement programs to redistribute surplus food to charitable organizations or food banks. 
+> * Food Redistribution Programs: Implement programs to redistribute surplus food to charitable organizations or food banks. 
 
-> Digital Marketplace Development: Create an online platform to list and market surplus food that didn't sell during predetermined hours. 
+> * Digital Marketplace Development: Create an online platform to list and market surplus food that didn't sell during predetermined hours. 
 
-> Automated Surplus Listing: Allow the platform to upload inventory to list and track unsold food. 
+> * Automated Surplus Listing: Allow the platform to upload inventory to list and track unsold food. 
 
-> Demand-Surplus Food Redistribution Platform: Implement a digital platform where food that did not have demand during the predetermined selling hours can be marketed. 
+> * Demand-Surplus Food Redistribution Platform: Implement a digital platform where food that did not have demand during the predetermined selling hours can be marketed. 
 
-> Repurpose of the food: Take the food waste and through chemical methods transform it into biofertilizers for some plants.  
+> * Repurpose of the food: Take the food waste and through chemical methods transform it into biofertilizers for some plants.  
 
-> Reuse the food: Take the food and mix it with animal food to give it to animal farms such as pigs and chickens.  
+> * Reuse the food: Take the food and mix it with animal food to give it to animal farms such as pigs and chickens.  
 
 > b) University gastronomic offer: 
 
-> Development of a Campus Dining Recommendations App: Create a mobile app specifically designed for university students to discover dining options near the campus. 
+> * Development of a Campus Dining Recommendations App: Create a mobile app specifically designed for university students to discover dining options near the campus. 
 
-> Enhanced Restaurant Discovery Through Social Media Integration: Develop a platform or feature that integrates with Instagram and other social media to showcase restaurant recommendations and reviews. 
+> * Enhanced Restaurant Discovery Through Social Media Integration: Develop a platform or feature that integrates with Instagram and other social media to showcase restaurant recommendations and reviews. 
 
->  
-
-> Feedback and Quality Assurance System for New Restaurants: Implement a system where new restaurants near campus can receive and respond to student feedback in real time. 
+> * Feedback and Quality Assurance System for New Restaurants: Implement a system where new restaurants near campus can receive and respond to student feedback in real time. 
 
 > c) Clothes in Bogota: 
 
-> Development of a User-Friendly Donation Platform: Create a digital platform or mobile app that streamlines the process of donating clothes by connecting individuals with local donation centers and charities. 
+> * Development of a User-Friendly Donation Platform: Create a digital platform or mobile app that streamlines the process of donating clothes by connecting individuals with local donation centers and charities. 
 
-> Awareness Campaigns: Launch social media campaigns to raise awareness about the environmental impact of textile waste and promote sustainable practices on creative videos and posts. 
+> * Awareness Campaigns: Launch social media campaigns to raise awareness about the environmental impact of textile waste and promote sustainable practices on creative videos and posts. 
 
-> Enhanced Donation Experience for Charities: Develop tools and systems that help charities manage and process clothing donations more efficiently. 
+> * Enhanced Donation Experience for Charities: Develop tools and systems that help charities manage and process clothing donations more efficiently. 
 
 > d) Recyclable and reusable materials at the university: 
 
-> Development of a Campus Recycling and Donation Map: Create an interactive digital map or app that provides students with real-time information on recycling and donation locations across campus. 
+> * Development of a Campus Recycling and Donation Map: Create an interactive digital map or app that provides students with real-time information on recycling and donation locations across campus. 
 
-> Launch a Business Engagement and Incentive Program: Implement a program designed to engage and incentivize businesses to participate in recycling and reuse initiatives.  
+> * Launch a Business Engagement and Incentive Program: Implement a program designed to engage and incentivize businesses to participate in recycling and reuse initiatives.  
 
-> Development of a University Reuse Resources: Implement a platform that facilitates the exchange and tracking of reusable academic resources among students and allows businesses to contribute their surplus materials as academic resources. 
+> * Development of a University Reuse Resources: Implement a platform that facilitates the exchange and tracking of reusable academic resources among students and allows businesses to contribute their surplus materials as academic resources. 
 
-> **Converge:** As a group we decided on focusing on the food waste problem in Bogotá because we think it's the most interesting one. To converge the ideas we developed in the previous step, we began mixing and matching them, as shown in the following pictures.
+> **Converge:** 
+
+> As a group we decided on focusing on the food waste problem in Bogotá because we think it's the most interesting one. To converge the ideas we developed in the previous step, we began mixing and matching them, as shown in the following pictures.
 
 <img width="350" alt="Captura de pantalla 2024-08-16 a la(s) 10 41 38 a  m" src="https://github.com/user-attachments/assets/e43f0202-4081-462b-9f87-fcd651db3375">
 
@@ -556,7 +558,6 @@ f) Interview 6    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 > * The darling: Demand-Surplus Food Redistribution Platform (Innovative, and ingenious)
 
 > * The long shot: Product Monitoring Systems (Complex to implement and can be very expensive to develop and use)
-
  
 > After discussing we decided to go for the darling one because it was the idea that exited us the most and would be a good challenge to execute.
 
