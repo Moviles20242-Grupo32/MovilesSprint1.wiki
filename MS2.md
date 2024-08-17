@@ -2,13 +2,13 @@
 
 # **1. Selected problems** 
 
-**a)** Food Waste in Bogota   Dani 
+**a)** Food Waste in Bogota 
 
-**b)** University grastronomic offer  AndresV, Juan 
+**b)** University grastronomic offer  
 
-**c)** Clothes in Bogota    Mari Vale 
+**c)** Clothes in Bogota  
 
-**d)** Recyclable and reusable materials at the university AndresA 
+**d)** Recyclable and reusable materials at the university 
 
 
 # **2. Interview structure: questions asked**
@@ -455,7 +455,7 @@ f) Interview 6    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 
 6.2 Generate novel solutions: 
 
-> Diverge: 
+> Diverge: For this process we did a brain storm of several ideas to solve the 4 problems, below is the summary of what we came up with.
 
 > a) Food Waste in Bogota: 
 
@@ -519,7 +519,7 @@ f) Interview 6    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 
 > Development of a University Reuse Resources: Implement a platform that facilitates the exchange and tracking of reusable academic resources among students and allows businesses to contribute their surplus materials as academic resources. 
 
-> Converge:
+> Converge: As a group we decided on focusing on the food waste problem in Bogotá because we think it's the most interesting one. To converge the ideas we developed in the previous step, we began mixing and matching them, as shown in the following pictures.
 
 <img width="350" alt="Captura de pantalla 2024-08-16 a la(s) 10 41 38 a  m" src="https://github.com/user-attachments/assets/e43f0202-4081-462b-9f87-fcd651db3375">
 
@@ -537,27 +537,28 @@ f) Interview 6    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 
 <img width="350" alt="Captura de pantalla 2024-08-16 a la(s) 10 42 35 a  m" src="https://github.com/user-attachments/assets/31b10baa-6b23-4ffd-be17-51105aad1e36">
 
-> As a group we decided on focusing on the food waste problem in Bogotá because we think it's the most interesting one, so from the brainstorming we converge the ideas into these 4 solutions:  
+> The converging process led to the following solutions:  
 
-> Demand Estimation Optimization: Develop advanced prediction and data analysis tools to improve demand estimation in restaurants.  
+> **Demand Estimation Optimization:** Develop advanced prediction and data analysis tools to improve demand estimation in restaurants.  
 
-> Product Monitoring Systems: Create systems to monitor the freshness and quality of products in real time. 
+> **Product Monitoring Systems:** Create systems to monitor the freshness and quality of products in real time. 
 
-> Food Redistribution Programs: Implement programs to redistribute surplus food to charitable organizations or food banks.  
+> **Food Redistribution Programs:** Implement programs to redistribute surplus food to charitable organizations or food banks.  
 
-> Demand-Surplus Food Redistribution Platform: Implement a digital platform where food that did not have demand during the predetermined selling hours can be marketed. 
+> **Demand-Surplus Food Redistribution Platform:** Implement a digital platform where food that did not have demand during the predetermined selling hours can be marketed. 
 
 > Now from the solutions we came up with we sorted into the following categories:  
 
-> The rational choice: Food Redistribution Programs 
+> * The rational choice: Food Redistribution Programs (Something that is more common and easier)
 
-> The most likely to delight: Demand Estimation Optimization 
+> * The most likely to delight: Demand Estimation Optimization (Very useful for the restaurants)
 
-> The darling: Demand-Surplus Food Redistribution Platform 
+> * The darling: Demand-Surplus Food Redistribution Platform (Innovative, and ingenious)
 
-> The long shot: Product Monitoring Systems 
+> * The long shot: Product Monitoring Systems (Complex to implement and can be very expensive to develop and use)
 
  
+> After discussing we decided to go for the darling one because it was the idea that exited us the most and would be a good challenge to execute.
 
 6.3 Final prototype idea: 
 
