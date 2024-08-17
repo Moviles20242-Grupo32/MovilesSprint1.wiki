@@ -455,7 +455,7 @@ f) Interview 6    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 
 6.2 Generate novel solutions: 
 
-> Diverge: For this process we did a brain storm of several ideas to solve the 4 problems, below is the summary of what we came up with.
+> **Diverge:** For this process we did a brain storm of several ideas to solve the 4 problems, below is the summary of what we came up with.
 
 > a) Food Waste in Bogota: 
 
@@ -519,7 +519,7 @@ f) Interview 6    [Summary](https://github.com/DanielaUribe2001/MovilesApp/blob/
 
 > Development of a University Reuse Resources: Implement a platform that facilitates the exchange and tracking of reusable academic resources among students and allows businesses to contribute their surplus materials as academic resources. 
 
-> Converge: As a group we decided on focusing on the food waste problem in Bogotá because we think it's the most interesting one. To converge the ideas we developed in the previous step, we began mixing and matching them, as shown in the following pictures.
+> **Converge:** As a group we decided on focusing on the food waste problem in Bogotá because we think it's the most interesting one. To converge the ideas we developed in the previous step, we began mixing and matching them, as shown in the following pictures.
 
 <img width="350" alt="Captura de pantalla 2024-08-16 a la(s) 10 41 38 a  m" src="https://github.com/user-attachments/assets/e43f0202-4081-462b-9f87-fcd651db3375">
 
