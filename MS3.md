@@ -2,12 +2,13 @@ MS3
 
 # 3. Empathy maps
 
-<img width="300" alt="Captura de pantalla 2024-08-21 a la(s) 12 05 22 p  m" src="https://github.com/user-attachments/assets/83126622-d8d1-4ccc-bc12-8e3e33581001">
+<img width="514" alt="Captura de pantalla 2024-08-21 a la(s) 12 07 09 p  m" src="https://github.com/user-attachments/assets/85a9bb91-dc04-4ae0-8e77-db39d4abd9fd">
+
 
 
 # 4. Personas
 
-<img width="380" alt="Captura de pantalla 2024-08-21 a la(s) 11 51 34 a  m" src="https://github.com/user-attachments/assets/0cd83ab8-a459-4d2c-9062-9b94edf69e1e">
+<img width="528" alt="Captura de pantalla 2024-08-21 a la(s) 12 11 07 p  m" src="https://github.com/user-attachments/assets/8f6df903-3cfd-4f6a-8136-5dcc930c22a3">
 
 <img width="380" alt="Captura de pantalla 2024-08-21 a la(s) 11 51 46 a  m" src="https://github.com/user-attachments/assets/479eb51e-d977-4b4e-95dc-cc4a634c8cea">
 
