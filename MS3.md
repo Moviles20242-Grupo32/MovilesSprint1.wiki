@@ -2,7 +2,7 @@ MS3
 
 # 3. Empathy maps
 
-<img width="300" alt="Captura de pantalla 2024-08-21 a la(s) 11 46 40 a  m" src="https://github.com/user-attachments/assets/13c51a4d-efcf-4a86-bee0-c054ab60182f">
+<img width="300" alt="Captura de pantalla 2024-08-21 a la(s) 12 05 22 p  m" src="https://github.com/user-attachments/assets/83126622-d8d1-4ccc-bc12-8e3e33581001">
 
 
 # 4. Personas
