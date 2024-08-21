@@ -8,7 +8,7 @@ MS3
 
 # 4. Personas
 
-<img width="528" alt="Captura de pantalla 2024-08-21 a la(s) 12 11 07 p  m" src="https://github.com/user-attachments/assets/8f6df903-3cfd-4f6a-8136-5dcc930c22a3">
+<img width="380" alt="Captura de pantalla 2024-08-21 a la(s) 12 11 07 p  m" src="https://github.com/user-attachments/assets/8f6df903-3cfd-4f6a-8136-5dcc930c22a3">
 
 <img width="380" alt="Captura de pantalla 2024-08-21 a la(s) 11 51 46 a  m" src="https://github.com/user-attachments/assets/479eb51e-d977-4b4e-95dc-cc4a634c8cea">
 
