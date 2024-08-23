@@ -26,7 +26,7 @@ Later, each group member had to selected one of the above categories to located 
 
 
 Final ideas:
-
+The final ideas were related to special features of the app. These one can be viewed in the next section.
 
 
 # 2. Decision process
