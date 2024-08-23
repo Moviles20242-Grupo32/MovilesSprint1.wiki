@@ -2,9 +2,10 @@ MS3
 
 # 1. Brainstorming
 
-Explanation: We began our brainstorming process with a clear understanding of the problem we aimed to tackle: food waste in Bogotá. For this initial phase, we held a Zoom meeting where we used a shared digital board. Each group member contributed ideas by posting virtual Post-its categorized under four headings: the rational choice, the most likely to delight, the darling, and the long shot. This method helped us make an initial assessment of what we wanted to include in our app. To encourage the free flow of ideas, we employed the divergence strategy 'Yes, and...' which allowed each member to build on others' suggestions, fostering a creative and inclusive environment. During the meeting, everyone contributed multiple ideas focused on reducing food waste, exploring various approaches, including technological solutions, operational improvements, and community-driven initiatives. 
+Explanation: We began our brainstorming process with a clear understanding of the problem we aimed to tackle: food waste in Bogotá. For this initial phase, we held a Zoom meeting where we used a shared digital board. This method helped us make an initial assessment of what we wanted to include in our app. To encourage the free flow of ideas, we employed the divergence strategy 'Yes, and...' which allowed each member to build on others' suggestions, fostering a creative and inclusive environment. During the meeting, everyone contributed multiple ideas focused on reducing food waste, exploring various approaches, including technological solutions, operational improvements, and community-driven initiatives. Later, each group member contributed ideas by posting virtual Post-its categorized under four headings: the rational choice, the most likely to delight, the darling, and the long shot. 
 
 Evidence:
+
 
 Final ideas:
 
@@ -12,6 +13,8 @@ Final ideas:
 # 2. Decision process
 
 Diverge:
+
+<img width="800" alt="Captura de pantalla 2024-08-23 a la(s) 11 30 51 a  m" src="https://github.com/user-attachments/assets/843de8db-3c5a-4149-a71e-12303905591d">
 
 Converge:
 
