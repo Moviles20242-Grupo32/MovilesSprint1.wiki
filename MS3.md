@@ -14,9 +14,11 @@ Final ideas:
 Diverge:
 
 Converge:
+
 <img width="1000" alt="Captura de pantalla 2024-08-23 a la(s) 11 27 25 a  m" src="https://github.com/user-attachments/assets/e51f841f-f8dc-4b0e-9a97-da63c670f0fc">
 
 Final:
+
 <img width="500" alt="Captura de pantalla 2024-08-23 a la(s) 11 27 46 a  m" src="https://github.com/user-attachments/assets/cd55b854-a6a6-4b16-b85a-2e92639cf7cb">
 
 
