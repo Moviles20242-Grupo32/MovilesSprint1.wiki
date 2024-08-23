@@ -1,6 +1,7 @@
 MS3
 
-***We talked to the TAs and allowed us to do the brainstorming and the decision process regarding features of the app, as we did this process last week to select the idea. 
+***We talked to the TAs and allowed us to do the brainstorming and the decision process regarding features of the app, as we did this process last week to select the idea. You can check in last week's repository.
+[MS2 repository](https://github.com/DanielaUribe2001/MovilesApp/wiki/MS2)
 
 # 1. Brainstorming
 
