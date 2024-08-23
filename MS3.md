@@ -1,5 +1,7 @@
 MS3
 
+***We talked to the TAs and allowed us to do the brainstorming and the decision process regarding features of the app, as we did this process last week to select the idea. 
+
 # 1. Brainstorming
 
 Explanation: We began our brainstorming process with a clear understanding of the problem we aimed to tackle: food waste in Bogotá. For this initial phase, we held a Zoom meeting where we used a shared digital board. This method helped us make an initial assessment of what we wanted to include in our app. To encourage the free flow of ideas, we employed the divergence strategy 'Yes, and...' which allowed each member to build on others' suggestions, fostering a creative and inclusive environment. During the meeting, everyone contributed multiple ideas focused on reducing food waste, exploring various approaches, including technological solutions, operational improvements, and community-driven initiatives. Later, each group member contributed ideas by posting virtual Post-its categorized under four headings: the rational choice, the most likely to delight, the darling, and the long shot. 
