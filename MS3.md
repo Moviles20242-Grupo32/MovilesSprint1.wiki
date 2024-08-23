@@ -1,5 +1,26 @@
 MS3
 
+# 1. Brainstorming
+
+Explanation: We began our brainstorming process with a clear understanding of the problem we aimed to tackle: food waste in Bogotá. For this initial phase, we held a Zoom meeting where we used a shared digital board. Each group member contributed ideas by posting virtual Post-its categorized under four headings: the rational choice, the most likely to delight, the darling, and the long shot. This method helped us make an initial assessment of what we wanted to include in our app. To encourage the free flow of ideas, we employed the divergence strategy 'Yes, and...' which allowed each member to build on others' suggestions, fostering a creative and inclusive environment. During the meeting, everyone contributed multiple ideas focused on reducing food waste, exploring various approaches, including technological solutions, operational improvements, and community-driven initiatives. 
+
+Evidence:
+
+Final ideas:
+
+
+# 2. Decision process
+
+Diverge:
+
+Converge:
+<img width="1000" alt="Captura de pantalla 2024-08-23 a la(s) 11 27 25 a  m" src="https://github.com/user-attachments/assets/e51f841f-f8dc-4b0e-9a97-da63c670f0fc">
+
+Final:
+<img width="500" alt="Captura de pantalla 2024-08-23 a la(s) 11 27 46 a  m" src="https://github.com/user-attachments/assets/cd55b854-a6a6-4b16-b85a-2e92639cf7cb">
+
+
+
 # 3. Empathy maps
 
 <img width="350" alt="Captura de pantalla 2024-08-21 a la(s) 12 07 09 p  m" src="https://github.com/user-attachments/assets/85a9bb91-dc04-4ae0-8e77-db39d4abd9fd">
@@ -7,6 +28,9 @@ MS3
 <img width="350" alt="Captura de pantalla 2024-08-21 a la(s) 12 13 48 p  m" src="https://github.com/user-attachments/assets/7bd2b990-4e2c-47ff-afe2-bd87c944c326">
 
 <img width="350" alt="Captura de pantalla 2024-08-21 a la(s) 12 14 13 p  m" src="https://github.com/user-attachments/assets/faa4f1bf-2003-47cc-ae8f-a9470089d898">
+
+<img width="350" alt="Captura de pantalla 2024-08-23 a la(s) 11 02 46 a  m" src="https://github.com/user-attachments/assets/d72c9dcf-6649-4410-87da-45ca2841e159">
+
 
 
 
