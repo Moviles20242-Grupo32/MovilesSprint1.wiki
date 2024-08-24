@@ -45,6 +45,8 @@ Final:
 
 
 
+
+
 # 3. Empathy maps
 
 <img width="350" alt="Captura de pantalla 2024-08-21 a la(s) 12 07 09 p  m" src="https://github.com/user-attachments/assets/85a9bb91-dc04-4ae0-8e77-db39d4abd9fd">
@@ -56,8 +58,6 @@ Final:
 <img width="350" alt="Captura de pantalla 2024-08-23 a la(s) 11 02 46 a  m" src="https://github.com/user-attachments/assets/d72c9dcf-6649-4410-87da-45ca2841e159">
 
 <img width="350" alt="Captura de pantalla 2024-08-23 a la(s) 6 04 48 p  m" src="https://github.com/user-attachments/assets/d50e4c15-ab49-40e9-9d09-48205d3df72a">
-
-
 
 
 
