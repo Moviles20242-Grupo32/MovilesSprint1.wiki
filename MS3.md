@@ -45,7 +45,7 @@ Final:
 <img width="500" alt="Captura de pantalla 2024-08-23 a la(s) 11 27 46 a  m" src="https://github.com/user-attachments/assets/cd55b854-a6a6-4b16-b85a-2e92639cf7cb">
 
 
-
+We put the User Interaction and Personalization as the rational choice because it's a more common feature so it's the normal to go choice. The most likely to delight is community and awareness as people really like to be part of a community and get together with other people with a common purpose. The Darling are Donations because it would help the idea a lot and help us as a team to get the idea running. And finally the long shot is Inventory and Demand Management would be an amazing feature to add but its the most complex one so it would be a long shot to implement it.
 
 
 # 3. Empathy maps
