@@ -40,6 +40,8 @@ We decided to group the post-its by topics regarding features of the app or func
 
 <img width="1000" alt="Captura de pantalla 2024-08-23 a la(s) 11 27 25 a  m" src="https://github.com/user-attachments/assets/e51f841f-f8dc-4b0e-9a97-da63c670f0fc">
 
+We chose to group the ideas taking into account similar aspects of the features we came up with so we can make more complex features. For example all the features in grey have either a notification or a geolocalization element on them or both. 
+
 Final:
 
 <img width="500" alt="Captura de pantalla 2024-08-23 a la(s) 11 27 46 a  m" src="https://github.com/user-attachments/assets/cd55b854-a6a6-4b16-b85a-2e92639cf7cb">
