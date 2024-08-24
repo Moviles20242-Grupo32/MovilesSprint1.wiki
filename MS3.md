@@ -36,6 +36,7 @@ Diverge:
 <img width="800" alt="Captura de pantalla 2024-08-23 a la(s) 11 30 51 a  m" src="https://github.com/user-attachments/assets/843de8db-3c5a-4149-a71e-12303905591d">
 
 Converge:
+We decided to group the post-its by topics regarding features of the app or functionalities.
 
 <img width="1000" alt="Captura de pantalla 2024-08-23 a la(s) 11 27 25 a  m" src="https://github.com/user-attachments/assets/e51f841f-f8dc-4b0e-9a97-da63c670f0fc">
 
