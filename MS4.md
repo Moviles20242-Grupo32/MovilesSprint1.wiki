@@ -23,20 +23,24 @@ Dedicated Restaurant App: A separate app for restaurants could be developed to m
 
 Logistics of the process:
 Inventory: 
+
 -Real-Time Inventory Monitoring: Restaurants use their existing inventory management systems, integrated with the app, to monitor food stock levels. The app uses predictive algorithms to identify "extreme hours" when certain items are unlikely to sell.
 -Surplus Identification: The system automatically flags items nearing expiration or unlikely to be sold, prompting the restaurant to create "Surprise Boxes."
 Surprise box creation:
 -Automated Suggestions: The app could suggest combinations of surplus items to create "Surprise Boxes," ensuring a balanced offering that matches the value expected by the customer.
 -Manual Box Customization: Restaurants have the option to manually adjust the contents of the boxes if needed, ensuring flexibility in what goes into the boxes.
+
 Posting surprise boxes:
 -Box Posting via App/Portal: Once the boxes are prepared, the restaurant posts them on the app, specifying the pickup time window. The app automatically applies the discount and sets the availability based on the restaurant's input.
 -User Notification: Users who have favorited the restaurant or selected similar preferences are notified when new boxes are available.
 Order processing and confirmation:
 -Customer Order Placement: Users browse available "Surprise Boxes" and place orders through the app. The app handles payment, confirming the order with both the user and the restaurant.
 -Order Confirmation: The restaurant receives an order confirmation via their app/portal, which includes details of the box contents and pickup time.
+
 Preparation for pick up:
 -Box Preparation: The restaurant prepares the ordered "Surprise Boxes" and packs them in time for the designated pickup window.
 -Order Tracking: The app could provide real-time tracking for the restaurant staff, showing which orders have been packed and which are pending, ensuring nothing is missed.
+
 Pick up coordination:
 -Pickup Time Slot Management: The app allows users to select a preferred pickup time within the restaurant’s specified window. This helps stagger pickups and avoid congestion.
 -User Instructions: The app sends the user detailed instructions on where and how to pick up their order, minimizing confusion.
@@ -45,7 +49,28 @@ Pick up coordination:
 # 2. Analytics persona
 <img width="360" alt="Captura de pantalla 2024-08-30 a la(s) 10 52 23 a  m" src="https://github.com/user-attachments/assets/00a7450a-d449-4d2c-806b-f058205bbe76">
 
+# 3. PAS
+<img width="371" alt="Captura de pantalla 2024-08-30 a la(s) 10 59 06 a  m" src="https://github.com/user-attachments/assets/dd8000cb-0e89-4c8e-9ffb-077da70fc086">
 
-# 6. VD Map 
+# 4. Context canvas
+<img width="995" alt="Captura de pantalla 2024-08-30 a la(s) 11 10 08 a  m" src="https://github.com/user-attachments/assets/bf010094-7137-41bf-bf72-787365dc6b43">
 
-[VD Map](https://github.com/DanielaUribe2001/MovilesApp/blob/main/VD%20Map%20Foodies.drawio.pdf)
+# 5. Business questions
+
+##Type 1:  
+
+Q1: On average, are the items in the shopping cart loading in less than 15 seconds?
+
+This question is type 1 because it checks the performance of a feature in the app, to inform the developers of any issue with it. 
+
+## Type 2: 
+
+Q1: On average, how far is a user from the nearest restaurant offering the surprise boxes? Mari 
+
+This question is type 2 because it involves the context of the user and their interactions with the app and the answer is presented to the final user on a map. 
+
+Q2: What percentage of users have ordered from a single restaurant more than twice in the past month? 
+
+This is a type 2 question because it directly relates to the user’s purchasing behavior and interaction with the app. The information collected from this question can be used to enhance the users daily experience by offering personalized recommendations such as adding frequently visited restaurants to the top of the app. It can also be used to notify users when a favorite restaurant has new food offers or promotions, which directly impacts their interaction with the app, making it more personal and enjoyable. 
+
+Q3: In the last month, what percentage of users are located within a 2-kilometer radius of highly rated surprise boxes? 
