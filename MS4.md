@@ -57,7 +57,7 @@ Pick up coordination:
 
 # 5. Business questions
 
-##Type 1:  
+## Type 1:  
 
 Q1: On average, are the items in the shopping cart loading in less than 15 seconds?
 
@@ -75,7 +75,31 @@ This is a type 2 question because it directly relates to the user’s purchasing
 
 Q3: In the last month, what percentage of users are located within a 2-kilometer radius of highly rated surprise boxes? 
 
+This is a type 2 question because it focuses on improving the user’s experience by providing timely and relevant notifications based on their current location. This information informs the app whether it’s doing a great job bringing together users and restaurants that are close to each other. The answer can also be used to decide the optimal radius for which a user gets notified in case a restaurant in his area has available surprise boxes. 
 
+Q4: Over the past month, how many seconds does it take a user to search for, select, and aggregate products to create a new delivery? 
+
+This question is a Type 2 business question because it seeks to analyze and improve an internal process by measuring the time it takes for users to perform specific tasks—searching for, selecting, and aggregating products for delivery. It focuses on understanding operational efficiency rather than external outcomes or KPIs. By identifying how long these actions take, the question aims to uncover potential inefficiencies and areas for improvement within the internal workflow, ultimately contributing to more streamlined operations and enhanced productivity 
+
+# Type 3:
+
+Q1: On average, how many clicks does a user take to be able to place and order (in a hypothetical case, the view where the QR code is displayed)? 
+
+This is a Type 3 because it involves analyzing a specific feature of the app, the order placement process, to determine its efficiency and impact on user experience. By examining the number of clicks, the business can identify whether the current design is optimal or if it needs improvement to reduce friction in the user journey. 
+
+Q2: In the last month, what percentage of users used the filter feature to search for a 'Surprise Box'? 
+
+This question is a Type 3 as it focuses on the usage of a specific app feature, the filter option for searching 'Surprise Box.' By analyzing the usage data, the business can make informed decisions about the feature's relevance and effectiveness. High usage might indicate that the feature is valuable to users, suggesting that it should be maintained or enhanced. Low usage might lead to decisions to improve, promote, or remove the feature. 
+
+Q3: In the last month, what percentage of users payed for an order through the Apple pay option? 
+
+This is a Type 3 business question because it analyzes the usage data of a specific payment feature Apple Pay. Understanding the percentage of users opting for this payment method directly informs decisions on feature management, such as whether to maintain, update, or phase out the payment option based on its usage and impact on the app’s success. 
+
+## Type4:
+
+Q1: In which zone does the tourist segment order the larger amount of food? 
+
+Q2: In the last month, what was the average order value per user, and how many mystery boxes do they order? 
 
 # 6. VD Map
 
