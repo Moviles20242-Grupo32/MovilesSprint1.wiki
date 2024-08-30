@@ -74,3 +74,9 @@ Q2: What percentage of users have ordered from a single restaurant more than twi
 This is a type 2 question because it directly relates to the user’s purchasing behavior and interaction with the app. The information collected from this question can be used to enhance the users daily experience by offering personalized recommendations such as adding frequently visited restaurants to the top of the app. It can also be used to notify users when a favorite restaurant has new food offers or promotions, which directly impacts their interaction with the app, making it more personal and enjoyable. 
 
 Q3: In the last month, what percentage of users are located within a 2-kilometer radius of highly rated surprise boxes? 
+
+
+
+# 6. VD Map
+
+[VD Map](https://github.com/DanielaUribe2001/MovilesApp/blob/main/VD%20Map%20Foodies.pdf)
