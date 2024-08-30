@@ -65,7 +65,7 @@ This question is type 1 because it checks the performance of a feature in the ap
 
 ## Type 2: 
 
-Q1: On average, how far is a user from the nearest restaurant offering the surprise boxes? Mari 
+Q1: On average, how far is a user from the nearest restaurant offering the surprise boxes?
 
 This question is type 2 because it involves the context of the user and their interactions with the app and the answer is presented to the final user on a map. 
 
@@ -99,8 +99,11 @@ This is a Type 3 business question because it analyzes the usage data of a speci
 
 Q1: In which zone does the tourist segment order the larger amount of food? 
 
-## Type 4:
+This is a type 4 question as this information can be useful for restaurants (3rd party) to understand their customer segments and target their needs and wants.
+
+## Type 5:
 Q2: In the last month, what was the average order value per user, and how many mystery boxes do they order? 
+
 
 # 6. VD Map
 
