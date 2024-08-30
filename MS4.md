@@ -81,7 +81,7 @@ Q4: Over the past month, how many seconds does it take a user to search for, sel
 
 This question is a Type 2 business question because it seeks to analyze and improve an internal process by measuring the time it takes for users to perform specific tasks—searching for, selecting, and aggregating products for delivery. It focuses on understanding operational efficiency rather than external outcomes or KPIs. By identifying how long these actions take, the question aims to uncover potential inefficiencies and areas for improvement within the internal workflow, ultimately contributing to more streamlined operations and enhanced productivity 
 
-# Type 3:
+## Type 3:
 
 Q1: On average, how many clicks does a user take to be able to place and order (in a hypothetical case, the view where the QR code is displayed)? 
 
