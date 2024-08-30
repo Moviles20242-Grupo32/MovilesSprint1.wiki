@@ -44,3 +44,8 @@ Pick up coordination:
 
 # 2. Analytics persona
 <img width="360" alt="Captura de pantalla 2024-08-30 a la(s) 10 52 23 a  m" src="https://github.com/user-attachments/assets/00a7450a-d449-4d2c-806b-f058205bbe76">
+
+
+# 6. VD Map 
+
+[VD Map](https://github.com/DanielaUribe2001/MovilesApp/blob/main/VD%20Map%20Foodies.drawio.pdf)
