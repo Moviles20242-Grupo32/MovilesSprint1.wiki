@@ -52,7 +52,8 @@ Pick up coordination:
 # 3. PAS
 <img width="371" alt="Captura de pantalla 2024-08-30 a la(s) 10 59 06 a  m" src="https://github.com/user-attachments/assets/dd8000cb-0e89-4c8e-9ffb-077da70fc086">
 <img width="703" alt="Captura de pantalla 2024-08-30 a las 9 42 57 p  m" src="https://github.com/user-attachments/assets/9eb1c884-6e56-40c5-865d-87a2209341f3">
-<img width="703" alt="Captura de pantalla 2024-08-30 a las 9 42 57 p  m" src="https://github.com/user-attachments/assets/92beeea7-93f9-4340-9a58-1b93512e8ac7">
+<img width="698" alt="Captura de pantalla 2024-08-30 a las 9 43 25 p  m" src="https://github.com/user-attachments/assets/fdf16648-075c-42da-b596-2514624c1462">
+
 
 
 # 4. Context canvas
