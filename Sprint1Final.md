@@ -55,4 +55,6 @@ Supporting Sustainable Development: Our approach aligns with global sustainabili
 
 # 10. Ethics
 
+https://www.canva.com/design/DAGPXYl2kl0/JrmsQycKED6ity9kSIypCw/edit?utm_content=DAGPXYl2kl0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
+[VideoEnGithub](https://github.com/Moviles20242-Grupo32/MovilesSprint1/blob/main/VideoEthicsSprint1.mp4)
