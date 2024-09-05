@@ -33,6 +33,6 @@ Supporting Sustainable Development: Our approach aligns with global sustainabili
 
 # 4. Personas
 
-<img width="1022" alt="Captura de pantalla 2024-09-05 a la(s) 3 44 47 p  m" src="https://github.com/user-attachments/assets/aa80a8fe-cd7b-4182-bc2e-4fe
+<img width="1022" alt="Captura de pantalla 2024-09-05 a la(s) 3 44 47 p  m" src="https://github.com/user-attachments/assets/aa80a8fe-cd7b-4182-bc2e-4fe84f8fda0c">
+
 <img width="564" alt="Captura de pantalla 2024-09-05 a la(s) 3 46 14 p  m" src="https://github.com/user-attachments/assets/38b52b3f-661c-46d5-aa5b-dcfda5e97ae8">
-84f8fda0c">
