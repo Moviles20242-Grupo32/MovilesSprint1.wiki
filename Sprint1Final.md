@@ -64,6 +64,12 @@ Supporting Sustainable Development: Our approach aligns with global sustainabili
 
 ### QS14:
 
+| **Scenario Name**         | Server Downtime Recovery                                                                 |
+|---------------------------|------------------------------------------------------------------------------------------|
+| **Quality Attributes**     | Availability, Responsiveness                                                             |
+| **App Status and Context** | One of the servers in the system goes down unexpectedly during normal operation, causing potential service disruption for some users. |
+| **Changes in Context**     | The server hosting a portion of the app's services becomes unavailable, potentially impacting the ability of users to browse or place orders. |
+| **System Reaction**        | The system immediately detects the failure and reroutes traffic to backup servers using load balancers. A redundant server takes over without user intervention, ensuring continued access to the app with minimal to no downtime. |
 
 
 
