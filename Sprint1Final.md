@@ -140,6 +140,107 @@ This is a type 5 question because it is meant to answer more than one topic from
 | **Changes in context**     | The client submits a registration request                            |
 | **System reaction**        | The system confirms successful registration within 3 seconds         |
 
+### QS2:
+
+| **Scenario name**         | Adding item to the cart                                               |
+|---------------------------|-----------------------------------------------------------------------|
+| **Quality attributes**     | Performance, Responsiveness                                           |
+| **App status and context** | The mobile app is displaying the product details page, and the client is browsing products under normal operating conditions. |
+| **Changes in context**     | The client selects an item and adds it to the cart                    |
+| **System reaction**        | The system confirms that the item has been added to the cart within 2 seconds |
+
+### QS3:
+
+| **Scenario name**         | Adding a payment method                                              |
+|---------------------------|-----------------------------------------------------------------------|
+| **Quality attributes**     | Reliability, Availability                                            |
+| **App status and context** | The mobile app is on the payment settings page, and the client is entering payment details under normal operating conditions. |
+| **Changes in context**     | The client submits the payment method details                        |
+| **System reaction**        | The system confirms that the payment method has been successfully added, ensuring the response is accurate 99.9% of the time |
+
+### QS4:
+
+| **Scenario name**         | Restaurant directions request                                        |
+|---------------------------|-----------------------------------------------------------------------|
+| **Quality attributes**     | Reliability, Availability                                            |
+| **App status and context** | The mobile app is on the restaurant details page, and the client is searching for directions under normal operating conditions. |
+| **Changes in context**     | The client requests directions to a specified restaurant              |
+| **System reaction**        | The system provides a map with accurate directions to the specified restaurant, ensuring the response is successful 99% of the time |
+
+### QS5:
+
+| **Scenario name**         | Food order confirmation                                              |
+|---------------------------|-----------------------------------------------------------------------|
+| **Quality attributes**     | Reliability, Availability                                            |
+| **App status and context** | The mobile app is processing orders, and the restaurant is reviewing an incoming order under normal operating conditions. |
+| **Changes in context**     | The restaurant confirms the food order                               |
+| **System reaction**        | The system confirms that the food order has been received, ensuring the response is successful 99.99% of the time |
+
+### QS6:
+
+| **Scenario name**         | Deleting item from cart                                              |
+|---------------------------|-----------------------------------------------------------------------|
+| **Quality attributes**     | Performance, Responsiveness                                           |
+| **App status and context** | The mobile app displays the shopping cart, and the client is managing items under normal operating conditions. |
+| **Changes in context**     | The client deletes an item from the cart                              |
+| **System reaction**        | The system confirms the deletion of the item from the cart, with a response time of less than 3 seconds |
+
+### QS7:
+
+| **Scenario name**         | Payment Confirmation                                                 |
+|---------------------------|-----------------------------------------------------------------------|
+| **Quality attributes**     | Reliability, Accuracy                                                |
+| **App status and context** | The system is processing a payment for items in the cart under normal operating conditions. |
+| **Changes in context**     | The user completes the payment process                               |
+| **System reaction**        | The system provides confirmation of payment received to the user in 99.999% of cases |
+
+### QS8:
+
+| **Scenario name**         | Address Update Confirmation                                          |
+|---------------------------|-----------------------------------------------------------------------|
+| **Quality attributes**     | Responsiveness, Accuracy                                             |
+| **App status and context** | The system is updating the user's address information under normal operating conditions. |
+| **Changes in context**     | The user submits a request to update their address                   |
+| **System reaction**        | The system provides confirmation that the address has been successfully updated |
+
+### QS9:
+
+| **Scenario name**         | Order Cancellation Confirmation                                      |
+|---------------------------|-----------------------------------------------------------------------|
+| **Quality attributes**     | Performance, Responsiveness                                           |
+| **App status and context** | The system is handling a request to cancel a food order under normal operating conditions. |
+| **Changes in context**     | The user submits a request to cancel their food order                 |
+| **System reaction**        | The system provides confirmation that the food order has been successfully canceled |
+
+### QS10:
+
+| **Atributo**            | **Descripción**                                                                                          |
+|-------------------------|----------------------------------------------------------------------------------------------------------|
+| **Scenario name**       | Price Update Confirmation                                                                               |
+| **Quality attributes**  | Reliability, Accuracy                                                                                   |
+| **App status and context** | The system is processing a request to update the price of a menu item under normal operating conditions. |
+| **Changes in context**  | The restaurant submits a request to update the price of an item.                                        |
+| **System reaction**     | The system provides confirmation that the price has been successfully updated.                          |
+
+### QS11:
+
+| **Scenario name**       | **Order Status Update Confirmation**                                                                      |
+|-------------------------|-------------------------------------------------------------------------------------------------------------|
+| **Quality attributes**  | Responsiveness, Accuracy                                                                                   |
+| **App status and context** | The system is processing an update to mark a food order as "ready" under normal operating conditions.     |
+| **Changes in context**  | The restaurant updates the status of the food order to "ready."                                            |
+| **System reaction**     | The system provides confirmation that the order status has been successfully updated.                      |
+
+### QS12: 
+
+| **Scenario name**       | **Order Picked Confirmation**                                                                              |
+|-------------------------|-------------------------------------------------------------------------------------------------------------|
+| **Quality attributes**  | Reliability, Accuracy                                                                                      |
+| **App status and context** | The system is processing confirmation that an order has been picked up under normal operating conditions. |
+| **Changes in context**  | The client sends confirmation that the order has been picked.                                              |
+| **System reaction**     | The system provides confirmation that the order status has been successfully updated to "picked."           |
+
+
 
 ### QS13:
 
