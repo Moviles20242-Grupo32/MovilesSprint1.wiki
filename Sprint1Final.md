@@ -48,7 +48,8 @@ Supporting Sustainable Development: Our approach aligns with global sustainabili
 
 <img width="421" alt="Captura de pantalla 2024-09-05 a la(s) 3 48 56 p  m" src="https://github.com/user-attachments/assets/b72e16f6-18c4-4afc-9959-a3643d5d0a6e">
 
-![EM](https://github.com/user-attachments/assets/4509c24d-0f28-4351-aa88-53e4aebaefc8)
+<img width="421" alt="Captura de pantalla 2024-09-05 a la(s) 3 48 56 p  m" src="https://github.com/user-attachments/assets/4509c24d-0f28-4351-aa88-53e4aebaefc8">
+
 
 
 # 6. Business questions
