@@ -53,6 +53,20 @@ Supporting Sustainable Development: Our approach aligns with global sustainabili
 
 # 9. Quality scenarios
 
+### QS13:
+
+| **Scenario Name**         | High Demand Scalability                                                                 |
+|---------------------------|-----------------------------------------------------------------------------------------|
+| **Quality Attributes**     | Scalability, Performance                                                                |
+| **App Status and Context** | The system is handling a surge in demand during peak hours where multiple users are attempting to order surprise boxes simultaneously under heavy load conditions. |
+| **Changes in Context**     | Many users try to place orders at the same time, causing a significant increase in server requests. |
+| **System Reaction**        | The system efficiently handles the increased load, ensuring that all users can successfully browse, add items to their cart, and complete purchases without delays or crashes. |
+
+### QS14:
+
+
+
+
 # 10. Ethics
 
 [VideoEnCanva](https://www.canva.com/design/DAGPXYl2kl0/JrmsQycKED6ity9kSIypCw/edit?utm_content=DAGPXYl2kl0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
