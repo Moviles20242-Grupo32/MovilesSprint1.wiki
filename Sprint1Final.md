@@ -101,6 +101,8 @@ This is a type 4 question as this information can be useful for restaurants (3rd
 
 Q12: Historically, what food categories have been the most popular within the app and how has this popularity evolved across time for each category? 
 
+## Type 5
+
 This is a type 4 question because the information gathered can be useful for restaurants, health entities, statistical agencies, etc.  (3rd parties) to understand their customers/citizens/population and generate valuable insights. 
 
 Q13: In the last month, what was the average order value per user, and how many mystery boxes did they order? 
