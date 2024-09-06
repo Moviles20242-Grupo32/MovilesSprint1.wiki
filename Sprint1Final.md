@@ -41,6 +41,9 @@ Supporting Sustainable Development: Our approach aligns with global sustainabili
 
 ## b) Analytics persona
 
+![AP](https://github.com/user-attachments/assets/90a0e887-838f-496c-a115-492b4a0974c9)
+
+
 # 5. Empathy maps
 
 <img width="421" alt="Captura de pantalla 2024-09-05 a la(s) 3 48 56 p  m" src="https://github.com/user-attachments/assets/b72e16f6-18c4-4afc-9959-a3643d5d0a6e">
@@ -114,10 +117,6 @@ Q14: Historically, what do the users that order the most, in terms of monetary v
 This is a type 5 question because it is meant to answer more than one topic from the other four types (type 2 + type 4). Type 2 because the answer to the question can be used to show recommendations to users based on what other users like them have ordered and liked. Type 4 because the information gathered can be used by restaurants, statistical agencies or other third parties to better understand their target public. 
 
 # 7. VD MAP
-
-![VD Map Foodies S1 drawio](https://github.com/user-attachments/assets/7cf99d51-0486-48c3-94bf-f4f3f605f5db)
-
-
 [VD MAP S1](https://github.com/Moviles20242-Grupo32/MovilesSprint1/blob/main/VD%20Map%20Foodies%20S1.drawio.pdf)
 
 # 8. Functional scenarios
