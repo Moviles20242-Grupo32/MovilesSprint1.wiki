@@ -28,6 +28,8 @@ Addressing Food Insecurity: With nearly one-third of Colombian households facing
 Supporting Sustainable Development: Our approach aligns with global sustainability goals by promoting responsible consumption and reducing food waste. By rescuing food that would otherwise be discarded, we help mitigate the economic and environmental costs associated with waste, from the loss of resources to the higher costs of food production.
 
 # 2. PAS
+<img width="667" alt="Screenshot 2024-09-06 at 11 17 58 AM" src="https://github.com/user-attachments/assets/99024667-cd0a-4ee4-bfbd-7bafc071e247">
+<img width="564" alt="Screenshot 2024-09-06 at 11 20 34 AM" src="https://github.com/user-attachments/assets/4acb9de2-c605-449b-89b1-376f6024ee41">
 
 # 3. Context canvas
 
