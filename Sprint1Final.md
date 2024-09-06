@@ -33,7 +33,6 @@ Supporting Sustainable Development: Our approach aligns with global sustainabili
 
 ![ContextCanvas-2](https://github.com/user-attachments/assets/edf24ae0-6c2b-4436-ae93-4563d0fa0616)
 
-
 # 4. Personas
 
 ## a) Regular personas
@@ -55,8 +54,7 @@ Supporting Sustainable Development: Our approach aligns with global sustainabili
 
 <img width="421" alt="Captura de pantalla 2024-09-05 a la(s) 3 48 56 p  m" src="https://github.com/Moviles20242-Grupo32/MovilesSprint1/blob/main/Empathy%20touris.png"> 
 
-![Untitled mural_2024-09-06_15-35-05](https://github.com/user-attachments/assets/93f00309-30bf-443d-ae2e-9f4a5047fda4)
-
+<img width="421" alt="Untitled mural_2024-09-06_15-35-05" src="https://github.com/user-attachments/assets/93f00309-30bf-443d-ae2e-9f4a5047fda4"> 
 
 # 6. Business questions
 
