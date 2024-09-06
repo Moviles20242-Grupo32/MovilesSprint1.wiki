@@ -47,6 +47,70 @@ Supporting Sustainable Development: Our approach aligns with global sustainabili
 
 # 6. Business questions
 
+## Type 1 
+
+Q1: On average, during the last week, are the items in the shopping cart loading in less than 15 seconds? 
+
+This question is type 1 because it checks the performance of a feature in the app, to inform the developers of any issue with it. 
+
+Q2: In the last month what were the most common causes of app crashes when users were browsing available food deals? 
+
+This is a Type 1 question because it focuses on app telemetry, specifically looking at crashes and performance issues that are internal to the app. The information will not be presented to the user but will serve the development team in perfecting the application. 
+
+## Type 2 
+
+Q3: On average during the last week, how far is a user from the nearest restaurant offering the surprise boxes? 
+
+This question is type 2 because it involves the context of the user and their interactions with the app and the answer is presented to the final user on a map. 
+
+Q4: What percentage of users have ordered from a single restaurant more than twice in the past month? 
+
+This is a type 2 question because it directly relates to the user’s purchasing behavior and interaction with the app. The information collected from this question can be used to enhance the users daily experience by offering personalized recommendations such as adding frequently visited restaurants to the top of the app. It can also be used to notify users when a favorite restaurant has new food offers or promotions, which directly impacts their interaction with the app, making it more personal and enjoyable. 
+
+Q5: In the last month, what percentage of users are located within a 2-kilometer radius of highly rated surprise boxes? 
+
+This is a type 2 question because it focuses on improving the user’s experience by providing timely and relevant notifications based on their current location. This information informs the app whether it’s doing a great job bringing together users and restaurants that are close to each other. The answer can also be used to decide the optimal radius for which a user gets notified in case a restaurant in his area has available surprise boxes. 
+
+Q6: Over the past month, how many seconds does it take a user to search for, select, and aggregate products to create a new delivery? 
+
+This is a Type 2 question because it focuses on user interaction with the app, specifically measuring how efficiently users can complete a task (creating a new delivery). The insights gained from this data can directly inform changes to the user interface or experience, such as optimizing search functionality or streamlining the selection process, thereby improving daily usage for users. 
+
+## Type 3 
+
+Q7: On average during the last week, how many clicks does a user take to be able to place an order (in a hypothetical case, the view where the QR code is displayed)? 
+
+This is a Type 3 because it involves analyzing a specific feature of the app, the order placement process, to determine its efficiency and impact on user experience. By examining the number of clicks, the business can identify whether the current design is optimal or if it needs improvement to reduce friction in the user journey. 
+
+Q8: In the last month, what percentage of users used the filter feature to search for a 'Surprise Box'? 
+
+This question is a Type 3 as it focuses on the usage of a specific app feature, the filter option for searching 'Surprise Box.' By analyzing the usage data, the business can make informed decisions about the feature's relevance and effectiveness. High usage might indicate that the feature is valuable to users, suggesting that it should be maintained or enhanced. Low usage might lead to decisions to improve, promote, or remove the feature. 
+
+Q9: In the last month, what percentage of users payed for an order through the Apple pay option? 
+
+This is a Type 3 business question because it analyzes the usage data of a specific payment feature Apple Pay. Understanding the percentage of users opting for this payment method directly informs decisions on feature management, such as whether to maintain, update, or phase out the payment option based on its usage and impact on the app’s success. 
+
+Q10: How many are the average daily interactions for each feature (search filters, Surprise Box categories, payment options) across all users? 
+
+This is a Type 3 Business Question because it involves analyzing aggregated data to uncover patterns or trends related to user behavior. The question seeks to understand the average daily interactions for specific features (search filters, Surprise Box categories, payment options) across all users, which requires data collection, statistical analysis, and possibly identifying correlations. Type 3 questions are typically exploratory, requiring more in-depth data analysis to provide actionable insights for improving user experience or optimizing feature usage. 
+
+## Type 4 
+
+Q11: Currently, in which zone does the tourist segment order the larger amount of food? 
+
+This is a type 4 question as this information can be useful for restaurants (3rd party) to understand their customer segments and target their needs and wants. 
+
+Q12: Historically, what food categories have been the most popular within the app and how has this popularity evolved across time for each category? 
+
+This is a type 4 question because the information gathered can be useful for restaurants, health entities, statistical agencies, etc.  (3rd parties) to understand their customers/citizens/population and generate valuable insights. 
+
+Q13: In the last month, what was the average order value per user, and how many mystery boxes did they order? 
+
+This is a type 5 question because it is meant to answer more than one topic from the other four types (type 3 + type 4). Type 3 because the information will answer how popular is the mystery box feature with the users (if it’s not that popular then it may be removed). Type 4 because the average order value per user is valuable information that can be used by restaurants, statistical agencies or other third parties to understand their target public. 
+
+Q14: Historically, what do the users that order the most, in terms of monetary value, have in common? 
+
+This is a type 5 question because it is meant to answer more than one topic from the other four types (type 2 + type 4). Type 2 because the answer to the question can be used to show recommendations to users based on what other users like them have ordered and liked. Type 4 because the information gathered can be used by restaurants, statistical agencies or other third parties to better understand their target public. 
+
 # 7. VD MAP
 
 # 8. Functional scenarios
