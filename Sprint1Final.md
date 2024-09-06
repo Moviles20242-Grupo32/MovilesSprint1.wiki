@@ -129,6 +129,16 @@ This is a type 5 question because it is meant to answer more than one topic from
 
 # 9. Quality scenarios
 
+### QS1: 
+
+| **Scenario name**         | Registration request submission                                      |
+|---------------------------|----------------------------------------------------------------------|
+| **Quality attributes**     | Performance, Responsiveness                                          |
+| **App status and context** | The mobile app is on the registration page, and the client is filling out the registration form under normal operating conditions. |
+| **Changes in context**     | The client submits a registration request                            |
+| **System reaction**        | The system confirms successful registration within 3 seconds         |
+
+
 ### QS13:
 
 | **Scenario Name**         | High Demand Scalability                                                                 |
