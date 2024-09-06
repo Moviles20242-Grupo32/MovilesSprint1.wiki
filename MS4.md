@@ -54,8 +54,8 @@ Pick up coordination:
 <img width="360" alt="Captura de pantalla 2024-08-30 a la(s) 10 52 23 a  m" src="https://github.com/user-attachments/assets/00a7450a-d449-4d2c-806b-f058205bbe76">
 
 # 3. PAS
-<img width="703" alt="Captura de pantalla 2024-08-30 a las 9 42 57 p  m" src="https://github.com/user-attachments/assets/9eb1c884-6e56-40c5-865d-87a2209341f3">
-<img width="698" alt="Captura de pantalla 2024-08-30 a las 9 43 25 p  m" src="https://github.com/user-attachments/assets/fdf16648-075c-42da-b596-2514624c1462">
+<img width="667" alt="Screenshot 2024-09-06 at 11 17 58 AM" src="https://github.com/user-attachments/assets/b7c19f3f-96b9-44a2-a7dd-b4e771cd3f5a">
+<img width="564" alt="Screenshot 2024-09-06 at 11 20 34 AM" src="https://github.com/user-attachments/assets/7c93195b-c44f-4887-9122-5d76f11ef9e5">
 
 
 
