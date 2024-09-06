@@ -48,6 +48,9 @@ Supporting Sustainable Development: Our approach aligns with global sustainabili
 
 <img width="421" alt="Captura de pantalla 2024-09-05 a la(s) 3 48 56 p  m" src="https://github.com/user-attachments/assets/b72e16f6-18c4-4afc-9959-a3643d5d0a6e">
 
+![Empathy touris](https://github.com/user-attachments/assets/09268abf-7c67-40d6-8f05-1ab6d706e0d5)
+
+
 # 6. Business questions
 
 ## Type 1 
