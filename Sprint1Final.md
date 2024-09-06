@@ -50,7 +50,7 @@ Supporting Sustainable Development: Our approach aligns with global sustainabili
 
 <img width="421" alt="Captura de pantalla 2024-09-05 a la(s) 3 48 56 p  m" src="https://github.com/user-attachments/assets/4509c24d-0f28-4351-aa88-53e4aebaefc8"> 
 
-<img width="421" alt="Captura de pantalla 2024-09-05 a la(s) 3 48 56 p  m" src="ttps://github.com/user-attachments/assets/61e930b0-6d57-4756-a14b-e1dcfb962f6b"> 
+<img width="421" alt="Captura de pantalla 2024-09-05 a la(s) 3 48 56 p  m" src="https://github.com/Moviles20242-Grupo32/MovilesSprint1/blob/main/Empathy%20touris.png"> 
 
 
 
