@@ -138,31 +138,174 @@ This is a type 5 question because it is meant to answer more than one topic from
 
 # 8. Functional scenarios
 
-Los escenarios funcionales que creamos los estructuramos de la siguiente manera:  role, user action, system response, execution context, y why it generates value. 
+Los escenarios funcionales que creamos los estructuramos de la siguiente manera:  role, user action, system response, execution context, why it generates value. 
 
-FS1: Juanita, an environmental conscious user, opens the app, and the system responds by loading the log in and then the home screen, displaying available Surprise Boxes and nearby establishments. In this scenario, the user is on the app's main screen. This generates value by providing quick access to eco-friendly food options that help reduce waste. The app’s immediate display of available Surprise Boxes aligns with their sustainability values, making it easier for them to make responsible choices.
+FS1: 
+> An environmental conscious user, opens the app, and the system responds by loading the log in and then the home screen, displaying available Surprise Boxes and nearby establishments. In this scenario, the user is on the app's main screen. This generates value by providing quick access to eco-friendly food options that help reduce waste. The app’s immediate display of available Surprise Boxes aligns with their sustainability values, making it easier for them to make responsible choices.``
 
-FS2: Maria Jose, a work-from-home user, adds a Surprise Box to her cart, and the app confirms the action updating the cart icon with the new item count. She is on the restaurant's page, where the cart icon is visible in the top-right corner. This scenario provides value by offering a seamless and convenient experience, allowing the user to efficiently plan meals during a busy workday without interruptions.
+> Role: Environmental Concern User ``
 
-FS3: Laura, a tourist, taps on the cart icon to view the items, and the app displays the cart with the selected Surprise Box and the total price. She is on the cart page, reviewing her choices before proceeding. This functionality benefits her by offering a clear summary of their selected items and the total cost, helping her make budget-conscious decisions while exploring a new city.
+> User Action: User opens the app. ``
 
-FS4: Mariana, a work-from-home user, proceeds to checkout, and the app presents various payment options. In this scenario, she is at the checkout stage, with payment methods visible. The variety of payment options simplifies the process, allowing her to use digital wallets like Apple Pay for a quick and secure transaction, minimizing disruptions to their workday.
+> System Response: The app loads the home screen, displaying available Surprise Boxes and nearby establishments. ``
 
-FS5: Daniela, an environmentally conscious user, confirms her payment, and the app processes it, updating the order status to "confirmed". The user is completing the purchase with an active internet connection. This generates value by offering peace of mind, as the seamless transaction reassures the user that her actions contribute to reducing food waste.
+> Execution Context: The user is on the app's main screen with an active internet connection. ``
 
-FS6: Monica, a tourist, receives a confirmation message, and the app displays details of the order, including pick-up time and location. The tourist, having completed the purchase, is now on the order confirmation screen. This scenario is valuable , as it provides clear information on when and where to collect her order, ensuring her feel confident navigating unfamiliar environments.
+> Why it generates value: The environmentally conscious user appreciates having quick access to food options that help reduce waste, supporting their values of sustainability. The app’s immediate display of available Surprise Boxes allows them to make eco-friendly choices easily. 
 
-FS7: Chantal, a work-from-home user searches for a restaurant by name, and the app responds by displaying search results matching the query. The work-from-home user is utilizing the search feature. This function saves time, allowing them to quickly find their preferred nearby establishments and make efficient meal purchases during a busy workday.
+FS2: 
 
-FS8: Samuel, a tourist logs into the app, and the system verifies the credentials, logs them in, and redirects them to the home screen, displaying available Surprise Boxes and nearby establishments. The tourist is on the login screen, entering credentials with an active internet connection. This generates value by offering a fast and hassle-free login process, enabling him to quickly access local food deals and enhance their travel experience.
+> A work-from-home user, adds a Surprise Box to her cart, and the app confirms the action updating the cart icon with the new item count. She is on the restaurant's page, where the cart icon is visible in the top-right corner. This scenario provides value by offering a seamless and convenient experience, allowing the user to efficiently plan meals during a busy workday without interruptions.
 
-FS9: Jacobo, an environmentally conscious user registers a new account, and the app collects the necessary information (name, email, password), creates the account, and logs him into the app, redirecting them to the home screen. The user is filling in their details on the registration screen with an active internet connection. This simple registration process encourages the environmentally conscious user to engage with the app’s waste-reduction features, fostering a sense of belonging to a sustainability-driven community.
+> Role: Work From Home User 
 
-FS10: Pablo, a work-from-home user deletes a Surprise Box from their cart, and the app removes it, updating the item count and recalculating the total price. The work-from-home user is on the cart page, managing their selections. This functionality allows him to easily modify his orders, ensuring he purchase only what they need without unnecessary distractions or delays.
+> User Action: User adds a Surprise Box to their cart. 
 
-FS11: Tomas, an environmentally conscious user increases the quantity of a selected Surprise Box, and the app updates the cart to reflect the new quantity, recalculates the total price, and updates the item count. The user is adjusting the item quantity on the cart page. This generates value by allowing the environmentally conscious user to purchase more surplus food, contributing further to waste reduction and enjoying greater savings.
+> System Response: The app confirms the addition with a pop-up message and updates the cart icon to reflect the new item count. 
 
-FS12: William, a tourist, activates the voice reading feature for Surprise Boxes, and the app reads aloud the details, including the restaurant name, price, and pick-up time. The tourist is on the restaurant or Surprise Boxes listing page, using the voice reading feature. This functionality is particularly valuable for tourists, especially those with language barriers or a preference for audio guides, as it makes the app more accessible and allows them to browse food options hands-free.
+> Execution Context: The user is on the restaurant’s page with the cart icon visible in the top right corner of the screen. 
+
+> Why it generates value: This user values convenience. By adding a Surprise Box quickly and receiving instant feedback through the pop-up confirmation, they can efficiently plan meals during their busy workday without leaving their home. 
+
+FS3: 
+
+> A tourist, taps on the cart icon to view the items, and the app displays the cart with the selected Surprise Box and the total price. She is on the cart page, reviewing her choices before proceeding. This functionality benefits her by offering a clear summary of their selected items and the total cost, helping her make budget-conscious decisions while exploring a new city.
+
+> Role: Tourist 
+
+> User Action: User taps on the cart icon to view items. 
+
+> System Response: The app displays the cart, showing the selected Surprise Box and the total price. 
+
+> Execution Context: The user is on the cart page, reviewing the selected items. 
+
+> Why it generates value: Tourists benefit from an easy review of their choices before committing. Seeing the total price in one place helps them make budget-friendly decisions, particularly when traveling in an unfamiliar city. 
+
+FS4: 
+
+> A work-from-home user, proceeds to checkout, and the app presents various payment options. In this scenario, she is at the checkout stage, with payment methods visible. The variety of payment options simplifies the process, allowing her to use digital wallets like Apple Pay for a quick and secure transaction, minimizing disruptions to their workday.
+
+> Role: Work From Home User 
+
+> User Action: User proceeds to checkout. 
+
+> System Response: The app presents payment options, including credit card, PayPal, and Apple Pay. 
+
+> Execution Context: The user is in the checkout process, with payment method options visible. 
+
+> Why it generates value: The variety of payment methods simplifies the checkout process for remote workers, who may prefer digital wallets like Apple Pay for fast and secure transactions, allowing them to complete purchases without interruptions to their work. 
+
+FS5: 
+
+> An environmentally conscious user, confirms her payment, and the app processes it, updating the order status to "confirmed". The user is completing the purchase with an active internet connection. This generates value by offering peace of mind, as the seamless transaction reassures the user that her actions contribute to reducing food waste.
+
+> Role: Environmental Concern User 
+
+> User Action: User confirms the payment. 
+
+> System Response: The app processes the payment, updates the order status to "confirmed," and sends a confirmation email to the user. 
+
+> Execution Context: The user is finalizing the purchase with an active internet connection. 
+
+> Why it generates value: This user appreciates seamless transactions and the peace of mind that comes with receiving confirmation. It assures them that they are making a responsible choice to reduce food waste, reinforcing their eco-conscious habits. 
+
+FS6: 
+
+> A tourist, receives a confirmation message, and the app displays details of the order, including pick-up time and location. The tourist, having completed the purchase, is now on the order confirmation screen. This scenario is valuable , as it provides clear information on when and where to collect her order, ensuring her feel confident navigating unfamiliar environments.
+
+> Role: Tourist 
+
+> User Action: User receives a confirmation message. 
+
+> System Response: The app displays a success message with details of the order, including pick-up time and location. 
+
+> Execution Context: The user has completed the purchase and is now viewing the order confirmation screen. 
+
+> Why it generates value: The clear display of pickup details is crucial for tourists who may be unfamiliar with local practices. It ensures they can retrieve their orders with confidence, enhancing their overall experience in the city. 
+
+FS7: 
+
+> A work-from-home user searches for a restaurant by name, and the app responds by displaying search results matching the query. The work-from-home user is utilizing the search feature. This function saves time, allowing them to quickly find their preferred nearby establishments and make efficient meal purchases during a busy workday.
+
+> Role: Work From Home User 
+
+> User Action: User searches for a restaurant by name. 
+
+> System Response: The app displays search results matching the user’s query. 
+
+> Execution Context: The user is using the search feature with an active internet connection. 
+
+> Why it generates value: The search feature allows users to find their favorite nearby establishments quickly, saving time during their workday and allowing them to make purchases efficiently while working from home. 
+
+FS8: 
+
+> A tourist logs into the app, and the system verifies the credentials, logs them in, and redirects them to the home screen, displaying available Surprise Boxes and nearby establishments. The tourist is on the login screen, entering credentials with an active internet connection. This generates value by offering a fast and hassle-free login process, enabling him to quickly access local food deals and enhance their travel experience.
+
+> Role: Tourist 
+
+> User Action: User logs in to the app. 
+
+> System Response: The app verifies the user’s credentials, logs them in, and redirects them to the home screen, displaying available Surprise Boxes and nearby establishments. 
+
+> Execution Context: The user is on the login screen, entering their credentials with an active internet connection. 
+
+> Why it generates value: Tourists need a hassle-free login process to access food deals while exploring. Quick login ensures they can immediately begin browsing local food options, enhancing their travel experience. 
+
+FS9: 
+
+> An environmentally conscious user registers a new account, and the app collects the necessary information (name, email, password), creates the account, and logs him into the app, redirecting them to the home screen. The user is filling in their details on the registration screen with an active internet connection. This simple registration process encourages the environmentally conscious user to engage with the app’s waste-reduction features, fostering a sense of belonging to a sustainability-driven community.
+
+> Role: Environmental Concern User 
+
+> User Action: User registers a new account. 
+
+> System Response: The app collects the required information (name, email, password, etc.), creates a new user account, and logs the user into the app, redirecting them to the home screen. 
+
+> Execution Context: The user is on the registration screen, filling in their details with an active internet connection. 
+
+> Why it generates value: Registering quickly encourages environmental concern users to engage more readily with the app’s waste-reduction features, helping them feel part of a larger movement toward sustainability. 
+
+FS10: 
+
+> Pablo, a work-from-home user deletes a Surprise Box from their cart, and the app removes it, updating the item count and recalculating the total price. The work-from-home user is on the cart page, managing their selections. This functionality allows him to easily modify his orders, ensuring he purchase only what they need without unnecessary distractions or delays.
+
+> Role: Work From Home User 
+
+> User Action: User deletes a Surprise Box from their cart. 
+
+> System Response: The app removes the selected Surprise Box from the cart, updates the item count, and recalculates the total price. 
+
+> Execution Context: The user is on the cart page, managing their selected items with an active internet connection. 
+
+> Why it generates value: Efficient cart management lets busy remote workers easily adjust their orders, ensuring that they only purchase what fits their current meal needs without extra distractions. 
+
+FS11: 
+
+> Tomas, an environmentally conscious user increases the quantity of a selected Surprise Box, and the app updates the cart to reflect the new quantity, recalculates the total price, and updates the item count. The user is adjusting the item quantity on the cart page. This generates value by allowing the environmentally conscious user to purchase more surplus food, contributing further to waste reduction and enjoying greater savings.
+
+> Role: Environmental Concern User 
+
+> User Action: User increases the quantity of a selected Surprise Box type. 
+
+> System Response: The app updates the cart to reflect the new quantity of the selected Surprise Box, recalculates the total price, and updates the item count. 
+
+> Execution Context: The user is on the cart page, adjusting the quantity of items with an active internet connection. 
+
+> Why it generates value: Increasing the quantity of surplus food purchased helps environmentally concerned users feel they are contributing more to reducing waste, while also benefiting from greater savings. 
+
+FS12: 
+
+> William, a tourist, activates the voice reading feature for Surprise Boxes, and the app reads aloud the details, including the restaurant name, price, and pick-up time. The tourist is on the restaurant or Surprise Boxes listing page, using the voice reading feature. This functionality is particularly valuable for tourists, especially those with language barriers or a preference for audio guides, as it makes the app more accessible and allows them to browse food options hands-free.
+
+> Role: Tourist 
+
+> User Action: User activates the voice reading feature for Surprise Boxes. 
+
+> System Response: The app begins reading aloud the details of the Surprise Boxes available, including the restaurant name, price, and pickup time. 
+
+> Execution Context: The user is on the restaurant or Surprise Boxes listing page and activates the voice reading feature with an active internet connection. 
+
+> Why it generates value: Tourists who may struggle with language barriers or prefer audio guides find value in the voice feature, as it makes the app more accessible and allows them to browse food options hands-free. 
 
 # 9. Quality scenarios
 
