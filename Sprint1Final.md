@@ -112,6 +112,7 @@ Q14: Historically, what do the users that order the most, in terms of monetary v
 This is a type 5 question because it is meant to answer more than one topic from the other four types (type 2 + type 4). Type 2 because the answer to the question can be used to show recommendations to users based on what other users like them have ordered and liked. Type 4 because the information gathered can be used by restaurants, statistical agencies or other third parties to better understand their target public. 
 
 # 7. VD MAP
+[VD MAP S1](https://github.com/Moviles20242-Grupo32/MovilesSprint1/blob/main/VD%20Map%20Foodies%20S1.drawio.pdf)
 
 # 8. Functional scenarios
 
