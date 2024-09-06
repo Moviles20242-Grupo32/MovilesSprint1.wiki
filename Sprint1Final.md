@@ -58,6 +58,8 @@ Supporting Sustainable Development: Our approach aligns with global sustainabili
 
 <img width="421" alt="Untitled mural_2024-09-06_15-35-05" src="https://github.com/user-attachments/assets/93f00309-30bf-443d-ae2e-9f4a5047fda4"> 
 
+<img width="564" alt="Screenshot 2024-09-06 at 1 04 22 PM" src="https://github.com/user-attachments/assets/deb1e439-d5b0-4957-b230-a2f780b55562">
+
 # 6. Business questions
 
 ## Type 1 
