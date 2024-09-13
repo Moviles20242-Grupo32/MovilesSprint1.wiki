@@ -1,5 +1,13 @@
 # 1. Value proposition
 
+We aim to tackle food waste by targeting surplus food from restaurants, bakeries, and other food establishments during what we call "extreme hours." These are times when businesses, based on their demand patterns, know certain food items won't sell or ingredients are nearing expiration. To minimize waste and simplify the process for businesses, these items will be offered in Surprise Boxes at a 50% discount.
+
+The key innovation is the Surprise Box format, where customers select the establishment but not the specific food items, ensuring an easy, low-effort process for the businesses while guaranteeing customers a variety of food. For example, a surprise box from an Italian restaurant could include a slice of pepperoni pizza, a piece of focaccia, and a bowl of salad.
+
+This model eliminates food waste while providing affordable, high-quality meals to customers. With no delivery service, users pick up their orders, keeping costs low. The app’s user-friendly interface allows customers to easily search, purchase, and collect surplus food, offering secure payments and a convenient way to reduce both food waste and their meal costs.
+
+Next, we describe the difference between our main competitors or related businesses and foodies:
+
 Too Good To Go: Allows users to buy unsold food at the end of the day from restaurants and supermarkets at a reduced price.
 
 Foodies: Operates in Latin America, being a pioneer in the market.
