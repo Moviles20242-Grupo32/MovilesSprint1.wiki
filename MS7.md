@@ -36,4 +36,7 @@ Phenix: Phenix works with supermarkets and restaurants to reduce food waste by s
 Foodies is more consumer-focused, catering to those looking to save money while enjoying quality food from restaurants and bakeries, rather than encompassing the donation aspect as well.
 
 
-2. 
+# 2. Prototype 12 views
+
+https://www.figma.com/proto/0zHV4u6UxnaV1vlY1Ou8tk/Foodies?node-id=5-626&node-type=canvas&t=ZIkwXkwAPahVs5NW-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A4&show-proto-sidebar=1
+
