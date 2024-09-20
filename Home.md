@@ -8,3 +8,4 @@ Welcome to the MovilesApp wiki!
 
 # Sprint 2:
 ## [Micro Sprint 6](https://github.com/DanielaUribe2001/MovilesApp/wiki/MS6)
+## [Micro Sprint 7](https://github.com/DanielaUribe2001/MovilesApp/wiki/MS7)
