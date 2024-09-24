@@ -114,15 +114,18 @@ Stablished rule sets
 
 ## **10. Individual**
 
--Swift
+* Swift
 Milestones
+
 <img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 55 42 p  m" src="https://github.com/user-attachments/assets/f7be541b-c5cf-4054-af4c-90efffa2d82b">
 
 Board
+
 <img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 53 22 p  m" src="https://github.com/user-attachments/assets/cce86429-e1af-4931-a52a-4a541902ffad">
 
 
--Kotlin
+* Kotlin
+
 Milestones
 
 Board
