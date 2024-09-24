@@ -1,4 +1,4 @@
-**# Sprint2**
+# **Sprint2**
 
 **## 1. Business questions**
 
