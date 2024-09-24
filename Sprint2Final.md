@@ -1,5 +1,7 @@
 # **Sprint2**
 
+Pre: Repos explanation-> We are not storing locally anything, therefore, we don't have a repository for the back. All the information about events functions through Firebase Analytics. Also, we manage the backend of the analytics engine and the front through FirebaseAnalytics, so we don't have a repo for the analytics part either. We explained this situation to our professor Mario, and he told us it was okay to have only one.
+
 ## **1. Business questions**
 
 1.1 How many are the average daily interactions for search filters across all users?
