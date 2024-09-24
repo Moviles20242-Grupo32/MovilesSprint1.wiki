@@ -11,7 +11,7 @@ This is a Type 3 Business Question because it involves analyzing aggregated data
 This is a type 2 question because it directly relates to the user’s purchasing behavior and interaction with the app. The information collected from this question can be used to enhance the users daily experience by showing the users' favorite box. The original question was related to users who ordered the same box more than twice, which could be interpreted as their favorite box.
 
 1.3 Over the past month, how many seconds does it take a user to search for, select, and aggregate products to create a new order?
-* Q6 from Sprint1
+*Q6 from Sprint1
 This is a Type 3 question because it focuses on user interaction with the app features, specifically measuring how efficiently users can complete a task (creating a new order). The insights gained from this data can directly inform changes to the user interface or experience, such as optimizing search functionality or streamlining the selection process, thereby improving daily usage for users. We just changed the word delivery for order, regarding the question in Sprint1.
 
 1.4 TO DO
@@ -40,10 +40,12 @@ Our data pipeline is based on Firebase. Firebase allows to register events and p
 
 Business question 1.1: We generate an event each time the user uses the search bar. Specifically, when 0.8 seconds pass, and the user hasn't typed anything else. This event is sent to Firebase Analytics, along with the parameter search_term, which is basically what the user searched for. We sent this information to the analytics Dashboard, which allows us to show various important metrics: the amount of users that have used it in the past 30 days, the average amount of time a users has used it and the average amount of times a user uses it per session. We also generated a report, which shows out of all users the amount of users that used this feature. An example of this is showed bellow.
 
-![WhatsApp Image 2024-09-22 at 8 12 29 PM](https://github.com/user-attachments/a
-![WhatsApp Image 2024-09-22 at 8 12 29 PM (1)](https://github.com/user-attachments/assets/3ee5d8e1-e4fb-45ea-81c7-6f8635217354)
-ssets/33f0e0df-b14f-4d86-8fd3-5b407b38824e)
-![WhatsApp Image 2024-09-22 at 8 12 29 PM (2)](https://github.com/user-attachments/assets/34410d4e-d023-4099-be09-f74f0ddd9682)
+<img width="350" alt="WhatsApp Image 2024-09-22 at 8 12 29 PM" src="https://github.com/user-attachments/assets/dd503549-ff53-48b7-b794-1089559b71ca">
+
+<img width="350" alt="WhatsApp Image 2024-09-22 at 8 12 29 PM (1)" src="https://github.com/user-attachments/assets/9d9b96f1-b296-4d57-a68d-aac14b84743b">
+
+<img width="350" alt="WhatsApp Image 2024-09-22 at 8 12 29 PM (2)" src="https://github.com/user-attachments/assets/b28fc5a8-111f-4e74-87f0-39db05c7ed4b">
+
 
 Business question 1.2: In this case, we each box, or as we call it in our model, Item, has an attribute that indicates the amount of times it has been ordered. It is updated each time and order is generated. This information is updated in Firebase. When a user opens the app, all the items from Firebase are fetched and a search for the item that has been ordered the most is done. Later, a special banner is placed on top of the most ordered box, or the favorite box.
 
@@ -55,13 +57,76 @@ Business question 1.5: TO DO
 
 ## **6. Architectural and design patterns**
 
+Class diagram TO DO
+
+Components diagram
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 32 50 p  m" src="https://github.com/user-attachments/assets/576e57a2-205a-40ec-ba92-7bf64668ceae">
+
+Deployment diagram TO DO
+
+
 6.1 Architectural pattern: we implemented a MVVM architecture. 
 
-The model 
+The image shows the distribution of the files in the 3 parts. The Registration and Login views communicate with AuthViewModel, which communicates with the User in model. The Home, Profile and Cart views communicate with HomeViewModel, which communicates with Cart and Item in the Model.
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 33 57 p  m" src="https://github.com/user-attachments/assets/f5f0064b-4aca-4ed0-bf44-fe2b57b3e399">
 
-6.2 Design pattern 1
+6.2 Design pattern 1 Service Adapter: we implemented a service adapter that is in charge of managing any access to the data base. It is called by AuthViewModel regarding authentication and user informations and it is called by HomeViewModel to manage anything related to the boxes and the orders. It is built in a class called DatabaseManager.
 
-6.3 Design pattern 2
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 45 33 p  m" src="https://github.com/user-attachments/assets/b49c911c-12bf-477b-81f4-e51b000ad0ea">
+
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 45 48 p  m" src="https://github.com/user-attachments/assets/a86c62f6-cadb-4702-9ed5-5a3a30a57199">
 
 
+6.3 Design pattern 2 Singleton: to avoid confusions by having 2 instances that manage the data base we implemented the singleton pattern in the service adapter.
+
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 46 09 p  m" src="https://github.com/user-attachments/assets/9c31658e-73e6-4710-b8d6-42baa0f8c76f">
+
+
+## **7. Views**
+
+Swift:
+
+1. Login, Register, Profile
+
+2. Home
+
+3. Cart
+
+
+Kotlin:
+
+1. Login, Register, Profile
+
+2. Home
+
+3. Cart
+
+
+## **8. Quality attributes** TO DO
+
+
+## **9. Collaboration**
+
+Stablished rule sets
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 50 34 p  m" src="https://github.com/user-attachments/assets/25912379-03c6-46da-8b7c-2ed28b2a0d8c">
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 51 02 p  m" src="https://github.com/user-attachments/assets/a1b31254-eacc-42ea-8540-cfad88219bf8">
+
+
+## **10. Individual**
+
+-Swift
+Milestones
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 55 42 p  m" src="https://github.com/user-attachments/assets/f7be541b-c5cf-4054-af4c-90efffa2d82b">
+
+Board
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 53 22 p  m" src="https://github.com/user-attachments/assets/cce86429-e1af-4931-a52a-4a541902ffad">
+
+
+-Kotlin
+Milestones
+
+Board
+
+
+## **11. Ethical component**
 
