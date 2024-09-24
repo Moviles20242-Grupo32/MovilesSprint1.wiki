@@ -1,6 +1,6 @@
 # **Sprint2**
 
-**## 1. Business questions**
+## **1. Business questions**
 
 1.1 How many are the average daily interactions for search filters across all users?
 *Adaptation from Q10 in Sprint1
@@ -18,13 +18,13 @@ This is a Type 3 question because it focuses on user interaction with the app fe
 
 1.5 TO DO
 
-## 2. Analytics pipeline TO DO
+## **2. Analytics pipeline TO DO**
 
-## 3. Architectural design TO DO
+## **3. Architectural design TO DO**
 
 Rationale:
 
-## 4. Features
+## **4. Features**
 
 * Sensor: user's location
 * Type 2 question: indicate the box that was the most ordered in the past month by all users. The data about the orders would be collected in Firebase and then, the information is retrieved to search for the most ordered box.It would be showed as a banner on top of the box.
@@ -34,7 +34,7 @@ Rationale:
 * External services: the app retrieves information of the boxes from Firestore and sends the completed orders
 * Business questions: registers events to complete business questions
 
-5. Implementation of data pipeline and business questions
+## **5. Implementation of data pipeline and business questions**
 
 Our data pipeline is based on Firebase. Firebase allows to register events and parameters related to this events through Firebase Analytics. These events are stored in Firebase in the analytics section, that will serve as the backend. Depending on the business question, we create audiences (which are groups of users related to specific events). Also, we use the Firebase Analytics front, in which we develop graphs and reports.
 
@@ -53,7 +53,7 @@ Business question 1.4: TO DO
 
 Business question 1.5: TO DO
 
-## 6. Architectural and design patterns
+## **6. Architectural and design patterns**
 
 6.1 Architectural pattern: we implemented a MVVM architecture. 
 
