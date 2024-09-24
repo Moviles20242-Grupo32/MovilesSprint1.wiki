@@ -69,6 +69,7 @@ Deployment diagram TO DO
 
 The image shows the distribution of the files in the 3 parts. The Registration and Login views communicate with AuthViewModel, which communicates with the User in model. The Home, Profile and Cart views communicate with HomeViewModel, which communicates with Cart and Item in the Model.
 <img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 33 57 p  m" src="https://github.com/user-attachments/assets/f5f0064b-4aca-4ed0-bf44-fe2b57b3e399">
+Rationale: this architecture allow us to assign each component a clear responsibility and make the codebase easier to understand and maintain. Regarding Swift, SwiftUI supports reactive programming, MVVM allows for automatic UI updates when data changes. Also, SwiftUI uses bindings and @Published properties to automatically update views, creating a smoother user experience. SwiftUI naturally aligns with MVVM due to its reactive nature. MVVM allows for simpler and more intuitive SwiftUI code, leveraging property wrappers like @State, @ObservedObject, and @Published for efficient state management.
 
 6.2 Design pattern 1 Service Adapter: we implemented a service adapter that is in charge of managing any access to the data base. It is called by AuthViewModel regarding authentication and user informations and it is called by HomeViewModel to manage anything related to the boxes and the orders. It is built in a class called DatabaseManager.
 
@@ -76,10 +77,14 @@ The image shows the distribution of the files in the 3 parts. The Registration a
 
 <img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 45 48 p  m" src="https://github.com/user-attachments/assets/a86c62f6-cadb-4702-9ed5-5a3a30a57199">
 
+Rationale: this patter allows us to decouple the manipulation of the data base from actions in the View and ViewModel. Also, all the logic related to Firestore is managed in the same place. Additionally, if we needed to change the data base it would be easier. 
+
 
 6.3 Design pattern 2 Singleton: to avoid confusions by having 2 instances that manage the data base we implemented the singleton pattern in the service adapter.
 
 <img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 46 09 p  m" src="https://github.com/user-attachments/assets/9c31658e-73e6-4710-b8d6-42baa0f8c76f">
+
+Rationale: this pattern ensures that there is only one instance of the database manager that can be accessed globally throughout the application. This simplifies access to the database without needing to pass instances between different components or views.
 
 
 ## **7. Views**
