@@ -16,7 +16,9 @@ This is a type 2 question because it directly relates to the user’s purchasing
 *Q6 from Sprint1
 This is a Type 3 question because it focuses on user interaction with the app features, specifically measuring how efficiently users can complete a task (creating a new order). The insights gained from this data can directly inform changes to the user interface or experience, such as optimizing search functionality or streamlining the selection process, thereby improving daily usage for users. We just changed the word delivery for order, regarding the question in Sprint1.
 
-1.4 TO DO
+1.4 What is the average value per order in the last month?
+*Adaptation from q13 in Sprint1
+
 
 1.5 TO DO
 
