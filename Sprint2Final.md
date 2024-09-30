@@ -17,8 +17,8 @@ This is a type 2 question because it directly relates to the user’s purchasing
 This is a Type 3 question because it focuses on user interaction with the app features, specifically measuring how efficiently users can complete a task (creating a new order). The insights gained from this data can directly inform changes to the user interface or experience, such as optimizing search functionality or streamlining the selection process, thereby improving daily usage for users. We just changed the word delivery for order, regarding the question in Sprint1.
 
 1.4 What is the average value per order in the last month?
-*Adaptation from q13 in Sprint1
-
+*Adaptation from Q13 in Sprint1
+This is a type 4 question because it focuses on information that can be used by the company or third-party companies to take advantage of. In this case, knowing the average order amount it is possible to know how much are the users willing to pay for certain services and it can be used to benefit the app or sell this information to third-parties such as restaurants or hotels to gain valuable insights of possible customers.
 
 1.5 TO DO
 
