@@ -66,8 +66,9 @@ Class diagram TO DO
 Components diagram
 <img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 32 50 p  m" src="https://github.com/user-attachments/assets/576e57a2-205a-40ec-ba92-7bf64668ceae">
 
-Deployment diagram TO DO
+Deployment diagram 
 
+![Deployment](https://github.com/user-attachments/assets/a2109817-9ea5-4190-89f7-35e1a9fc51a2)
 
 6.1 Architectural pattern: we implemented a MVVM architecture. 
 
