@@ -34,13 +34,13 @@ This is a type 4 question because it focuses on information that can be used by 
 
 1.5 TO DO
 
-## **2. Analytics pipeline TO DO**
+## **2. Analytics pipeline**
 
 ## **3. Architectural design**
 
 *Mario told us that we could repeat patterns in each app, so both 3 patterns are implemented in both apps.
 
-Class diagram TO DO
+Class diagram
 
 Components diagram
 
