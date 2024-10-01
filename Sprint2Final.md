@@ -97,6 +97,9 @@ Rationale: this patter allows us to decouple the manipulation of the data base f
 
 <img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 46 09 p  m" src="https://github.com/user-attachments/assets/9c31658e-73e6-4710-b8d6-42baa0f8c76f">
 
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 46 09 p  m" src="https://github.com/user-attachments/assets/d2a6999a-9d06-4142-9022-29864dda8494">
+
+
 Rationale: this pattern ensures that there is only one instance of the database manager that can be accessed globally throughout the application. This simplifies access to the database without needing to pass instances between different components or views.
 
 
