@@ -139,7 +139,7 @@ Explanation in literal 3
 <img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 19 09" src="https://github.com/user-attachments/assets/4d1af385-9a64-423e-94fb-a9803ba28ea9">
 
 
-3. Cart
+* 3. Cart
 
 <img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 19 20" src="https://github.com/user-attachments/assets/34e52f3f-d92a-4e8a-bdce-5bb74594ce83">
 
