@@ -4,8 +4,11 @@ Pre: Repos explanation-> We are not storing locally anything, therefore, we don'
 
 Links:
 Repo Swift: https://github.com/Moviles20242-Grupo32/SwiftSprint2/settings/access
+
 Repo Kotlin: https://github.com/Moviles20242-Grupo32/KotlinSprint2
+
 Project Swift: https://github.com/orgs/Moviles20242-Grupo32/projects/3
+
 Project Kotlin: https://github.com/orgs/Moviles20242-Grupo32/projects/4
 
 ## **1. Business questions**
