@@ -161,11 +161,11 @@ Explanation in literal 3
 
 * 2. Home
 
-![Screenshot_20241001_135247_Foodies](https://github.com/user-attachments/assets/b66feaaa-4ab3-47aa-a0c8-e178f056b0a8)
+<img width="400" alt="home" src="https://github.com/user-attachments/assets/22daabd4-62a9-4526-8f6d-f1025af828db">
 
 * 3. Cart
 
-![Screenshot_20241001_133603_Foodies](https://github.com/user-attachments/assets/22daabd4-62a9-4526-8f6d-f1025af828db)
+<img width="400" alt="cart" src="https://github.com/user-attachments/assets/b66feaaa-4ab3-47aa-a0c8-e178f056b0a8">
 
 
 ## **8. Functionalities**
