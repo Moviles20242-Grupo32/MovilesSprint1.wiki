@@ -55,7 +55,7 @@ Business question 1.2: In this case, we each box, or as we call it in our model,
 
 Business question 1.3: We generate an event each time the user adds a product to the cart and each time the user clicks on the button to proceed to checkout. We use the information captured in this events to calculate the average time the user takes to select his/her products and proceed to checkout. This information is sent to Firebase Analytics as a single variable with the elapsed time (in seconds) since the user first clicked a product to add it to the cart until the user is ready to create his/her order and clicks on the proceed to checkout button. We send this information to the analytics Dashboard, which allows us to show a relevant metric: the ratio of the amount of users that take more than 10 seconds to create an order as compared to the rest of the users.
 
-<img width="1058" alt="Captura de pantalla 2024-10-01 a la(s) 9 38 20 a  m" src="https://github.com/user-attachments/assets/ef744b6f-fe70-4733-87be-5e67c4c67c70">
+<img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 9 38 20 a  m" src="https://github.com/user-attachments/assets/ef744b6f-fe70-4733-87be-5e67c4c67c70">
 
 Business question 1.4: TO DO
 
