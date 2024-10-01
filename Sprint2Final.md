@@ -178,6 +178,9 @@ Swift
 
 Kotlin
 
+<img width="400" alt="Sensor" [src="https://github.com/user-attachments/assets/3eaa0560-bf86-4942-a2b5-6bed1920b8ae](https://github.com/user-attachments/assets/8ca47388-ead2-492f-ad43-d64b00ad7d18)">
+
+
 ### b) Type2
 
 Swift
@@ -185,6 +188,8 @@ Swift
 <img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 23 16 a  m" src="https://github.com/user-attachments/assets/21a8e9cf-f4af-4815-8ddc-149da1858275">
 
 Kotlin
+
+<img width="400" alt="Sensor" [src="https://github.com/user-attachments/assets/3eaa0560-bf86-4942-a2b5-6bed1920b8ae](https://github.com/user-attachments/assets/8ca47388-ead2-492f-ad43-d64b00ad7d18)">
 
 ### c) Context aware
 
@@ -194,6 +199,9 @@ Swift
 
 Kotlin
 
+<img width="400" alt="Sensor" [src="https://github.com/user-attachments/assets/3eaa0560-bf86-4942-a2b5-6bed1920b8ae](https://github.com/user-attachments/assets/8ca47388-ead2-492f-ad43-d64b00ad7d18)">
+
+
 ### d) Smart Features
 
 Swift
@@ -201,6 +209,8 @@ Swift
 <img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 37 24 a  m" src="https://github.com/user-attachments/assets/9b3405f2-d6c1-4584-b124-05ae80c5f2e4">
 
 Kotlin
+
+<img width="400" alt="Sensor" [src="https://github.com/user-attachments/assets/3eaa0560-bf86-4942-a2b5-6bed1920b8ae](https://github.com/user-attachments/assets/8ca47388-ead2-492f-ad43-d64b00ad7d18)">
 
 ### e) Authentication
 
