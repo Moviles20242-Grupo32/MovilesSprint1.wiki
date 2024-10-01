@@ -68,7 +68,7 @@ Components diagram
 
 Deployment diagram 
 
-![Deployment](https://github.com/user-attachments/assets/a2109817-9ea5-4190-89f7-35e1a9fc51a2)
+![Deployment Diagram](https://github.com/user-attachments/assets/9d3aeba5-3244-41fd-8d32-14b06a227a57)
 
 6.1 Architectural pattern: we implemented a MVVM architecture. 
 
