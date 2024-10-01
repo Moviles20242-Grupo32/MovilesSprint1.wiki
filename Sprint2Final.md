@@ -158,11 +158,11 @@ Explanation in literal 3
 **Kotlin:**
 
 * 1. Login, Register, Profile
-![Screenshot_20241001-144054_Foodies](https://github.com/user-attachments/assets/eda77f8d-8e75-438b-a231-fac07a0fefcd)
-![Screenshot_20241001-144047_Foodies](https://github.com/user-attachments/assets/5c01ffb3-7c38-4f8a-802b-a420c88f5543)
-![Screenshot_20241001-144108_Foodies](https://github.com/user-attachments/assets/ba1fa54b-f6b5-45ba-b891-0f4b2340423c)
-![Screenshot_20241001-144142_Foodies](https://github.com/user-attachments/assets/e0bb39c3-22c0-49ae-bbe9-59d554882b5b)
 
+<img width="400" alt="login" src="https://github.com/user-attachments/assets/eda77f8d-8e75-438b-a231-fac07a0fefcd">
+<img width="400" alt="login" src="https://github.com/user-attachments/assets/5c01ffb3-7c38-4f8a-802b-a420c88f5543">
+<img width="400" alt="login" src="https://github.com/user-attachments/assets/ba1fa54b-f6b5-45ba-b891-0f4b2340423c">
+<img width="400" alt="login" src="https://github.com/user-attachments/assets/e0bb39c3-22c0-49ae-bbe9-59d554882b5b">
 
 
 * 2. Home
