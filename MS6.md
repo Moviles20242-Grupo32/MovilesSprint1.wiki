@@ -96,7 +96,7 @@ Link canva
 https://www.canva.com/design/DAGPXrDdWsc/dOrAXLe_o-G5wPf4DdTr6A/edit 
 
 Link figma
-https://www.figma.com/proto/0zHV4u6UxnaV1vlY1Ou8tk/Foodies?node-id=5-626&node-type=canvas&t=ZIkwXkwAPahVs5NW-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A4&show-proto-sidebar=1 
+https:https://www.figma.com/proto/0zHV4u6UxnaV1vlY1Ou8tk/Foodies?node-id=0-1&node-type=canvas&t=TwjlUEQtaex3HA6K-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2%3A4
 
 ## v) Navigational patterns
 
