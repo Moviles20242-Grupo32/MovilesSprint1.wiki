@@ -85,6 +85,11 @@ Rationale: this architecture allow us to assign each component a clear responsib
 
 <img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 45 48 p  m" src="https://github.com/user-attachments/assets/a86c62f6-cadb-4702-9ed5-5a3a30a57199">
 
+![image](https://github.com/user-attachments/assets/da5e300c-31c0-4332-85b0-92c970ad7764)
+
+![image](https://github.com/user-attachments/assets/d4e94df6-b62c-4cbe-a009-350554e1a63a)
+
+
 Rationale: this patter allows us to decouple the manipulation of the data base from actions in the View and ViewModel. Also, all the logic related to Firestore is managed in the same place. Additionally, if we needed to change the data base it would be easier. 
 
 
