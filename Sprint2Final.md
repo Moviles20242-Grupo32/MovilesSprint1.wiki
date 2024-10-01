@@ -24,9 +24,50 @@ This is a type 4 question because it focuses on information that can be used by 
 
 ## **2. Analytics pipeline TO DO**
 
-## **3. Architectural design TO DO**
+## **3. Architectural design **
 
-Rationale:
+Class diagram TO DO
+
+Components diagram
+
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 32 50 p  m" src="https://github.com/user-attachments/assets/576e57a2-205a-40ec-ba92-7bf64668ceae">
+
+Deployment diagram 
+
+![Deployment Diagram](https://github.com/user-attachments/assets/9d3aeba5-3244-41fd-8d32-14b06a227a57)
+
+3.1 Architectural pattern: we implemented a MVVM architecture. 
+
+The image shows the distribution of the files in the 3 parts. The Registration and Login views communicate with AuthViewModel, which communicates with the User in model. The Home, Profile and Cart views communicate with HomeViewModel, which communicates with Cart and Item in the Model.
+
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 33 57 p  m" src="https://github.com/user-attachments/assets/f5f0064b-4aca-4ed0-bf44-fe2b57b3e399">
+
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 33 57 p  m" src="https://github.com/user-attachments/assets/1480e529-89d7-496c-ac2d-ca6532b1c177">
+
+Rationale: this architecture allow us to assign each component a clear responsibility and make the codebase easier to understand and maintain. Regarding Swift, SwiftUI supports reactive programming, MVVM allows for automatic UI updates when data changes. Also, SwiftUI uses bindings and @Published properties to automatically update views, creating a smoother user experience. SwiftUI naturally aligns with MVVM due to its reactive nature. MVVM allows for simpler and more intuitive SwiftUI code, leveraging property wrappers like @State, @ObservedObject, and @Published for efficient state management.
+
+3.2 Design pattern 1 Service Adapter: we implemented a service adapter that is in charge of managing any access to the data base. It is called by AuthViewModel regarding authentication and user informations and it is called by HomeViewModel to manage anything related to the boxes and the orders. It is built in a class called DatabaseManager.
+
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 45 33 p  m" src="https://github.com/user-attachments/assets/b49c911c-12bf-477b-81f4-e51b000ad0ea">
+
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 45 48 p  m" src="https://github.com/user-attachments/assets/a86c62f6-cadb-4702-9ed5-5a3a30a57199">
+
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 45 48 p  m" src="https://github.com/user-attachments/assets/da5e300c-31c0-4332-85b0-92c970ad7764">
+
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 45 48 p  m" src="https://github.com/user-attachments/assets/d4e94df6-b62c-4cbe-a009-350554e1a63a">
+
+
+Rationale: this patter allows us to decouple the manipulation of the data base from actions in the View and ViewModel. Also, all the logic related to Firestore is managed in the same place. Additionally, if we needed to change the data base it would be easier. 
+
+
+3.3 Design pattern 2 Singleton: to avoid confusions by having 2 instances that manage the data base we implemented the singleton pattern in the service adapter.
+
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 46 09 p  m" src="https://github.com/user-attachments/assets/9c31658e-73e6-4710-b8d6-42baa0f8c76f">
+
+<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 46 09 p  m" src="https://github.com/user-attachments/assets/d2a6999a-9d06-4142-9022-29864dda8494">
+
+
+Rationale: this pattern ensures that there is only one instance of the database manager that can be accessed globally throughout the application. This simplifies access to the database without needing to pass instances between different components or views.
 
 ## **4. Features**
 
@@ -62,50 +103,7 @@ Business question 1.4: TO DO
 Business question 1.5: TO DO
 
 ## **6. Architectural and design patterns**
-
-Class diagram TO DO
-
-Components diagram
-
-<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 32 50 p  m" src="https://github.com/user-attachments/assets/576e57a2-205a-40ec-ba92-7bf64668ceae">
-
-Deployment diagram 
-
-![Deployment Diagram](https://github.com/user-attachments/assets/9d3aeba5-3244-41fd-8d32-14b06a227a57)
-
-6.1 Architectural pattern: we implemented a MVVM architecture. 
-
-The image shows the distribution of the files in the 3 parts. The Registration and Login views communicate with AuthViewModel, which communicates with the User in model. The Home, Profile and Cart views communicate with HomeViewModel, which communicates with Cart and Item in the Model.
-
-<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 33 57 p  m" src="https://github.com/user-attachments/assets/f5f0064b-4aca-4ed0-bf44-fe2b57b3e399">
-
-<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 33 57 p  m" src="https://github.com/user-attachments/assets/1480e529-89d7-496c-ac2d-ca6532b1c177">
-
-Rationale: this architecture allow us to assign each component a clear responsibility and make the codebase easier to understand and maintain. Regarding Swift, SwiftUI supports reactive programming, MVVM allows for automatic UI updates when data changes. Also, SwiftUI uses bindings and @Published properties to automatically update views, creating a smoother user experience. SwiftUI naturally aligns with MVVM due to its reactive nature. MVVM allows for simpler and more intuitive SwiftUI code, leveraging property wrappers like @State, @ObservedObject, and @Published for efficient state management.
-
-6.2 Design pattern 1 Service Adapter: we implemented a service adapter that is in charge of managing any access to the data base. It is called by AuthViewModel regarding authentication and user informations and it is called by HomeViewModel to manage anything related to the boxes and the orders. It is built in a class called DatabaseManager.
-
-<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 45 33 p  m" src="https://github.com/user-attachments/assets/b49c911c-12bf-477b-81f4-e51b000ad0ea">
-
-<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 45 48 p  m" src="https://github.com/user-attachments/assets/a86c62f6-cadb-4702-9ed5-5a3a30a57199">
-
-<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 45 48 p  m" src="https://github.com/user-attachments/assets/da5e300c-31c0-4332-85b0-92c970ad7764">
-
-<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 45 48 p  m" src="https://github.com/user-attachments/assets/d4e94df6-b62c-4cbe-a009-350554e1a63a">
-
-
-Rationale: this patter allows us to decouple the manipulation of the data base from actions in the View and ViewModel. Also, all the logic related to Firestore is managed in the same place. Additionally, if we needed to change the data base it would be easier. 
-
-
-6.3 Design pattern 2 Singleton: to avoid confusions by having 2 instances that manage the data base we implemented the singleton pattern in the service adapter.
-
-<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 46 09 p  m" src="https://github.com/user-attachments/assets/9c31658e-73e6-4710-b8d6-42baa0f8c76f">
-
-<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 46 09 p  m" src="https://github.com/user-attachments/assets/d2a6999a-9d06-4142-9022-29864dda8494">
-
-
-Rationale: this pattern ensures that there is only one instance of the database manager that can be accessed globally throughout the application. This simplifies access to the database without needing to pass instances between different components or views.
-
+Explanation in literal 3
 
 ## **7. Views**
 
@@ -127,7 +125,43 @@ Kotlin:
 3. Cart
 
 
-## **8. Quality attributes** TO DO
+## **8. Functionalities**
+
+a) Sensor
+
+Swift
+
+Kotlin
+
+b) Type2
+
+Swift
+
+Kotlin
+
+c) Context aware
+
+Swift
+
+Kotlin
+
+d) Smart Features
+
+Swift
+
+Kotlin
+
+e) Authentication
+
+Swift
+
+Kotlin
+
+f) External
+
+Swift
+
+Kotlin
 
 
 ## **9. Collaboration**
