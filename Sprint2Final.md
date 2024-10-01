@@ -4,6 +4,8 @@ Pre: Repos explanation-> We are not storing locally anything, therefore, we don'
 
 ## **1. Business questions**
 
+*Mario told us the business question type 2 could be repeated among apps. In this case, we did another type 2 question but, the one that's shared is the 1.2 question bellow.
+
 1.1 How many are the average daily interactions for search filters across all users?
 *Adaptation from Q10 in Sprint1
 This is a Type 3 Business Question because it involves analyzing aggregated data to uncover patterns or trends related to user behavior. The question seeks to understand the average daily interactions for the search filter across all users, which requires data collection, statistical analysis, and possibly identifying correlations. Type 3 questions are typically exploratory, requiring more in-depth data analysis to provide actionable insights for improving user experience or optimizing feature usage. Even though the initial question considered other features, those were not implemented at the end, so it's impossible to measure their usage.
@@ -26,15 +28,22 @@ This is a type 4 question because it focuses on information that can be used by 
 
 ## **3. Architectural design**
 
+*Mario told us that we could repeat patterns in each app, so both 3 patterns are implemented in both apps.
+
 Class diagram TO DO
 
 Components diagram
 
-<img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 32 50 p  m" src="https://github.com/user-attachments/assets/576e57a2-205a-40ec-ba92-7bf64668ceae">
+<img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 40 34 a  m" src="https://github.com/user-attachments/assets/6186b18c-1fe0-40de-b7a8-2670391420b1">
+
+In this diagram, it can be observed the different layers that compose the MVVM architecture pattern. Also, the connection of the app to Firebase through a service adapter, managed as a singleton. These patterns would be explained in depth ahead.
+
 
 Deployment diagram 
 
 ![Deployment Diagram](https://github.com/user-attachments/assets/9d3aeba5-3244-41fd-8d32-14b06a227a57)
+
+In this diagram, it can be observed how the apps connect to Firebase.
 
 3.1 Architectural pattern: we implemented a MVVM architecture. 
 
@@ -78,6 +87,8 @@ Rationale: this pattern ensures that there is only one instance of the database 
 * Authentication: the app is connected to the authentication service of Firebase
 * External services: the app retrieves information of the boxes from Firestore and sends the completed orders
 * Business questions: registers events to complete business questions
+
+Additional: add boxes to cart, search boxes by name, increase or decrease amount of a box in the cart, delete a box from the cart, check out or cancel an order.
 
 ## **5. Implementation of data pipeline and business questions**
 
