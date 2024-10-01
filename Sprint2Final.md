@@ -228,10 +228,13 @@ Milestones
 
 <img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 55 42 p  m" src="https://github.com/user-attachments/assets/f7be541b-c5cf-4054-af4c-90efffa2d82b">
 
+https://github.com/Moviles20242-Grupo32/SwiftSprint2/milestones
+
 Board
 
 <img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 53 22 p  m" src="https://github.com/user-attachments/assets/cce86429-e1af-4931-a52a-4a541902ffad">
 
+https://github.com/orgs/Moviles20242-Grupo32/projects/3
 
 * Kotlin
 
@@ -239,11 +242,13 @@ Milestones
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/1655eafc-a9bf-42c5-9a87-cbe5f29435a2">
 
+https://github.com/Moviles20242-Grupo32/KotlinSprint2/milestones
 
 Board
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/76b87287-ab54-45fa-a3dd-2b019d00b3c6">
 
+https://github.com/orgs/Moviles20242-Grupo32/projects/4
 
 ## **11. Ethical component**
 
