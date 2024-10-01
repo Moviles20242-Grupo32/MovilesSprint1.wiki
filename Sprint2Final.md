@@ -96,11 +96,11 @@ Our data pipeline is based on Firebase. Firebase allows to register events and p
 
 Business question 1.1: We generate an event each time the user uses the search bar. Specifically, when 0.8 seconds pass, and the user hasn't typed anything else. This event is sent to Firebase Analytics, along with the parameter search_term, which is basically what the user searched for. We sent this information to the analytics Dashboard, which allows us to show various important metrics: the amount of users that have used it in the past 30 days, the average amount of time a users has used it and the average amount of times a user uses it per session. We also generated a report, which shows out of all users the amount of users that used this feature. An example of this is shown below.
 
-<img width="350" alt="WhatsApp Image 2024-09-22 at 8 12 29 PM" src="https://github.com/user-attachments/assets/dd503549-ff53-48b7-b794-1089559b71ca">
+<img width="400" alt="WhatsApp Image 2024-09-22 at 8 12 29 PM" src="https://github.com/user-attachments/assets/dd503549-ff53-48b7-b794-1089559b71ca">
 
-<img width="350" alt="WhatsApp Image 2024-09-22 at 8 12 29 PM (1)" src="https://github.com/user-attachments/assets/9d9b96f1-b296-4d57-a68d-aac14b84743b">
+<img width="400" alt="WhatsApp Image 2024-09-22 at 8 12 29 PM (1)" src="https://github.com/user-attachments/assets/9d9b96f1-b296-4d57-a68d-aac14b84743b">
 
-<img width="350" alt="WhatsApp Image 2024-09-22 at 8 12 29 PM (2)" src="https://github.com/user-attachments/assets/b28fc5a8-111f-4e74-87f0-39db05c7ed4b">
+<img width="400" alt="WhatsApp Image 2024-09-22 at 8 12 29 PM (2)" src="https://github.com/user-attachments/assets/b28fc5a8-111f-4e74-87f0-39db05c7ed4b">
 
 
 Business question 1.2: In this case, we each box, or as we call it in our model, Item, has an attribute that indicates the amount of times it has been ordered. It is updated each time and order is generated. This information is updated in Firebase. When a user opens the app, all the items from Firebase are fetched and a search for the item that has been ordered the most is done. Later, a special banner is placed on top of the most ordered box, or the favorite box.
@@ -123,11 +123,9 @@ Swift:
 1. Login, Register, Profile
 <img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 18 58" src="https://github.com/user-attachments/assets/ee3a684c-9dd5-437e-ac66-b16a242afa4b">
 
-![Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 31 45](https://github.com/user-attachments/assets/751b5c66-d586-4269-9453-1cd75835654c)
+<img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 31 45" src="https://github.com/user-attachments/assets/751b5c66-d586-4269-9453-1cd75835654c">
 
-![Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 31 49](https://github.com/user-attachments/assets/65b1bf3c-f162-4981-9379-fe83b99e9e9d)
-
-
+<img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 31 49" src="https://github.com/user-attachments/assets/65b1bf3c-f162-4981-9379-fe83b99e9e9d">
 
 2. Home
 <img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 19 09" src="https://github.com/user-attachments/assets/4d1af385-9a64-423e-94fb-a9803ba28ea9">
@@ -152,7 +150,7 @@ Kotlin:
 a) Sensor
 
 Swift
-<img width="209" alt="Captura de pantalla 2024-10-01 a la(s) 10 31 21 a  m" src="https://github.com/user-attachments/assets/3eaa0560-bf86-4942-a2b5-6bed1920b8ae">
+<img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 31 21 a  m" src="https://github.com/user-attachments/assets/3eaa0560-bf86-4942-a2b5-6bed1920b8ae">
 
 
 Kotlin
@@ -160,7 +158,7 @@ Kotlin
 b) Type2
 
 Swift
-<img width="364" alt="Captura de pantalla 2024-10-01 a la(s) 10 23 16 a  m" src="https://github.com/user-attachments/assets/21a8e9cf-f4af-4815-8ddc-149da1858275">
+<img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 23 16 a  m" src="https://github.com/user-attachments/assets/21a8e9cf-f4af-4815-8ddc-149da1858275">
 
 
 Kotlin
@@ -215,13 +213,12 @@ Board
 
 Milestones
 
-![image](https://github.com/user-attachments/assets/1655eafc-a9bf-42c5-9a87-cbe5f29435a2)
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/1655eafc-a9bf-42c5-9a87-cbe5f29435a2">
 
 
 Board
 
-![image](https://github.com/user-attachments/assets/76b87287-ab54-45fa-a3dd-2b019d00b3c6)
-
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/76b87287-ab54-45fa-a3dd-2b019d00b3c6">
 
 
 ## **11. Ethical component**
