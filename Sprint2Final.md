@@ -2,6 +2,12 @@
 
 Pre: Repos explanation-> We are not storing locally anything, therefore, we don't have a repository for the back. All the information about events functions through Firebase Analytics. Also, we manage the backend of the analytics engine and the front through FirebaseAnalytics, so we don't have a repo for the analytics part either. We explained this situation to our professor Mario, and he told us it was okay to have only one.
 
+Links:
+Repo Swift: https://github.com/Moviles20242-Grupo32/SwiftSprint2/settings/access
+Repo Kotlin: https://github.com/Moviles20242-Grupo32/KotlinSprint2
+Project Swift: https://github.com/orgs/Moviles20242-Grupo32/projects/3
+Project Kotlin: https://github.com/orgs/Moviles20242-Grupo32/projects/4
+
 ## **1. Business questions**
 
 *Mario told us the business question type 2 could be repeated among apps. In this case, we did another type 2 question but, the one that's shared is the 1.2 question bellow.
@@ -201,6 +207,8 @@ Kotlin
 
 
 ## **9. Collaboration**
+
+*You can find more in the different projects, which links are at the top part of this Wiki. Also, you can direct to the milestones in the different repositories.
 
 Stablished rule sets
 
