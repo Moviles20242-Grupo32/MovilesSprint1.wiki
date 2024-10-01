@@ -125,16 +125,16 @@ Explanation in literal 3
 
 ## **7. Views**
 
-Swift:
+**Swift:**
 
-1. Login, Register, Profile
+* 1. Login, Register, Profile
 <img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 18 58" src="https://github.com/user-attachments/assets/ee3a684c-9dd5-437e-ac66-b16a242afa4b">
 
 <img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 31 45" src="https://github.com/user-attachments/assets/751b5c66-d586-4269-9453-1cd75835654c">
 
 <img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 31 49" src="https://github.com/user-attachments/assets/65b1bf3c-f162-4981-9379-fe83b99e9e9d">
 
-2. Home
+* 2. Home
 
 <img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 19 09" src="https://github.com/user-attachments/assets/4d1af385-9a64-423e-94fb-a9803ba28ea9">
 
@@ -145,36 +145,34 @@ Swift:
 
 
 
-Kotlin:
+**Kotlin:**
 
-1. Login, Register, Profile
+* 1. Login, Register, Profile
 
-2. Home
+* 2. Home
 
-3. Cart
+* 3. Cart
 
 
 ## **8. Functionalities**
 
-a) Sensor
+### a) Sensor
 
 Swift
 
 <img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 31 21 a  m" src="https://github.com/user-attachments/assets/3eaa0560-bf86-4942-a2b5-6bed1920b8ae">
 
-
 Kotlin
 
-b) Type2
+### b) Type2
 
 Swift
 
 <img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 23 16 a  m" src="https://github.com/user-attachments/assets/21a8e9cf-f4af-4815-8ddc-149da1858275">
 
-
 Kotlin
 
-c) Context aware
+### c) Context aware
 
 Swift
 
@@ -182,23 +180,22 @@ Swift
 
 Kotlin
 
-d) Smart Features
+### d) Smart Features
 
 Swift
 
 <img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 37 24 a  m" src="https://github.com/user-attachments/assets/9b3405f2-d6c1-4584-b124-05ae80c5f2e4">
 
-
 Kotlin
 
-e) Authentication
+### e) Authentication
 
 Swift
 
 Kotlin
 
 
-f) External
+### f) External
 
 <img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 37 59 a  m" src="https://github.com/user-attachments/assets/6e7524f6-f5f3-48f2-8d8f-add689b1e142">
 
