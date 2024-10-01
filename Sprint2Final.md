@@ -126,7 +126,12 @@ Business question 1.3: We generate an event each time the user adds a product to
 
 <img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 9 38 20 a  m" src="https://github.com/user-attachments/assets/ef744b6f-fe70-4733-87be-5e67c4c67c70">
 
-Business question 1.4: TO DO
+Business question 1.4: We generate an event called purchased each time a user click the checkout button to register the action and the price the user spent. This information is uploaded to Firebase Analytics as an integer value.This allows to track how much is the average amount spent by an user so it can be used later to the advantage of the app or sold to third-party companies.
+ 
+![IMG_1185](https://github.com/user-attachments/assets/2bd36263-4282-4ceb-9e6e-330a2e753199)
+![IMG_1184](https://github.com/user-attachments/assets/e2f47ba2-a95e-4f76-9f45-6c2a7576ac76)
+![IMG_1183](https://github.com/user-attachments/assets/463deba4-6728-4f41-9f5e-4cf5d6c91058)
+
 
 Business question 1.5: TO DO
 
