@@ -64,6 +64,7 @@ Business question 1.5: TO DO
 Class diagram TO DO
 
 Components diagram
+
 <img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 32 50 p  m" src="https://github.com/user-attachments/assets/576e57a2-205a-40ec-ba92-7bf64668ceae">
 
 Deployment diagram 
