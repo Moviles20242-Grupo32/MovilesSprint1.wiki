@@ -32,7 +32,8 @@ This is a Type 3 question because it focuses on user interaction with the app fe
 *Adaptation from Q13 in Sprint1
 This is a type 4 question because it focuses on information that can be used by the company or third-party companies to take advantage of. In this case, knowing the average order amount it is possible to know how much are the users willing to pay for certain services and it can be used to benefit the app or sell this information to third-parties such as restaurants or hotels to gain valuable insights of possible customers.
 
-1.5 TO DO
+1.5 What were the top most ordered boxes during the past month by a user?
+This is a type 2 question because reordering mystery boxes based on the user's purchase history directly enhances the user experience by providing a personalized view of the most relevant options. Users are more likely to select products they have previously enjoyed, which increases engagement and satisfaction. This dynamic ordering saves the user time by displaying their preferred items first, reducing the effort to search for them manually. As a result, the interaction becomes more intuitive, leading to a more efficient and enjoyable shopping experience.
 
 ## **2. Analytics pipeline**
 
