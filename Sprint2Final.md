@@ -135,10 +135,12 @@ Swift:
 <img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 31 49" src="https://github.com/user-attachments/assets/65b1bf3c-f162-4981-9379-fe83b99e9e9d">
 
 2. Home
+
 <img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 19 09" src="https://github.com/user-attachments/assets/4d1af385-9a64-423e-94fb-a9803ba28ea9">
 
 
 3. Cart
+
 <img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 19 20" src="https://github.com/user-attachments/assets/34e52f3f-d92a-4e8a-bdce-5bb74594ce83">
 
 
@@ -157,6 +159,7 @@ Kotlin:
 a) Sensor
 
 Swift
+
 <img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 31 21 a  m" src="https://github.com/user-attachments/assets/3eaa0560-bf86-4942-a2b5-6bed1920b8ae">
 
 
@@ -165,6 +168,7 @@ Kotlin
 b) Type2
 
 Swift
+
 <img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 23 16 a  m" src="https://github.com/user-attachments/assets/21a8e9cf-f4af-4815-8ddc-149da1858275">
 
 
@@ -173,14 +177,15 @@ Kotlin
 c) Context aware
 
 Swift
-![Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 30 26](https://github.com/user-attachments/assets/a7ba8c42-009f-4b55-b1f9-f0c75036d7e5)
 
+<img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-10-01 at 10 30 26" src="https://github.com/user-attachments/assets/a7ba8c42-009f-4b55-b1f9-f0c75036d7e5">
 
 Kotlin
 
 d) Smart Features
 
 Swift
+
 <img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 37 24 a  m" src="https://github.com/user-attachments/assets/9b3405f2-d6c1-4584-b124-05ae80c5f2e4">
 
 
@@ -194,13 +199,16 @@ Kotlin
 
 
 f) External
+
 <img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 37 59 a  m" src="https://github.com/user-attachments/assets/6e7524f6-f5f3-48f2-8d8f-add689b1e142">
 
 
 ## **9. Collaboration**
 
 Stablished rule sets
+
 <img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 50 34 p  m" src="https://github.com/user-attachments/assets/25912379-03c6-46da-8b7c-2ed28b2a0d8c">
+
 <img width="400" alt="Captura de pantalla 2024-09-24 a la(s) 2 51 02 p  m" src="https://github.com/user-attachments/assets/a1b31254-eacc-42ea-8540-cfad88219bf8">
 
 
