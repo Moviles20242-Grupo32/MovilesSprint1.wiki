@@ -189,7 +189,7 @@ Swift
 
 Kotlin
 
-<img width="400" alt="Sensor" [src="https://github.com/user-attachments/assets/3eaa0560-bf86-4942-a2b5-6bed1920b8ae](https://github.com/user-attachments/assets/8ca47388-ead2-492f-ad43-d64b00ad7d18)">
+<img width="400" alt="type 2"  src = "https://github.com/user-attachments/assets/f9db3504-9908-4ba5-8030-b482f61cf02f">
 
 ### c) Context aware
 
@@ -210,7 +210,8 @@ Swift
 
 Kotlin
 
-<img width="400" alt="Sensor" [src="https://github.com/user-attachments/assets/3eaa0560-bf86-4942-a2b5-6bed1920b8ae](https://github.com/user-attachments/assets/8ca47388-ead2-492f-ad43-d64b00ad7d18)">
+<img width="400" alt="Smart" src = "https://github.com/user-attachments/assets/9f0dcb41-2468-46a8-b803-559fb0e99d90">
+
 
 ### e) Authentication
 
