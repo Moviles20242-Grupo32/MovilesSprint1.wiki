@@ -106,6 +106,7 @@ Business question 1.1: We generate an event each time the user uses the search b
 Business question 1.2: In this case, we each box, or as we call it in our model, Item, has an attribute that indicates the amount of times it has been ordered. It is updated each time and order is generated. This information is updated in Firebase. When a user opens the app, all the items from Firebase are fetched and a search for the item that has been ordered the most is done. Later, an orange star is placed on top of the most ordered box, or the favorite box.
 
 Swift:
+
 <img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 53 13 a  m" src="https://github.com/user-attachments/assets/54695a90-5e52-4928-8146-8674b03186d3">
 
 
