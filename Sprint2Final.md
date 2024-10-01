@@ -103,7 +103,13 @@ Business question 1.1: We generate an event each time the user uses the search b
 <img width="400" alt="WhatsApp Image 2024-09-22 at 8 12 29 PM (2)" src="https://github.com/user-attachments/assets/b28fc5a8-111f-4e74-87f0-39db05c7ed4b">
 
 
-Business question 1.2: In this case, we each box, or as we call it in our model, Item, has an attribute that indicates the amount of times it has been ordered. It is updated each time and order is generated. This information is updated in Firebase. When a user opens the app, all the items from Firebase are fetched and a search for the item that has been ordered the most is done. Later, a special banner is placed on top of the most ordered box, or the favorite box.
+Business question 1.2: In this case, we each box, or as we call it in our model, Item, has an attribute that indicates the amount of times it has been ordered. It is updated each time and order is generated. This information is updated in Firebase. When a user opens the app, all the items from Firebase are fetched and a search for the item that has been ordered the most is done. Later, an orange star is placed on top of the most ordered box, or the favorite box.
+
+Swift:
+<img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 53 13 a  m" src="https://github.com/user-attachments/assets/54695a90-5e52-4928-8146-8674b03186d3">
+
+
+Kotlin:
 
 Business question 1.3: We generate an event each time the user adds a product to the cart and each time the user clicks on the button to proceed to checkout. We use the information captured in this events to calculate the average time the user takes to select his/her products and proceed to checkout. This information is sent to Firebase Analytics as a single variable with the elapsed time (in seconds) since the user first clicked a product to add it to the cart until the user is ready to create his/her order and clicks on the proceed to checkout button. We send this information to the analytics Dashboard, which allows us to show a relevant metric: the ratio of the amount of users that take more than 10 seconds to create an order as compared to the rest of the users.
 
