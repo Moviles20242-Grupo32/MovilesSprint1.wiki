@@ -229,8 +229,6 @@ Swift
 
 Kotlin
 
-<img width="400" alt="Sensor" [src="https://github.com/user-attachments/assets/3eaa0560-bf86-4942-a2b5-6bed1920b8ae](https://github.com/user-attachments/assets/8ca47388-ead2-492f-ad43-d64b00ad7d18)">
-
 
 ### d) Smart Features
 
