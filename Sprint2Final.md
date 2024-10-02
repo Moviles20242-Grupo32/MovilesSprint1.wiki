@@ -37,6 +37,12 @@ This is a type 2 question because reordering mystery boxes based on the user's p
 
 ## **2. Analytics pipeline**
 
+![Pipeline drawio](https://github.com/user-attachments/assets/c93be45f-aaab-4b81-b0c8-9d5db02ca0ed)
+
+The data pipeline for the app begins with the Data Source Layer, where user interactions generate data as they use the app (making an order, using a feature, etc.). This data is captured and transmitted through the Integration Layer, where Firebase SDKs and REST APIs handle the communication between the app and Firebase. Once the data is collected, it’s stored in the Storage Layer, specifically in Firestore Database (that is the data base that has all the users, items, and orders data) and the Firebase Analytics storage (where all the data from the logs and behavior from the app is kept. 
+Then the data from the user’s behavior is processed by the analytics engine and the data from the data base is processed locally on the app using In-app Logic all this in the Processing Layer. Finally, the processed data is displayed on the Analytics dashboard to the developers or in the app to the user all this in the Presentation Layer.
+
+
 ## **3. Architectural design**
 
 *Mario told us that we could repeat patterns in each app, so both 3 patterns are implemented in both apps.
