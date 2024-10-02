@@ -195,8 +195,11 @@ Explanation in literal 3
 <img width="400" alt="home" src="https://github.com/user-attachments/assets/22daabd4-62a9-4526-8f6d-f1025af828db">
 
 * 3. Cart
+<img width="276" alt="Captura de pantalla 2024-10-01 a las 10 04 19 p  m" src="https://github.com/user-attachments/assets/7ed4adfd-c0be-44bc-9c8a-a8126c1f07ec">
+<img width="276" alt="Captura de pantalla 2024-10-01 a las 10 04 54 p  m" src="https://github.com/user-attachments/assets/20b39ef6-256c-47dd-94ca-7add25bb81b6">
+<img width="278" alt="Captura de pantalla 2024-10-01 a las 10 05 06 p  m" src="https://github.com/user-attachments/assets/4a8622aa-9fbd-43f1-8e35-5c5a488200b7">
 
-<img width="400" alt="cart" src="https://github.com/user-attachments/assets/b66feaaa-4ab3-47aa-a0c8-e178f056b0a8">
+
 
 
 ## **8. Functionalities**
