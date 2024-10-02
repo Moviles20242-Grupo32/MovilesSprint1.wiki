@@ -151,7 +151,8 @@ Business question 1.4: We generate an event called purchased each time a user cl
 
 Business question 1.5: We generate an event each time a user places an order for a mystery box. The event is triggered when a user selects items and completes the order by clicking the checkout button. This event captures parameters such as item_name, item_cost, and item_quantity. Additionally, each item has a times_ordered attribute that is updated with the number of times the user has ordered that particular box. By using this information, we dynamically reorder the mystery boxes based on user preferences to enhance personalization and improve the user experience.
 
-<img width="427" alt="Captura de pantalla 2024-10-01 a las 6 37 03 p  m" src="https://github.com/user-attachments/assets/6e91eaad-9ea6-4009-9825-a3c94da3b380">
+<img width="432" alt="Captura de pantalla 2024-10-01 a las 10 31 54 p  m" src="https://github.com/user-attachments/assets/6b7ac6be-a49f-4f1f-895c-38377633c4aa">
+
 
 
 ## **6. Architectural and design patterns**
