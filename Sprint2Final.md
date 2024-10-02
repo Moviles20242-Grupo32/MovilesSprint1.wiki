@@ -233,6 +233,8 @@ Swift
 
 Kotlin
 
+<img width="400" alt="CAS" src="https://github.com/user-attachments/assets/cdb2b567-c4b2-41b7-8730-3c0ab640b368">
+
 
 ### d) Smart Features
 
