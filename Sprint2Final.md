@@ -47,16 +47,22 @@ Then the data from the user’s behavior is processed by the analytics engine an
 
 *Mario told us that we could repeat patterns in each app, so both 3 patterns are implemented in both apps.
 
-Class diagram
+### Class diagram
 
-Components diagram
+> #### Phone
+> ![Phone drawio](https://github.com/user-attachments/assets/6675dd57-e9a2-447b-8c1e-4e274005a209)
+
+> #### Back
+> ![Back drawio](https://github.com/user-attachments/assets/fcf58334-853f-44f5-af15-fd6ba003ac8e)
+
+### Components diagram
 
 <img width="400" alt="Captura de pantalla 2024-10-01 a la(s) 10 40 34 a  m" src="https://github.com/user-attachments/assets/6186b18c-1fe0-40de-b7a8-2670391420b1">
 
 In this diagram, it can be observed the different layers that compose the MVVM architecture pattern. Also, the connection of the app to Firebase through a service adapter, managed as a singleton. These patterns would be explained in depth ahead.
 
 
-Deployment diagram 
+### Deployment diagram 
 
 ![Deployment Diagram](https://github.com/user-attachments/assets/9d3aeba5-3244-41fd-8d32-14b06a227a57)
 
