@@ -129,9 +129,12 @@ Business question 1.3: We generate an event each time the user adds a product to
 
 Business question 1.4: We generate an event called purchased each time a user click the checkout button to register the action and the price the user spent. This information is uploaded to Firebase Analytics as an integer value.This allows to track how much is the average amount spent by an user so it can be used later to the advantage of the app or sold to third-party companies.
  
-![IMG_1185](https://github.com/user-attachments/assets/2bd36263-4282-4ceb-9e6e-330a2e753199)
-![IMG_1184](https://github.com/user-attachments/assets/e2f47ba2-a95e-4f76-9f45-6c2a7576ac76)
-![IMG_1183](https://github.com/user-attachments/assets/463deba4-6728-4f41-9f5e-4cf5d6c91058)
+<img width="400" alt="IMG_1185" src="https://github.com/user-attachments/assets/2bd36263-4282-4ceb-9e6e-330a2e753199">
+
+<img width="400" alt="IMG_1184" src="https://github.com/user-attachments/assets/e2f47ba2-a95e-4f76-9f45-6c2a7576ac76">
+
+<img width="400" alt="IMG_1183" src="https://github.com/user-attachments/assets/463deba4-6728-4f41-9f5e-4cf5d6c91058">
+
 
 
 Business question 1.5: We generate an event each time a user places an order for a mystery box. The event is triggered when a user selects items and completes the order by clicking the checkout button. This event captures parameters such as item_name, item_cost, and item_quantity. Additionally, each item has a times_ordered attribute that is updated with the number of times the user has ordered that particular box. By using this information, we dynamically reorder the mystery boxes based on user preferences to enhance personalization and improve the user experience.
