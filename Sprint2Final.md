@@ -297,3 +297,5 @@ https://github.com/orgs/Moviles20242-Grupo32/projects/4
 
 ## **11. Ethical component**
 
+https://www.youtube.com/watch?v=WTW_z0KQzIY
+
