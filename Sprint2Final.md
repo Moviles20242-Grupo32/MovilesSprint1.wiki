@@ -251,10 +251,9 @@ Kotlin
 ### e) Authentication
 
 Swift
+
 <img width="430" alt="Captura de pantalla 2024-10-02 a la(s) 9 48 23 p  m" src="https://github.com/user-attachments/assets/1dcffff1-66df-4c2a-b50a-37bd8bdabea4">
-
 <img width="428" alt="Captura de pantalla 2024-10-02 a la(s) 9 50 52 p  m" src="https://github.com/user-attachments/assets/55c18b5e-fac9-4ee9-807e-2449318d008a">
-
 <img width="432" alt="Captura de pantalla 2024-10-02 a la(s) 9 49 09 p  m" src="https://github.com/user-attachments/assets/354e9978-9a92-405e-8ae2-49a361e2e40e">
 
 
