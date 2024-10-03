@@ -252,9 +252,17 @@ Kotlin
 
 Swift
 
+Login:
+
 <img width="430" alt="Captura de pantalla 2024-10-02 a la(s) 9 48 23 p  m" src="https://github.com/user-attachments/assets/1dcffff1-66df-4c2a-b50a-37bd8bdabea4">
 <img width="428" alt="Captura de pantalla 2024-10-02 a la(s) 9 50 52 p  m" src="https://github.com/user-attachments/assets/55c18b5e-fac9-4ee9-807e-2449318d008a">
 <img width="432" alt="Captura de pantalla 2024-10-02 a la(s) 9 49 09 p  m" src="https://github.com/user-attachments/assets/354e9978-9a92-405e-8ae2-49a361e2e40e">
+
+Registration:
+
+<img width="427" alt="Captura de pantalla 2024-10-02 a la(s) 9 56 17 p  m" src="https://github.com/user-attachments/assets/d65a84d6-0800-4f45-9f5a-ef13d6db547d">
+<img width="429" alt="Captura de pantalla 2024-10-02 a la(s) 9 56 36 p  m" src="https://github.com/user-attachments/assets/d01dde04-eb47-4442-8fed-6eca4c33cdca">
+<img width="435" alt="Captura de pantalla 2024-10-02 a la(s) 9 57 30 p  m" src="https://github.com/user-attachments/assets/ce188518-ad34-4f40-9508-c2a57c553fb6">
 
 
 Kotlin
