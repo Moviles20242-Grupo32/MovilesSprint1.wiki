@@ -1,0 +1,148 @@
+# **Sprint 3**
+
+## **1. Everything from Sprint2 is finished**
+
+
+## **2. Connectivity strategies**
+
+Strategies
+
+Explanation
+
+Scenarios
+No connection, so the boxes can't be displayed
+No connection, an order shouldn't be allowed to be created or cancelled
+No connection, the user shouldn't be allowed to log out or register
+No connection, the user should be informed why he/she can't log in
+
+How app behaves in them
+
+
+## **3. Business questions**
+
+Business questions from Sprint 2: 
+Type2: 2
+Type3: 2
+Type4: 1
+
+Business questions from Sprint 3:
+Type2: 2
+Type3: 1
+Type4: 3
+
+Total business questions:
+Type2: 4
+Type3: 3
+Type4: 4
+
+### 3.1 City sectors with most orders Type4
+
+### 3.2 Most ordered restaurant Type4
+
+### 3.3 Hours in which there are more orders Type4
+
+### 3.4 Button to order the favorite box Type2
+
+### 3.5 Button to order the favorite box Type2
+
+### 3.6 Usage of button to order favorite box
+
+
+## **4. Multithreading**
+
+Explanation
+
+SS from Swift
+
+SS from Kotlin
+
+
+## **5. Local storage**
+*Data from session?
+
+Explanation
+
+SS from Swift
+
+SS from Kotlin
+
+
+## **6. Connectivity for features**
+
+Strategies
+
+Explanation
+
+Scenarios
+Location is turned off, the user can't use the app
+
+How app behaves in them
+
+
+## **7. Catching strategy**
+*Data from session?
+
+Explanation
+
+SS from Swift
+
+SS from Kotlin
+
+
+## **8. Explanations in Viva Voce**
+
+
+## **9. List functionalities**
+
+9.a Functionalities:
+
+Sprint2:
+Sensor: user's location
+Type 2 question: indicate the box that was the most ordered in the past month by all users. The data about the orders would be collected in Firebase and then, the information is retrieved to search for the most ordered box.It would be showed as a banner on top of the box.
+Context aware: when a users is within a 2km distance of a restaurant that publishes boxes in Foodies, the user would receive a push notification.
+Smart feature: text to speech that reads the available boxes and the content of the cart. This happens when the users presses on a megaphone-like button.
+Authentication: the app is connected to the authentication service of Firebase
+External services: the app retrieves information of the boxes from Firestore and sends the completed orders
+Business questions: registers events to complete business questions
+
+Sprint3:
+
+9.b BQs: reffered in the Wiki in literal 3
+
+9.c Connectivity: reffered in the Wiki in literal 2 and 6
+
+9.d Local storage: reffered in the Wiki in literal 5
+
+9.f Caching strategies
+
+
+## **10. Real devices**
+
+SS Swift
+
+SS Kotlin
+
+
+## **11. Bugs**
+
+Ordenar el carrito cuando esté vacío
+Cancelar cuando se pide la ubicación
+Registro de un correo que ya existe
+Ingresar cantidad excesiva de caracteres en un campo
+
+## **12. Ethics component**
+
+## **13. Collaboration**
+
+Gitflow
+
+Issues
+
+## **14. Individual**
+
+Milestones
+
+Boards
+
+
+
