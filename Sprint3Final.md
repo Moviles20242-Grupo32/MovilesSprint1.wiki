@@ -5,17 +5,21 @@
 
 ## **2. Connectivity strategies**
 
-Strategies
+### 2.1 Strategies
 
-Explanation
+### 2.2 Explanation
 
-Scenarios
+### 2.3 Scenarios
+
 No connection, so the boxes can't be displayed
+
 No connection, an order shouldn't be allowed to be created or cancelled
+
 No connection, the user shouldn't be allowed to log out or register
+
 No connection, the user should be informed why he/she can't log in
 
-How app behaves in them
+### 2.4 How app behaves in them
 
 
 ## **3. Business questions**
@@ -58,7 +62,7 @@ SS from Kotlin
 
 
 ## **5. Local storage**
-*Data from session?
+Data from session
 
 Explanation
 
@@ -79,8 +83,7 @@ Location is turned off, the user can't use the app
 How app behaves in them
 
 
-## **7. Catching strategy**
-*Data from session?
+## **7. Caching strategy**
 
 Explanation
 
