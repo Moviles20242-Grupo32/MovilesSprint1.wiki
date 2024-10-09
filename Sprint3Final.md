@@ -45,9 +45,9 @@ Type4: 4
 
 ### 3.3 Hours in which there are more orders Type4
 
-### 3.4 Button to order the favorite box Type2
+### 3.4 Button to filter favorite box Type2
 
-### 3.5 Button to order the favorite box Type2
+### 3.5 Button to filter cheaper Type2
 
 ### 3.6 Usage of button to order favorite box
 
