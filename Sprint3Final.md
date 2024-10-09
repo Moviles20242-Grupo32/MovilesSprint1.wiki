@@ -39,7 +39,7 @@ Type2: 4
 Type3: 3
 Type4: 4
 
-### 3.1 Hours with most orders Type4
+### 3.1 Average spend of a user Type4
 
 ### 3.2 Most ordered restaurant Type4
 
