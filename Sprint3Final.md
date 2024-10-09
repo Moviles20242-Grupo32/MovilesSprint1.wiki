@@ -39,17 +39,17 @@ Type2: 4
 Type3: 3
 Type4: 4
 
-### 3.1 Average spend of a user Type4
+### 3.1 Average spend of a user Type4  Juan
 
-### 3.2 Most ordered restaurant Type4
+### 3.2 Most ordered restaurant Type4 Vale
 
 ### 3.3 Hours in which there are more orders Type4
 
-### 3.4 Button to filter favorite box Type2
+### 3.4 Button to filter favorite box Type2   Daniela
 
-### 3.5 Button to filter cheaper Type2
+### 3.5 Button to filter cheaper Type2   Andy A
 
-### 3.6 Usage of button to order favorite box
+### 3.6 Usage of button to order favorite box Type3  Mari
 
 
 ## **4. Multithreading**
