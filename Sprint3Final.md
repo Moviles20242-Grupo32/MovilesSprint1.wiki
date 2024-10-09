@@ -62,6 +62,7 @@ SS from Kotlin
 
 
 ## **5. Local storage**
+*Kotlin
 Data from session
 
 Explanation
