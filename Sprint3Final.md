@@ -133,6 +133,7 @@ Ordenar el carrito cuando esté vacío
 Cancelar cuando se pide la ubicación
 Registro de un correo que ya existe
 Ingresar cantidad excesiva de caracteres en un campo
+Agregar cosas al carrito después de haber hecho una orden
 
 ## **12. Ethics component**
 
