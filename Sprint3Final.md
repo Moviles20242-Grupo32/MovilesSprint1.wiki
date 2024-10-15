@@ -11,6 +11,14 @@
 
 ### 2.3 Scenarios
 
+Title/ID
+o Event description
+o System response
+o Possible antipatterns
+o Caching and retrieving strategy
+o Storage type
+o Stored data type
+
 No connection, so the boxes can't be displayed
 
 No connection, an order shouldn't be allowed to be created or cancelled
