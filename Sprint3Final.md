@@ -23,9 +23,11 @@ No connection, so the boxes can't be displayed
 
 No connection, an order shouldn't be allowed to be created or cancelled
 
-No connection, the user shouldn't be allowed to log out or register
+No connection, the user shouldn't be allowed to log in or register
 
 No connection, the user should be informed why he/she can't log in
+
+No connection, the location stored in the caché is loaded
 
 ### 2.4 How app behaves in them
 
