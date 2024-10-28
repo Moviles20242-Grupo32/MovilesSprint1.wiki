@@ -11,17 +11,36 @@
 
 ### 2.3 Scenarios
 
-Title/ID
-o Event description
-o System response
-o Possible antipatterns
-o Caching and retrieving strategy
+
+1. Title/ID: Displaying boxes under no connection
+
+o Event description: In the home view, the available boxes are showed. The information related to this boxes is fetched from Firebase. 
+
+o System response: Taking into consideration that boxes are updated every 30 seconds (because the inventory changes all the time), if there is no internet, the user would not be able to view the boxes. Instead, a spinner and a message informing the user that the boxes can't be displayed because there is no internet connection.
+
+o Possible antipatterns: Non informative messages -> It could happen, but we displayed a message that specifies why the user isn't able to view the boxes
+
+o Caching and retrieving strategy: There is no cache strategy as the content of the available boxes is changing all the time. That's why we considered wrong that the user views a las version, as a selected item might not be available when the connection is recovered.
+
+o Storage type: not used for the previous explained reason
+
+o Stored data type: not used for the previous explained reason
+
+
+2. Title/ID: An order shouldn't be allowed to be created or cancelled under no connection
+
+o Event description: A user shouldn't be allowed to create or cancel an order, as this information has to be received by the system and communicated to the restaurant in real time.
+
+o System response: The system doesn't allow to create or cancel an order, as a result, an alert as a notification, would be displayed to the user. The users won't be able to perform the action until the connection is recovered.
+
+o Possible anti patterns: Blocked app -> the app could block if the user presses the button to create or cancel multiple times. We managed this by displaying the alert really fast, avoiding this problem.
+
+o Caching and retrieving strategy: 
+
 o Storage type
+
 o Stored data type
 
-No connection, so the boxes can't be displayed
-
-No connection, an order shouldn't be allowed to be created or cancelled
 
 No connection, the user shouldn't be allowed to log in or register
 
@@ -29,7 +48,13 @@ No connection, the user should be informed why he/she can't log in
 
 No connection, the location stored in the caché is loaded
 
+
+
 ### 2.4 How app behaves in them
+
+Swift
+
+Kotlin
 
 
 ## **3. Business questions**
