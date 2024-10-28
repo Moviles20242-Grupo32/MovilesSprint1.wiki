@@ -64,7 +64,19 @@ Type4: 4
 
 ## **4. Multithreading**
 
-Explanation
+4.1 For fetching items: nested threads
+
+SS from Swift
+
+SS from Kotlin
+
+4.2 For CAS features
+
+SS from Swift
+
+SS from Kotlin
+
+4.3 For checking location
 
 SS from Swift
 
@@ -72,14 +84,22 @@ SS from Kotlin
 
 
 ## **5. Local storage**
-*Kotlin
-Data from session
 
-Explanation
+Swift
 
-SS from Swift
+5.1 Local DB
 
-SS from Kotlin
+5.2 Firebase
+
+5.3 Preferences
+
+Kotlin
+
+5.1 Local DB
+
+5.2 Preferences home icon
+
+5.3 Preferences user info
 
 
 ## **6. Connectivity for features**
@@ -96,11 +116,25 @@ How app behaves in them
 
 ## **7. Caching strategy**
 
-Explanation
+Swift
 
-SS from Swift
+7.1 Cart
 
-SS from Kotlin
+7.2 Home check 
+
+7.3 Favorites
+
+7.4 Images
+
+Kotlin
+
+7.1 Firebase
+
+7.2 Cart
+
+7.3 Home check
+
+7.4 Images
 
 
 ## **8. Explanations in Viva Voce**
@@ -121,11 +155,11 @@ Business questions: registers events to complete business questions
 
 Sprint3:
 
-9.b BQs: reffered in the Wiki in literal 3
+9.b BQs: referred in the Wiki in literal 3
 
-9.c Connectivity: reffered in the Wiki in literal 2 and 6
+9.c Connectivity: referred in the Wiki in literal 2 and 6
 
-9.d Local storage: reffered in the Wiki in literal 5
+9.d Local storage: referred in the Wiki in literal 5
 
 9.f Caching strategies
 
