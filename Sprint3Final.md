@@ -3,6 +3,7 @@
 ## **1. Correction of Sprint 2**
 
 Analytics pipeline
+
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 13 39 p  m" src="https://github.com/user-attachments/assets/bfd8dace-cd0d-457e-b355-962bf8b7ad9a">
 
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 14 26 p  m" src="https://github.com/user-attachments/assets/7a6f6d5f-19e4-4223-8182-b852debb7d9b">
@@ -148,6 +149,7 @@ It is type 3 because evaluates the utilization of a feature, indicating the deve
 
 3.4.2 Functioning of the feature
 
+https://github.com/user-attachments/assets/c0c0e7de-6449-45e9-b259-511aa3e4261f
 
 3.4.3 Pipeline
 The users that use the filter, are registered in a collection with their id and their timestamp. 
