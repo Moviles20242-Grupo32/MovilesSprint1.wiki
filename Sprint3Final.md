@@ -377,9 +377,11 @@ Agregar cosas al carrito después de haber hecho una orden
 ## **13. Collaboration**
 
 Gitflow
+
 <img width="825" alt="Captura de pantalla 2024-10-30 a la(s) 5 20 53 p  m" src="https://github.com/user-attachments/assets/d7c34c54-cce8-4d56-bd75-f77ed444560c">
 
 Swift
+
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 5 15 55 p  m" src="https://github.com/user-attachments/assets/1f886e8f-c37c-4b20-8d38-fde8d1121311">
 
 Kotlin
@@ -392,6 +394,7 @@ When a pull request is send, an issue and a milestone is associated. Also, the r
 ### 14.1 Milestones
 
 Swift
+
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 5 23 40 p  m" src="https://github.com/user-attachments/assets/683486b6-85e2-4fd1-98b8-9b9b6553ba1a">
 
 Kotlin
@@ -400,6 +403,7 @@ Kotlin
 An issue is always assigned to a milestone and a team member.
 
 Swift
+
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 5 24 11 p  m" src="https://github.com/user-attachments/assets/7e31a73e-ba4a-495f-98d2-ec51c7bfb2fb">
 
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 5 24 55 p  m" src="https://github.com/user-attachments/assets/aceda2b7-3b31-4497-b26a-2486be166795">
