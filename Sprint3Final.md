@@ -1,6 +1,17 @@
 # **Sprint 3**
 
-## **1. Everything from Sprint2 is finished**
+## **1. Correction of Sprint 2**
+
+Analytics pipeline
+<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 13 39 p  m" src="https://github.com/user-attachments/assets/bfd8dace-cd0d-457e-b355-962bf8b7ad9a">
+
+<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 14 26 p  m" src="https://github.com/user-attachments/assets/7a6f6d5f-19e4-4223-8182-b852debb7d9b">
+
+<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 15 09 p  m" src="https://github.com/user-attachments/assets/020cf262-f312-456d-8347-fc500a15862c">
+
+<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 15 56 p  m" src="https://github.com/user-attachments/assets/811b3a91-432e-440d-8c6b-c34b49a68265">
+
+As you can see our data source layer is Firebase, which is integrated with Big query in GCP. Then, the collections are imported to a bucket of cloud storage in GCP. After, the information from the bucket is extracted to Big Query. In Big Query, tables are created and queries are made. Depending on the business question, in Looker studio the tables, result from a query are imported.
 
 
 ## **2. Connectivity strategies**
@@ -121,8 +132,8 @@ Type4: 3
 
 Total business questions:
 Type2: 4
-Type3: 3
-Type4: 4
+Type3: 4
+Type4: 3
 
 ### 3.1 Average spend of a user Type4  Juan
 
@@ -130,7 +141,18 @@ Type4: 4
 
 ### 3.3 Hours in which there are more orders Type4
 
-### 3.4 Button to filter favorite box Type2   Daniela
+### 3.4 In the last month, what was the percentage of users that used the button to filter the 5 star ranked boxes? Type3
+
+3.4.1 Why type 3? 
+It is type 3 because evaluates the utilization of a feature, indicating the developers how it is used and how could they make better the app features.
+
+3.4.2 Functioning of the feature
+
+
+3.4.3 Pipeline
+The users that use the filter, are registered in a collection with their id and their timestamp. 
+
+<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 05 35 p  m" src="https://github.com/user-attachments/assets/664ec10d-99d7-4c60-92fd-ff707d0cdbea">
 
 ### 3.5 Button to filter cheaper Type2   Andy A
 
