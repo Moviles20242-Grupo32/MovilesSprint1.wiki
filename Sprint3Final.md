@@ -94,10 +94,10 @@ o Stored data type: A table with the information of the items that are in the ca
 ### 2.4 How app behaves in them
 
 Swift
-1.
-2.
-3.
-4.
+1. https://github.com/user-attachments/assets/042ac4e5-4ced-4bda-8624-ecada7d9f5fd
+2. https://github.com/user-attachments/assets/35f1ac65-5d4a-4705-9768-368e4b45a525
+3. https://github.com/user-attachments/assets/3aaf8a88-25e2-44cb-b536-438f0d77640b
+4. https://github.com/user-attachments/assets/49dd478e-07fe-44e1-ad9b-91baf6642100
 5.
 
 Kotlin
