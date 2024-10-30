@@ -195,6 +195,7 @@ SS from Kotlin
 Swift
 
 5.1 Local DB
+
 The local db is used to save the cache that has the cart items. SQLite is used.
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 33 17 p  m" src="https://github.com/user-attachments/assets/33f135c4-8a69-4809-829f-4ed7e873bfd3">
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 33 33 p  m" src="https://github.com/user-attachments/assets/851a0d72-af9d-4e72-8a2a-d2d80996afc9">
@@ -202,9 +203,11 @@ The local db is used to save the cache that has the cart items. SQLite is used.
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 34 06 p  m" src="https://github.com/user-attachments/assets/8a02c815-aeee-4a59-aa36-57e1d4d77c2e">
 
 5.2 Firebase
+
 Firebase saves data locally on a device using offline persistence, which allows your app to access and interact with data even when it has no internet connection. Here’s how it works:
 
 5.3 Preferences
+
 Preferences are used to save the user's last search, which is then used for the latest search filter.
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 39 15 p  m" src="https://github.com/user-attachments/assets/b1d266f4-3c5b-46a1-a1ce-62ff8b25d3a7">
 
