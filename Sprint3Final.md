@@ -91,7 +91,7 @@ o Stored data type: A table with the information of the items that are in the ca
 
 
 
-### 2.4 How app behaves in them
+### 2.3 How app behaves in them
 
 Swift
 1. https://github.com/user-attachments/assets/042ac4e5-4ced-4bda-8624-ecada7d9f5fd
