@@ -6,10 +6,11 @@
 ## **2. Connectivity strategies**
 
 ### 2.1 Strategies
+In general, for the cart, we implemented an always offline strategy, as the items of the cart are just uploaded to Firebase when an order is placed. So, the cart is saved in the cache and in local storage. When there is no connectivity and then it is recovered, the information is updated from the cache and the local storage. A more in depth explanation would be provided in the cache and local storage section bellow.
 
-### 2.2 Explanation
+For the items, there is an always online strategy implementation. As the offering of boxes changes all the time, it makes no sense to display to the user or to save outdated information. When connection is recovered, there is always a fetch of items from Firebase.
 
-### 2.3 Scenarios
+### 2.2 Scenarios
 
 
 1. Title/ID: Displaying boxes under no connection
@@ -76,7 +77,7 @@ o Stored data type: not used for the previous explained reason
 
 5. Title/ID: Cart functioning
 
-o Event description: The items of the cart and the state of the cart isn't lost when the re i no connection.
+o Event description: The items of the cart and the state of the cart isn't lost when there i no connection.
 
 o System response: The system keeps the items in the cart, the user can add or remove items of the cart and when the connection is recovered, the state of the cart remains the same. 
 
@@ -93,9 +94,18 @@ o Stored data type: A table with the information of the items that are in the ca
 ### 2.4 How app behaves in them
 
 Swift
+1.
+2.
+3.
+4.
+5.
 
 Kotlin
-
+1.
+2.
+3.
+4.
+5.
 
 ## **3. Business questions**
 
