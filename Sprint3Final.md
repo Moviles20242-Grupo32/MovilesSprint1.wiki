@@ -20,14 +20,14 @@ o System response: Taking into consideration that boxes are updated every 30 sec
 
 o Possible antipatterns: Non informative messages -> It could happen, but we displayed a message that specifies why the user isn't able to view the boxes
 
-o Caching and retrieving strategy: There is no cache strategy as the content of the available boxes is changing all the time. That's why we considered wrong that the user views a las version, as a selected item might not be available when the connection is recovered.
+o Caching and retrieving strategy: When there is no internet connection, the available boxes shouldn't be displayed, as the content of the available boxes is changing all the time. That's why we considered wrong that the user views the last version, as a selected item might not be available when the connection is recovered. That's why there isn't caching or retrieving strategies.
 
 o Storage type: not used for the previous explained reason
 
 o Stored data type: not used for the previous explained reason
 
 
-2. Title/ID: An order shouldn't be allowed to be created or cancelled under no connection
+2. Title/ID: Create or cancel orders under no connection
 
 o Event description: A user shouldn't be allowed to create or cancel an order, as this information has to be received by the system and communicated to the restaurant in real time.
 
@@ -35,18 +35,58 @@ o System response: The system doesn't allow to create or cancel an order, as a r
 
 o Possible anti patterns: Blocked app -> the app could block if the user presses the button to create or cancel multiple times. We managed this by displaying the alert really fast, avoiding this problem.
 
-o Caching and retrieving strategy: 
+o Caching and retrieving strategy: There is no caching or retrieving of the action of the user but, when an item is added to the cart, it is saved to the cache. When the user exists the app, the cache is saved in local storage. Meaning that if during a no internet scenario de user exits or closes the app, the information of the cart isn't lost. 
 
-o Storage type
+o Storage type: Cache and local storage
 
-o Stored data type
+o Stored data type:
+Swift-> NSCache (objects) and SQLite (elements)
+Kotlin-> TODO
 
 
-No connection, the user shouldn't be allowed to log in or register
+3. Title/ID: The user shouldn't be allowed to log in or register under no connection
 
-No connection, the user should be informed why he/she can't log in
+o Event description: A user shouldn't be allowed to log in or register when there is no connection.
 
-No connection, the location stored in the caché is loaded
+o System response: The system doesn't allow to log in or register, as a result, an alert as a notification (in case of register) and a message (in case of the log in), would inform the user that the action can't be completed as there is no connection.
+
+o Possible anti patterns: Non informative message -> The log in and register would fail if there is no internet but, we managed this by generating an specific alert and a specific message specific for this situation.
+
+o Caching and retrieving strategy: There is no caching or retrieving of the action of the information that the user has typed won't be lost if there is no internet.
+
+o Storage type: not used for the previous explained reason
+
+o Stored data type: not used for the previous explained reason
+
+
+4. Title/ID: User's location
+
+o Event description: When there is no connection the user's location isn't lost
+
+o System response: The system keeps displaying the last location found. Because there is no internet, the order cannot be placed. When the internet recovers, the location is searched again.
+
+o Possible anti patterns: Blocked app-> If the connection is lost, location cannot be found, so the app would block. In this case, the app keeps working and the cart can't be ordered.
+
+o Caching and retrieving strategy: The last location is displayed and when the internet is recovered the location is searched again. That's why it makes no sense to save the location, as during the no connection period the user's location could have changed.
+
+o Storage type: not used for the previous explained reason
+
+o Stored data type: not used for the previous explained reason
+
+
+5. Title/ID: Cart functioning
+
+o Event description: The items of the cart and the state of the cart isn't lost when the re i no connection.
+
+o System response: The system keeps the items in the cart, the user can add or remove items of the cart and when the connection is recovered, the state of the cart remains the same. 
+
+o Possible anti patterns: Blocked app-> If the connection is lost, the user might not be able to use the cart's functions. Nevertheless, the cart functions keep working.
+
+o Caching and retrieving strategy: When an items is added to the cart of removed, the cache is updated and the local storage as well. When the connection is recovered the cache and then the cart, are updated with the information of the local storage.
+
+o Storage type: Cache and local storage
+
+o Stored data type: A table with the information of the items that are in the cart, with the quantity as well.
 
 
 
