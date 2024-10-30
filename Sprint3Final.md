@@ -128,13 +128,15 @@ Type4: 1
 
 Business questions from Sprint 3:
 Type2: 2
-Type3: 1
-Type4: 3
+Type3: 2
+Type4: 2
 
 Total business questions:
 Type2: 4
 Type3: 4
 Type4: 3
+
+Looker studio dashboard link: https://lookerstudio.google.com/reporting/39517ad3-1145-4436-b807-8f79cbf5265b
 
 ### 3.1 Average spend of a user Type4  Juan
 
