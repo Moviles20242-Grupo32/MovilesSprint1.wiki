@@ -220,14 +220,45 @@ Kotlin
 
 ## **6. Connectivity for features**
 
-Strategies
+6.1 
+Feature: display boxes
+Managing of lack of connectivity: a message explaining that there is no connection and that that's why boxes can't be displayed, is showed.
 
-Explanation
+6.2
+Feature: add and remove items from cart
+Managing of lack of connectivity: items can be added or removed and the cart is saved in cache and local storage
 
-Scenarios
-Location is turned off, the user can't use the app
+6.3
+Feature: filters
+Managing of lack of connectivity: filters can be used but the message of lack of connectivity would also be displayed
 
-How app behaves in them
+6.4
+Feature: text to speech
+Managing of lack of connectivity: it would keep working but it won't read any items in the home page as the message of lack of connectivity is being displayed. In the cart, it keeps working normally.
+
+6.5
+Feature: increasing and decreasing quantity in the cart
+Managing of lack of connectivity: it would keep working and the state of the cart would be saved in the cache and local storage
+
+6.6
+Feature: placing an order
+Managing of lack of connectivity: the order won't be placed and the user would receive a message explaining that there is no connecitivity, so the order can't be placed
+
+6.7
+Feature: viewing the profile
+Managing of lack of connectivity: the user would still be able to view her/ his profile
+
+6.8
+Feature: log out
+Managing of lack of connectivity: the user can still log out
+
+6.9
+Feature: log in
+Managing of lack of connectivity: the user can type in the view but cannot log in, a message would be presented to the user indicating that he/she can't log in as there is no connectivity
+
+6.10
+Feature: register
+Managing of lack of connectivity: the user can type in the view but cannot register, an would be presented to the user indicating that he/she can't register as there is no connectivity
 
 
 ## **7. Caching strategy**
@@ -258,26 +289,69 @@ Kotlin
 
 ## **9. List functionalities**
 
-9.a Functionalities:
+### 9.a Functionalities:
 
 Sprint2:
+
 Sensor: user's location
+
 Type 2 question: indicate the box that was the most ordered in the past month by all users. The data about the orders would be collected in Firebase and then, the information is retrieved to search for the most ordered box.It would be showed as a banner on top of the box.
 Context aware: when a users is within a 2km distance of a restaurant that publishes boxes in Foodies, the user would receive a push notification.
+
 Smart feature: text to speech that reads the available boxes and the content of the cart. This happens when the users presses on a megaphone-like button.
+
 Authentication: the app is connected to the authentication service of Firebase
+
 External services: the app retrieves information of the boxes from Firestore and sends the completed orders
+
 Business questions: registers events to complete business questions
+
+Add and remove items from the cart in the home and in the cart view
+
+Increase and decrease the quantity of a box in the cart
+
+Place an order
+
+View profile
+
+Filter by a query
+
+Log in and out out
+
+Register
 
 Sprint3:
 
-9.b BQs: referred in the Wiki in literal 3
+Filter by the 5 star ranked boxes
 
-9.c Connectivity: referred in the Wiki in literal 2 and 6
+Filter by the the latest search
 
-9.d Local storage: referred in the Wiki in literal 5
+### 9.b BQs: referred in the Wiki in literal 3
 
-9.f Caching strategies
+### 9.c Connectivity: referred in the Wiki in literal 2 and 6
+Saving cart in cache and local storage
+
+Alerts avoiding to place an order or register
+
+Message of error indicating the user can't log in
+
+Not displaying the items, instead an informative message
+
+### 9.d Local storage: referred in the Wiki in literal 5
+Use of Firebase
+
+Use of preferences
+
+Use of SQLite for the cart items
+
+### 9.f Caching strategies: referred in the Wiki in literal 7
+Save the cart
+
+Save images
+
+Save the favorite item
+
+Save items added to the cart
 
 
 ## **10. Real devices**
