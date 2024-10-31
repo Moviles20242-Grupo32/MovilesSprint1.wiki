@@ -349,6 +349,10 @@ The caching strategy is as follows: first, the manager initialization logic is t
 
 ![Captura de pantalla 2024-10-31 a la(s) 12 38 54 p  m](https://github.com/user-attachments/assets/59a77b07-364c-4553-93fb-0a7c2ff68af8)
 
+Image cache in use in ItemView:
+
+![Captura de pantalla 2024-10-31 a la(s) 12 51 02 p  m](https://github.com/user-attachments/assets/21a72c08-d8a8-4a5e-a3d4-910b719adfe0)
+
 Kotlin
 
 7.1 Firebase
