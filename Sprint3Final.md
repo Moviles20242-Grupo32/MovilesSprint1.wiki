@@ -138,7 +138,7 @@ Type4: 3
 
 Looker studio dashboard link: https://lookerstudio.google.com/reporting/39517ad3-1145-4436-b807-8f79cbf5265b
 
-### 3.1 Average spend of a user Type4  Juan
+### 3.1 What is the historical average amount of money spent by each user in our app? (Type4)  Juan
 
 ### 3.2 Most ordered restaurant Type4 Vale
 
@@ -268,13 +268,86 @@ Managing of lack of connectivity: the user can type in the view but cannot regis
 
 Swift
 
+In the first place, a CacheManager class is built for controlling everything related to caching in the application. The class is instantiated following a singleton pattern, enforced by a static access to the instance and a private initialization.
+
+_Cache Manager class:_
+![Captura de pantalla 2024-10-31 a la(s) 11 02 19 a  m](https://github.com/user-attachments/assets/075ce4a3-cd6a-458d-8435-4e9fb79b2426)
+
 7.1 Cart
 
-7.2 Home check 
+Items added to the cart are cached with the built-in NSCache (a mutable collection used to temporarily store transient key-value pairs that are subject to eviction when resources are low). Items are cached the moment they are added to the cart and they are retrieved from cache each time the data is fetched.
+
+Definition of the Cart-cache in the CacheManager:
+ 
+![Captura de pantalla 2024-10-31 a la(s) 11 35 35 a  m](https://github.com/user-attachments/assets/0946ca6d-308a-4ac9-b36f-58d4c553d730)
+
+**Fetching of the data (happens every 2 minutes to account for possible updates in product availability).**
+
+data fetching function:
+
+![Captura de pantalla 2024-10-31 a la(s) 11 09 12 a  m](https://github.com/user-attachments/assets/a1b87d06-1834-4bd5-89b1-5d18a778d8ad)
+
+Cached items retrieval function:
+
+![Captura de pantalla 2024-10-31 a la(s) 11 12 37 a  m](https://github.com/user-attachments/assets/f5c21e60-3814-48e9-9a96-41cd9004532f)
+
+Function in the CacheManager instance to revtrieve all items stored in cache:
+
+![Captura de pantalla 2024-10-31 a la(s) 11 14 19 a  m](https://github.com/user-attachments/assets/721d6ead-e5bf-4194-9fd7-d3b504e7246a)
+
+The CacheManager instance provides additional methods to add, get, remove and clear items in the cart. For a more detailed approach resort to the class definition in App13/Model/CacheManager.swift.
+
+The cart items cache is manually cleared when a user logs out of the application.
+
+7.2 Home check:
+
+The Home Checkmark toggle is used to show the user which items have been added to the cart. When items are restored from cache to the cart view, the Home Checkmark has to be updated to properly show consistency between views. To achieve this, a reasignation of the cached item to the items list is done in order to ensure the home view is properly updated. The same logic is used to properly update the cart view when a chached item has is order quantity changed:
+
+![Captura de pantalla 2024-10-31 a la(s) 11 31 36 a  m](https://github.com/user-attachments/assets/f4d273c2-51fa-4315-ac95-537d39258fc7)
+
+![Captura de pantalla 2024-10-31 a la(s) 11 33 38 a  m](https://github.com/user-attachments/assets/0a5ed02d-e9b9-49db-9fcb-eaea77037bf9)
 
 7.3 Favorites
 
+The favorite item is stored in cache in a similar way as to how the cart items are stored. Storing the favorite item in cache optimizes the app's mobile Cpu usage because the algorithm to find the favorite item doesn't have to be run on every data fetch.
+
+Algorithm to manually calculate the favorite item (before storing the item in cache, this algorithm was executed every 2 minutes along with every data fetch) time complexity is O(n):
+
+![Captura de pantalla 2024-10-31 a la(s) 11 57 39 a  m](https://github.com/user-attachments/assets/27a8f116-00de-49c7-b0c1-ebb30e13ffdb)
+
+Now, with the cache strategy, the favorite item algorithm is executed once (with the initial data fetch) and the resulting item is stored in cache, so the next time the app fetches data, the algorithm won´t be executed again.
+
+Definition of the favorite item cache in the Cache-Manager:
+
+![Captura de pantalla 2024-10-31 a la(s) 11 39 39 a  m](https://github.com/user-attachments/assets/e3059e91-f3f5-4f16-985e-9ad996e96fd3)
+
+It's stored with a default, previously known key, to facilitate the item's retrieval from the cache.
+
+Methods to manipulate the favorite item stored in cache:
+
+![Captura de pantalla 2024-10-31 a la(s) 12 22 38 p  m](https://github.com/user-attachments/assets/a55fde40-36de-47eb-9e42-13bd81edba8b)
+
+![Captura de pantalla 2024-10-31 a la(s) 12 22 48 p  m](https://github.com/user-attachments/assets/dab9d22f-04f2-459c-a8f1-c14ded001d4a)
+
+![Captura de pantalla 2024-10-31 a la(s) 12 23 01 p  m](https://github.com/user-attachments/assets/6f12be91-acf5-4e26-bcb9-c0681bb71cac)
+
+Use of the favorite item cache in the data fetching method:
+
+![Captura de pantalla 2024-10-31 a la(s) 12 16 36 p  m](https://github.com/user-attachments/assets/3ba9226c-a5df-45fa-9baf-77482f45e312)
+
+Both the favorite item cache and the cart items cache are manually cleared when a user logs out of the application.
+
 7.4 Images
+
+The implementation of a Cache for the images was done manually (not relying on the NSCache) mainly for the following reason: after some reseach we found out that the AsyncImage view provided by apple asynchronously loads and displays an image but **does not store it in cache**. So in order to store our images in cache we would need to either extend the functionality of AsyncImage or use a third party library like KingFisher (which we cosidered to be an overkill given our app's requirements). Therefore, we decided to extend the functionality of AsyncImage by building our own CachedAsyncImage manager, which relies on the AsyncImage view and adds the caching functionality we desired.
+
+CachedAsyncImage struct definition:
+
+![Captura de pantalla 2024-10-31 a la(s) 12 37 37 p  m](https://github.com/user-attachments/assets/5869ff6c-01f7-4181-941b-624dc209a013)
+
+The caching strategy is as follows: first, the manager initialization logic is the same as the one for AsyncImage so that our new struct can be seamlessly integrated into the rest or our App views using AsyncImage without much manipulation. Second, the view asks first if the requested image is stored in cache (using the image url as key) if its stored then no need to fetch it. If it isn't, then AsyncImage is called in order to fetch in from its remote source, after which the fetched image is stored in a cache called ImageCache:
+
+![Captura de pantalla 2024-10-31 a la(s) 12 38 54 p  m](https://github.com/user-attachments/assets/59a77b07-364c-4553-93fb-0a7c2ff68af8)
 
 Kotlin
 
