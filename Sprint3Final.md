@@ -165,8 +165,18 @@ The users that use the filter, are registered in a collection with their id and 
 
 ### 3.5 Button to filter cheaper Type2   Andy A
 
-### 3.6 Usage of button to order favorite box Type3  Mari
+### 3.6 In the last month, what was the percentage of users that used the button to filter the boxes that match the last search from the user?Type3  Mari
+3.6.1 Why type 3? 
+It is type 3 because evaluates the utilization of a feature, indicating the developers how it is used and how could they make better the app features.
 
+3.6.2 Functioning of the feature
+
+https://github.com/user-attachments/assets/c0c0e7de-6449-45e9-b259-511aa3e4261f
+
+3.4.3 Pipeline
+The users that use the filter, are registered in a collection with their id and their timestamp. 
+
+<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 05 35 p  m" src="https://github.com/user-attachments/assets/664ec10d-99d7-4c60-92fd-ff707d0cdbea">
 
 ## **4. Multithreading**
 
