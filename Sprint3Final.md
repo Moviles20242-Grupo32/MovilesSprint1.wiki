@@ -4,7 +4,7 @@
 
 Analytics pipeline
 
-<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 13 39 p  m" src="https://github.com/user-attachments/assets/bfd8dace-cd0d-457e-b355-962bf8b7ad9a">
+<img width="400" alt="Captura de pantalla 2024-11-01 a la(s) 11 36 32 a  m" src="https://github.com/user-attachments/assets/36d768ea-10d9-490b-8fd9-fa025c5a77c1">
 
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 14 26 p  m" src="https://github.com/user-attachments/assets/7a6f6d5f-19e4-4223-8182-b852debb7d9b">
 
