@@ -1,5 +1,13 @@
 # **Sprint 3**
 
+Link repo Swift: https://github.com/Moviles20242-Grupo32/SwiftSprint2.git
+
+Link repo Kotlin: https://github.com/Moviles20242-Grupo32/KotlinSprint2.git
+
+Swift project and kanvan board: https://github.com/orgs/Moviles20242-Grupo32/projects/6
+
+Kotlin project and kanvan board: https://github.com/orgs/Moviles20242-Grupo32/projects/7
+
 ## **1. Correction of Sprint 2**
 
 Analytics pipeline
