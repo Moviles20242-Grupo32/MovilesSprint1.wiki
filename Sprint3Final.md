@@ -220,6 +220,13 @@ Preferences are used to save the user's last search, which is then used for the 
 Kotlin
 
 5.1 Local DB
+![image](https://github.com/user-attachments/assets/4d5794b2-87bd-4e80-8292-6f1aaddf5d76)
+![image](https://github.com/user-attachments/assets/a4040473-7dde-4ee8-94b0-1cf354fb5ff7)
+![image](https://github.com/user-attachments/assets/f2dfcbc8-b86a-488d-8d4c-aea2b29c8ff2)
+![image](https://github.com/user-attachments/assets/2572085c-61a3-4ced-ba33-188952e83880)
+![image](https://github.com/user-attachments/assets/1d955dc5-a4ca-43e4-bfe0-a23d88c84ccc)
+![image](https://github.com/user-attachments/assets/cb9f7db5-e8d7-464b-8168-118202d017dc)
+
 
 5.2 Preferences home icon
 
