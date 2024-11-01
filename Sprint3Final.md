@@ -171,12 +171,12 @@ It is type 3 because evaluates the utilization of a feature, indicating the deve
 
 3.6.2 Functioning of the feature
 
-https://github.com/user-attachments/assets/c0c0e7de-6449-45e9-b259-511aa3e4261f
 
-3.4.3 Pipeline
+
+3.6.3 Pipeline
 The users that use the filter, are registered in a collection with their id and their timestamp. 
 
-<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 05 35 p  m" src="https://github.com/user-attachments/assets/664ec10d-99d7-4c60-92fd-ff707d0cdbea">
+<img width="1154" alt="Captura de pantalla 2024-11-01 a la(s) 11 30 00 a m" src="https://github.com/user-attachments/assets/4d503049-ee2b-459e-ae6f-233dcb8100f4">
 
 ## **4. Multithreading**
 
