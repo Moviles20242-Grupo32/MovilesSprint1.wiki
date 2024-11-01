@@ -142,7 +142,10 @@ Looker studio dashboard link: https://lookerstudio.google.com/reporting/39517ad3
 
 ### 3.2 Most ordered restaurant Type4 Vale
 
-### 3.3 Hours in which there are more orders Type4
+### 3.3  In the last month what was the time time slot with the most amount of orders?
+It is type 4 because gives valuable information about the users that can be used by the company or third-party companies in their strategic planning.
+![image](https://github.com/user-attachments/assets/e99d8b6a-5646-43ce-a6c5-3ecf1c3d1907)
+
 
 ### 3.4 In the last month, what was the percentage of users that used the button to filter the 5 star ranked boxes? Type3
 
