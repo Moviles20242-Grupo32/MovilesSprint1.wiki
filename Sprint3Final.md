@@ -157,7 +157,9 @@ This is a type 4 question because it provides de company with valuable informati
 ![Captura de pantalla 2024-11-02 a la(s) 2 14 59 p  m](https://github.com/user-attachments/assets/25c41423-8bc8-42d0-bc6a-ab9861408f19)
 
 
-3.1.3
+3.1.3 Pipeline: When a user places an order, the monetary amount of the order, along with a timestamp and the user id is saved in a collection in firebase, which is then exported to GCP (Google Cloud) and into Big Query, where the data analysis takes place.
+
+![Captura de pantalla 2024-11-02 a la(s) 2 22 58 p  m](https://github.com/user-attachments/assets/27c7f1c2-622d-4099-a7c6-538e92dbfe30)
 
 ### 3.2 Most ordered restaurant Type4 Vale
 
