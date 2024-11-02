@@ -148,6 +148,17 @@ Looker studio dashboard link: https://lookerstudio.google.com/reporting/39517ad3
 
 ### 3.1 What is the historical average amount of money spent by each user in our app? (Type4)  Juan
 
+3.1.1 Why is this question type 4?
+
+This is a type 4 question because it provides de company with valuable information about user spendign habits. This information can be sold to third party companies for lucrative purposes and/or strategic planning.
+
+3.1.2 Visualization:
+
+![Captura de pantalla 2024-11-02 a la(s) 2 14 59 p  m](https://github.com/user-attachments/assets/25c41423-8bc8-42d0-bc6a-ab9861408f19)
+
+
+3.1.3
+
 ### 3.2 Most ordered restaurant Type4 Vale
 
 ### 3.3  In the last month what was the time time slot with the most amount of orders?
