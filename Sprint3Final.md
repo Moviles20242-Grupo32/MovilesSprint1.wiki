@@ -542,6 +542,9 @@ Swift
 
 Kotlin
 
+<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 5 23 40 p  m" src="https://github.com/user-attachments/assets/aed22f4c-f494-4056-a616-709c4e9dd0c4">
+
+
 ### 14.2 Boards
 An issue is always assigned to a milestone and a team member.
 
@@ -552,6 +555,14 @@ Swift
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 5 24 55 p  m" src="https://github.com/user-attachments/assets/aceda2b7-3b31-4497-b26a-2486be166795">
 
 Kotlin
+
+<img width="600" alt="Captura de pantalla 2024-10-30 a la(s) 5 24 55 p  m" src="https://github.com/user-attachments/assets/8ed9e166-ba3a-44fc-b629-6360f409fa78">
+
+
+<img width="600" alt="Captura de pantalla 2024-10-30 a la(s) 5 24 55 p  m" src="https://github.com/user-attachments/assets/39bb7c8e-611d-4da9-8239-851432a7b11f">
+
+
+
 
 
 
