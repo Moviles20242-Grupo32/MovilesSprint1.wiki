@@ -178,9 +178,11 @@ Is a Type 2 business question because it seeks specific information about the pr
 3.5.2 functioning feature
 
 Original sort:
+
 ![image](https://github.com/user-attachments/assets/20ca033e-73d1-4959-aff1-d174592ec577)
 
 Cheaper items sort:
+
 ![image](https://github.com/user-attachments/assets/2a51fb5d-4fff-4607-a7be-40facd68d33d)
 
 
