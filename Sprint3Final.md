@@ -192,7 +192,7 @@ It is type 3 because evaluates the utilization of a feature, indicating the deve
 
 3.6.2 Functioning of the feature
 
-
+https://github.com/user-attachments/assets/85b33a74-9b41-4830-bd89-7e632f830dcc
 
 3.6.3 Pipeline
 The users that use the filter, are registered in a collection with their id and their timestamp. 
