@@ -223,6 +223,9 @@ To check for the connection status, there is a thread that checks this all the t
 SS from Swift
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 32 00 p  m" src="https://github.com/user-attachments/assets/a5cef028-2f8d-47f3-91c4-5bb155045fe8">
 
+4.4 Not order create check
+To check if the the user haven't make an order when it have items on the shopping cart. This execution runs every 15 minutes, and if the user have items in their cart without completing an order, the app will send a push notification to remind them to place their order. 
+
 SS from Kotlin
 
 
@@ -319,6 +322,8 @@ _Cache Manager class:_
 
 7.1 Cart
 
+Swift:
+
 Items added to the cart are cached with the built-in NSCache (a mutable collection used to temporarily store transient key-value pairs that are subject to eviction when resources are low). Items are cached the moment they are added to the cart and they are retrieved from cache each time the data is fetched.
 
 Definition of the Cart-cache in the CacheManager:
@@ -342,6 +347,7 @@ Function in the CacheManager instance to revtrieve all items stored in cache:
 The CacheManager instance provides additional methods to add, get, remove and clear items in the cart. For a more detailed approach resort to the class definition in App13/Model/CacheManager.swift.
 
 The cart items cache is manually cleared when a user logs out of the application.
+
 
 7.2 Home check:
 
@@ -403,7 +409,29 @@ Kotlin
 
 7.2 Cart
 
-7.3 Home check
+The cart is cash on the LRU Cache as json for having a direct access of the cart state. In this way, the order worker access to this cart and know if the user have items on the cart and not placed orders. 
+
+LRU Cache Manager as singleton:
+
+![image](https://github.com/user-attachments/assets/db2f6d13-fdf2-445b-8de0-7c75dfee567c)
+
+
+_cart Mutable Live Data object configuration for being observed constantly:
+
+![image](https://github.com/user-attachments/assets/fea0d4dc-d198-4ce2-b269-6bfd781c5eba)
+
+Reset cart function: 
+
+![image](https://github.com/user-attachments/assets/bd80feb8-01f0-4076-8672-16fec30276ab)
+
+Order worker access to cart state:
+
+![image](https://github.com/user-attachments/assets/d3dea033-f388-45d7-a63b-32ea2186c17c)
+
+On Stopped Order Worker fucntion: 
+
+![image](https://github.com/user-attachments/assets/44f1af56-2032-4dba-939e-2bac6fa14e0a)
+
 
 7.4 Images
 
