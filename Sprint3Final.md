@@ -171,7 +171,18 @@ The users that use the filter, are registered in a collection with their id and 
 
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 05 35 p  m" src="https://github.com/user-attachments/assets/664ec10d-99d7-4c60-92fd-ff707d0cdbea">
 
-### 3.5 Button to filter cheaper Type2   Andy A
+### 3.5 Which are the must cheaper mistery box offered on the market?
+3.5.1Why type 2?
+Is a Type 2 business question because it seeks specific information about the pricing of a product category (mystery boxes) in the market. The benefit of this question is that can be answer to each user, through the app interface.
+
+3.5.2 functioning feature
+
+Original sort:
+![image](https://github.com/user-attachments/assets/20ca033e-73d1-4959-aff1-d174592ec577)
+
+Cheaper items sort:
+![image](https://github.com/user-attachments/assets/2a51fb5d-4fff-4607-a7be-40facd68d33d)
+
 
 ### 3.6 In the last month, what was the percentage of users that used the button to filter the boxes that match the last search from the user?Type3  Mari
 3.6.1 Why type 3? 
