@@ -163,7 +163,7 @@ This is a type 4 question because it provides the company with valuable informat
 
 ### 3.2 Which is the most ordered restaurant by users? Type4 Vale
 3.2.1 Why is this question type 4?
-It is Type 4 because it provides valuable information about user behavior that companies or third-party businesses can use for strategic planning. This type of question, such as identifying the "most ordered restaurant," offers insights into user preferences and trends, enabling businesses to tailor their marketing strategies, enhance their services, and form strategic partnerships. The data gained is strategic, helping businesses make informed decisions to improve their market position and respond effectively to customer demands.
+It is Type 4 because it provides valuable information about user behavior that companies or third-party businesses can use for strategic planning. This question, offers insights into user preferences and trends, enabling businesses to tailor their marketing strategies, enhance their services, and form strategic partnerships. The data gained is strategic, helping businesses make informed decisions to improve their market position and respond effectively to customer demands.
 
 3.2.2 Visualization:
 <img width="187" alt="Captura de pantalla 2024-11-03 a las 9 19 09 a  m" src="https://github.com/user-attachments/assets/3d0a52dd-7a5e-45f6-bb12-41c9aa392f1f">
@@ -179,7 +179,7 @@ Exporting Data to Google Cloud Platform (GCP):Firebase data is exported to GCP. 
 
 Data in BigQuery:The exported data is loaded into a BigQuery table, where it can be analyzed using SQL queries. In this case, the ordered_food field contains information about each food item, including the item_name, which represents the restaurant.
 
-Analysis Using SQL Query:To find the most ordered restaurant, I use an SQL query that counts how many times each restaurant appears in the ordered_food field and then selects the one with the highest count.
+Analysis Using SQL Query:To find the most ordered restaurant, I used an SQL query that counts how many times each restaurant appears in the ordered_food field and then selects the one with the highest count.
 <img width="712" alt="Captura de pantalla 2024-11-03 a las 7 55 47 a  m" src="https://github.com/user-attachments/assets/220bbe0f-c405-4415-bdef-29203fca798c">
 
 ### 3.3  In the last month what was the time time slot with the most amount of orders?
