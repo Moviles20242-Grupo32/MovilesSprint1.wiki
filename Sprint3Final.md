@@ -161,7 +161,24 @@ This is a type 4 question because it provides the company with valuable informat
 
 ![Captura de pantalla 2024-11-02 a la(s) 2 22 58 p  m](https://github.com/user-attachments/assets/27c7f1c2-622d-4099-a7c6-538e92dbfe30)
 
-### 3.2 Most ordered restaurant Type4 Vale
+### 3.2 Which is the most ordered restaurant by users? Type4 Vale
+3.2.1 Why is this question type 4?
+It is Type 4 because it provides valuable information about user behavior that companies or third-party businesses can use for strategic planning. This type of question, such as identifying the "most ordered restaurant," offers insights into user preferences and trends, enabling businesses to tailor their marketing strategies, enhance their services, and form strategic partnerships. The data gained is strategic, helping businesses make informed decisions to improve their market position and respond effectively to customer demands.
+
+3.2.2 Visualization:
+
+3.1.3 Pipeline:
+
+Order Placement in Firebase: When a user places an order, the order details, including information about the food item (such as item_name, item_cost, item_quantity), are stored in a Firebase collection. Each order typically includes a user ID and other relevant information.
+
+
+Exporting Data to Google Cloud Platform (GCP):Firebase data is exported to GCP. This was done using Firebase’s integration features that transfer data to BigQuery.
+<img width="1026" alt="Captura de pantalla 2024-11-03 a las 7 54 15 a  m" src="https://github.com/user-attachments/assets/10060fda-81fc-49ff-98a5-6ceb58ae0899">
+
+Data in BigQuery:The exported data is loaded into a BigQuery table, where it can be analyzed using SQL queries. In this case, the ordered_food field contains information about each food item, including the item_name, which represents the restaurant.
+
+Analysis Using SQL Query:To find the most ordered restaurant, I use an SQL query that counts how many times each restaurant appears in the ordered_food field and then selects the one with the highest count.
+<img width="712" alt="Captura de pantalla 2024-11-03 a las 7 55 47 a  m" src="https://github.com/user-attachments/assets/220bbe0f-c405-4415-bdef-29203fca798c">
 
 ### 3.3  In the last month what was the time time slot with the most amount of orders?
 3.3.1 Why is type 4?
