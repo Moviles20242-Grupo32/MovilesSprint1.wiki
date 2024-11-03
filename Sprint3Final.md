@@ -146,33 +146,25 @@ Type4: 3
 
 Looker studio dashboard link: https://lookerstudio.google.com/reporting/39517ad3-1145-4436-b807-8f79cbf5265b
 
-### 3.1 What is the historical average amount of money spent by each user in our app? (Type4)  Juan
+### 3.1 What is the historical average amount of money spent by each user in our app? Type4
 
-3.1.1 Why is this question type 4?
+3.1.1 Why this type?
 
 This is a type 4 question because it provides the company with valuable information about user spending habits. This information can be sold to third party companies for lucrative purposes and also used within the company for strategic planning.
-
-3.1.2 Visualization:
-
-![Captura de pantalla 2024-11-02 a la(s) 2 14 59 p  m](https://github.com/user-attachments/assets/25c41423-8bc8-42d0-bc6a-ab9861408f19)
-
 
 3.1.3 Pipeline: When a user places an order, the monetary amount of the order, along with a timestamp and the user id is saved in a collection in firebase, which is then exported to GCP (Google Cloud) and into Big Query, where the data analysis takes place.
 
 ![Captura de pantalla 2024-11-02 a la(s) 2 22 58 p  m](https://github.com/user-attachments/assets/27c7f1c2-622d-4099-a7c6-538e92dbfe30)
 
-### 3.2 Which is the most ordered restaurant by users? Type4 Vale
-3.2.1 Why is this question type 4?
+### 3.2 Which is the most ordered restaurant by users? Type4
+
+3.2.1 Why this type?
+
 It is Type 4 because it provides valuable information about user behavior that companies or third-party businesses can use for strategic planning. This question, offers insights into user preferences and trends, enabling businesses to tailor their marketing strategies, enhance their services, and form strategic partnerships. The data gained is strategic, helping businesses make informed decisions to improve their market position and respond effectively to customer demands.
-
-3.2.2 Visualization:
-<img width="187" alt="Captura de pantalla 2024-11-03 a las 9 19 09 a  m" src="https://github.com/user-attachments/assets/3d0a52dd-7a5e-45f6-bb12-41c9aa392f1f">
-
 
 3.1.3 Pipeline:
 
 Order Placement in Firebase: When a user places an order, the order details, including information about the food item (such as item_name, item_cost, item_quantity), are stored in a Firebase collection. Each order typically includes a user ID and other relevant information.
-
 
 Exporting Data to Google Cloud Platform (GCP):Firebase data is exported to GCP. This was done using Firebase’s integration features that transfer data to BigQuery.
 <img width="1026" alt="Captura de pantalla 2024-11-03 a las 7 54 15 a  m" src="https://github.com/user-attachments/assets/10060fda-81fc-49ff-98a5-6ceb58ae0899">
@@ -182,21 +174,21 @@ Data in BigQuery:The exported data is loaded into a BigQuery table, where it can
 Analysis Using SQL Query:To find the most ordered restaurant, I used an SQL query that counts how many times each restaurant appears in the ordered_food field and then selects the one with the highest count.
 <img width="712" alt="Captura de pantalla 2024-11-03 a las 7 55 47 a  m" src="https://github.com/user-attachments/assets/220bbe0f-c405-4415-bdef-29203fca798c">
 
-### 3.3  In the last month what was the time time slot with the most amount of orders?
-3.3.1 Why is type 4?
+### 3.3  In the last month what was the time time slot with the most amount of orders? Type 4
+
+3.3.1 Why this type?
 It is type 4 because gives valuable information about the users that can be used by the company or third-party companies in their strategic planning.
 
-3.3.2 Visualization
-![image](https://github.com/user-attachments/assets/e99d8b6a-5646-43ce-a6c5-3ecf1c3d1907)
+3.3.3 Pipeline
 
-3.3.3 Pipeline: When a user places an order, the monetary amount of the order, along with a timestamp and the user id is saved in a collection in firebase, which is then exported to GCP (Google Cloud) and into Big Query, where the data analysis takes place. 
+When a user places an order, the monetary amount of the order, along with a timestamp and the user id is saved in a collection in firebase, which is then exported to GCP (Google Cloud) and into Big Query, where the data analysis takes place. 
 
 <img width="400" src="https://github.com/user-attachments/assets/c58ada4a-791e-4b4b-934a-3db2d51796be">
 <img width="400" src="https://github.com/user-attachments/assets/de723916-db55-45f1-a77f-bfdf3e001327">
 
 ### 3.4 In the last month, what was the percentage of users that used the button to filter the 5 star ranked boxes? Type3
 
-3.4.1 Why type 3? 
+3.4.1 Why this type? 
 It is type 3 because evaluates the utilization of a feature, indicating the developers how it is used and how could they make better the app features.
 
 3.4.2 Functioning of the feature
@@ -208,11 +200,12 @@ The users that use the filter, are registered in a collection with their id and 
 
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 05 35 p  m" src="https://github.com/user-attachments/assets/664ec10d-99d7-4c60-92fd-ff707d0cdbea">
 
-### 3.5 Which are the must cheaper mistery box offered on the market?
-3.5.1Why type 2?
+### 3.5 Which is the cheapest mistery box offered on the market?
+
+3.5.1 Why this type?
 Is a Type 2 business question because it seeks specific information about the pricing of a product category (mystery boxes) in the market. The benefit of this question is that can be answer to each user, through the app interface.
 
-3.5.2 functioning feature
+3.5.2 Functioning of the feature
 
 Original sort:
 
@@ -222,9 +215,9 @@ Cheaper items sort:
 
 ![image](https://github.com/user-attachments/assets/2a51fb5d-4fff-4607-a7be-40facd68d33d)
 
+### 3.6 In the last month, what was the percentage of users that used the button to filter the boxes that match the last search from the user?Type3
 
-### 3.6 In the last month, what was the percentage of users that used the button to filter the boxes that match the last search from the user?Type3  Mari
-3.6.1 Why type 3? 
+3.6.1 Why this type? 
 It is type 3 because evaluates the utilization of a feature, indicating the developers how it is used and how could they make better the app features.
 
 3.6.2 Functioning of the feature
