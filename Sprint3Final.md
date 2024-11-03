@@ -185,9 +185,14 @@ Analysis Using SQL Query:To find the most ordered restaurant, I used an SQL quer
 ### 3.3  In the last month what was the time time slot with the most amount of orders?
 3.3.1 Why is type 4?
 It is type 4 because gives valuable information about the users that can be used by the company or third-party companies in their strategic planning.
+
 3.3.2 Visualization
 ![image](https://github.com/user-attachments/assets/e99d8b6a-5646-43ce-a6c5-3ecf1c3d1907)
 
+3.3.3 Pipeline: When a user places an order, the monetary amount of the order, along with a timestamp and the user id is saved in a collection in firebase, which is then exported to GCP (Google Cloud) and into Big Query, where the data analysis takes place. 
+
+<img width="400" src="https://github.com/user-attachments/assets/c58ada4a-791e-4b4b-934a-3db2d51796be">
+<img width="400" src="https://github.com/user-attachments/assets/de723916-db55-45f1-a77f-bfdf3e001327">
 
 ### 3.4 In the last month, what was the percentage of users that used the button to filter the 5 star ranked boxes? Type3
 
