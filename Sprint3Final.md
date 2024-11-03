@@ -305,8 +305,21 @@ Kotlin
 
 5.2 Preferences home icon
 
+![image](https://github.com/user-attachments/assets/e1717503-9499-4303-8714-df8707bb16b0)
+![image](https://github.com/user-attachments/assets/589f7468-450a-4c25-924c-1e593e090e62)
+![image](https://github.com/user-attachments/assets/ad809ac7-e562-4196-98dc-62cc3586e69f)
+![image](https://github.com/user-attachments/assets/23b32dec-5fa0-4856-94ff-349be0be84a6)
+![image](https://github.com/user-attachments/assets/18a2408f-366f-4204-8bd3-18f9a87666b7)
+![image](https://github.com/user-attachments/assets/ec40c5ee-8781-478c-9cfc-87a5e811fdc4)
+![image](https://github.com/user-attachments/assets/717f49ff-4a04-4b22-8f66-c67af9785f84)
+
+
 5.3 Preferences user info
 
+![image](https://github.com/user-attachments/assets/8e70f46b-708e-4833-abe1-54dba7fbfb98)
+![image](https://github.com/user-attachments/assets/319c1508-42ab-40f3-ba15-5bafd20093a4)
+![image](https://github.com/user-attachments/assets/fd817ee1-4a6f-4eb5-b6f4-e3b720fbd090)
+![image](https://github.com/user-attachments/assets/3c293d56-b0f2-4760-a92a-3078c69c7ad4)
 
 ## **6. Connectivity for features**
 
@@ -447,6 +460,14 @@ Kotlin
 
 7.1 Firebase
 
+![image](https://github.com/user-attachments/assets/bfe09794-12ee-4622-b77e-d8c7caaccb22)
+![image](https://github.com/user-attachments/assets/26f31878-c192-4eab-9f2a-818777b78ba6)
+![image](https://github.com/user-attachments/assets/491a79e5-e841-4e65-a472-e426d1672813)
+![image](https://github.com/user-attachments/assets/dd8c2733-bfed-45b7-a95f-c3d8567bd9c9)
+![image](https://github.com/user-attachments/assets/f8295edb-4c9b-4961-ae18-d4b26ecc699d)
+![image](https://github.com/user-attachments/assets/b0068da0-4105-47a0-992e-7fc731524340)
+
+
 7.2 Cart
 
 The cart is cash on the LRU Cache as json for having a direct access of the cart state. In this way, the order worker access to this cart and know if the user have items on the cart and not placed orders. 
@@ -474,6 +495,9 @@ On Stopped Order Worker fucntion:
 
 
 7.4 Images
+
+![image](https://github.com/user-attachments/assets/8bcc58ee-c753-41b7-8b69-cdb8216f7e26)
+![image](https://github.com/user-attachments/assets/4a479df3-cb6e-4acb-83e1-00848d8c49bc)
 
 
 ## **8. Explanations in Viva Voce**
