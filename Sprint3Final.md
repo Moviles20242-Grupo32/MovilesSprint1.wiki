@@ -146,6 +146,9 @@ Type4: 3
 
 Looker studio dashboard link: https://lookerstudio.google.com/reporting/39517ad3-1145-4436-b807-8f79cbf5265b
 
+<img width="400" alt="Captura de pantalla 2024-11-03 a la(s) 3 25 28 p  m" src="https://github.com/user-attachments/assets/ec85140b-5df2-40b4-ac5e-9f3db59e33dc">
+
+
 ### 3.1 What is the historical average amount of money spent by each user in our app? Type4
 
 3.1.1 Why this type?
