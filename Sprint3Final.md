@@ -238,6 +238,9 @@ SS from Swift
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 26 16 p  m" src="https://github.com/user-attachments/assets/337a696d-9d49-472e-9d8e-bd58d3c09e61">
 
 SS from Kotlin
+<img width="982" alt="Captura de pantalla 2024-11-03 a las 9 11 59 a  m" src="https://github.com/user-attachments/assets/4ed2100f-2abc-41b2-aa70-7a99905fee1b">
+<img width="1000" alt="Captura de pantalla 2024-11-03 a las 9 12 12 a  m" src="https://github.com/user-attachments/assets/6bf1e275-97d2-4b1b-871f-ec5c3f415075">
+
 
 4.2 For CAS features
 The context aware feature is to check the user's location all the time, so if the user is 5km or less close to a Foodies restaurant, he/she would receive a notification indicating him/her this. In order to do this, there is a thread in background running every 5 minutes.
@@ -246,6 +249,9 @@ SS from Swift
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 29 35 p  m" src="https://github.com/user-attachments/assets/2c40345a-15f3-4374-98cd-85d6b811c5fb">
 
 SS from Kotlin
+<img width="1010" alt="Captura de pantalla 2024-11-03 a las 9 12 38 a  m" src="https://github.com/user-attachments/assets/9ea255d5-91a7-4ff2-95ba-221ac5c616c9">
+<img width="989" alt="Captura de pantalla 2024-11-03 a las 9 12 51 a  m" src="https://github.com/user-attachments/assets/a68bb808-91d2-41ac-9b41-3e2fbf2f693b">
+
 
 4.3 For checking connection status
 To check for the connection status, there is a thread that checks this all the time. When the connection status changes, it fetches data and restores the cart. Also, when there is connection, the location is updated.
@@ -257,6 +263,8 @@ SS from Swift
 To check if the the user haven't make an order when it have items on the shopping cart. This execution runs every 15 minutes, and if the user have items in their cart without completing an order, the app will send a push notification to remind them to place their order. 
 
 SS from Kotlin
+<img width="995" alt="Captura de pantalla 2024-11-03 a las 9 13 10 a  m" src="https://github.com/user-attachments/assets/ff60fd81-6fe9-40b9-80ee-815d21286ff1">
+<img width="1013" alt="Captura de pantalla 2024-11-03 a las 9 13 20 a  m" src="https://github.com/user-attachments/assets/569efc30-b8cc-4ec9-ab31-d133ddba5b22">
 
 
 ## **5. Local storage**
