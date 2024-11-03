@@ -166,6 +166,8 @@ This is a type 4 question because it provides the company with valuable informat
 It is Type 4 because it provides valuable information about user behavior that companies or third-party businesses can use for strategic planning. This type of question, such as identifying the "most ordered restaurant," offers insights into user preferences and trends, enabling businesses to tailor their marketing strategies, enhance their services, and form strategic partnerships. The data gained is strategic, helping businesses make informed decisions to improve their market position and respond effectively to customer demands.
 
 3.2.2 Visualization:
+<img width="187" alt="Captura de pantalla 2024-11-03 a las 9 19 09 a  m" src="https://github.com/user-attachments/assets/3d0a52dd-7a5e-45f6-bb12-41c9aa392f1f">
+
 
 3.1.3 Pipeline:
 
