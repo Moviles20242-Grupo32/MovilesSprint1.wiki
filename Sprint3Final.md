@@ -295,31 +295,29 @@ Kotlin
 
 5.1 Local DB
 
-![image](https://github.com/user-attachments/assets/4d5794b2-87bd-4e80-8292-6f1aaddf5d76)
-![image](https://github.com/user-attachments/assets/a4040473-7dde-4ee8-94b0-1cf354fb5ff7)
-![image](https://github.com/user-attachments/assets/f2dfcbc8-b86a-488d-8d4c-aea2b29c8ff2)
-![image](https://github.com/user-attachments/assets/2572085c-61a3-4ced-ba33-188952e83880)
-![image](https://github.com/user-attachments/assets/1d955dc5-a4ca-43e4-bfe0-a23d88c84ccc)
-![image](https://github.com/user-attachments/assets/cb9f7db5-e8d7-464b-8168-118202d017dc)
-
+<img width="400" src="https://github.com/user-attachments/assets/4d5794b2-87bd-4e80-8292-6f1aaddf5d76">
+<img width="400" src="https://github.com/user-attachments/assets/a4040473-7dde-4ee8-94b0-1cf354fb5ff7">
+<img width="400" src="https://github.com/user-attachments/assets/f2dfcbc8-b86a-488d-8d4c-aea2b29c8ff2">
+<img width="400" src="https://github.com/user-attachments/assets/2572085c-61a3-4ced-ba33-188952e83880">
+<img width="400" src="https://github.com/user-attachments/assets/1d955dc5-a4ca-43e4-bfe0-a23d88c84ccc">
+<img width="400" src="https://github.com/user-attachments/assets/cb9f7db5-e8d7-464b-8168-118202d017dc">
 
 5.2 Preferences home icon
 
-![image](https://github.com/user-attachments/assets/e1717503-9499-4303-8714-df8707bb16b0)
-![image](https://github.com/user-attachments/assets/589f7468-450a-4c25-924c-1e593e090e62)
-![image](https://github.com/user-attachments/assets/ad809ac7-e562-4196-98dc-62cc3586e69f)
-![image](https://github.com/user-attachments/assets/23b32dec-5fa0-4856-94ff-349be0be84a6)
-![image](https://github.com/user-attachments/assets/18a2408f-366f-4204-8bd3-18f9a87666b7)
-![image](https://github.com/user-attachments/assets/ec40c5ee-8781-478c-9cfc-87a5e811fdc4)
-![image](https://github.com/user-attachments/assets/717f49ff-4a04-4b22-8f66-c67af9785f84)
-
+<img width="400" src="https://github.com/user-attachments/assets/e1717503-9499-4303-8714-df8707bb16b0">
+<img width="400" src="https://github.com/user-attachments/assets/589f7468-450a-4c25-924c-1e593e090e62">
+<img width="400" src="https://github.com/user-attachments/assets/ad809ac7-e562-4196-98dc-62cc3586e69f">
+<img width="400" src="https://github.com/user-attachments/assets/23b32dec-5fa0-4856-94ff-349be0be84a6">
+<img width="400" src="https://github.com/user-attachments/assets/18a2408f-366f-4204-8bd3-18f9a87666b7">
+<img width="400" src="https://github.com/user-attachments/assets/ec40c5ee-8781-478c-9cfc-87a5e811fdc4">
+<img width="400" src="https://github.com/user-attachments/assets/717f49ff-4a04-4b22-8f66-c67af9785f84">
 
 5.3 Preferences user info
 
-![image](https://github.com/user-attachments/assets/8e70f46b-708e-4833-abe1-54dba7fbfb98)
-![image](https://github.com/user-attachments/assets/319c1508-42ab-40f3-ba15-5bafd20093a4)
-![image](https://github.com/user-attachments/assets/fd817ee1-4a6f-4eb5-b6f4-e3b720fbd090)
-![image](https://github.com/user-attachments/assets/3c293d56-b0f2-4760-a92a-3078c69c7ad4)
+<img width="400" src="https://github.com/user-attachments/assets/8e70f46b-708e-4833-abe1-54dba7fbfb98">
+<img width="400" src="https://github.com/user-attachments/assets/319c1508-42ab-40f3-ba15-5bafd20093a4">
+<img width="400" src="https://github.com/user-attachments/assets/fd817ee1-4a6f-4eb5-b6f4-e3b720fbd090">
+<img width="400" src="https://github.com/user-attachments/assets/3c293d56-b0f2-4760-a92a-3078c69c7ad4">
 
 ## **6. Connectivity for features**
 
@@ -460,13 +458,12 @@ Kotlin
 
 7.1 Firebase
 
-![image](https://github.com/user-attachments/assets/bfe09794-12ee-4622-b77e-d8c7caaccb22)
-![image](https://github.com/user-attachments/assets/26f31878-c192-4eab-9f2a-818777b78ba6)
-![image](https://github.com/user-attachments/assets/491a79e5-e841-4e65-a472-e426d1672813)
-![image](https://github.com/user-attachments/assets/dd8c2733-bfed-45b7-a95f-c3d8567bd9c9)
-![image](https://github.com/user-attachments/assets/f8295edb-4c9b-4961-ae18-d4b26ecc699d)
-![image](https://github.com/user-attachments/assets/b0068da0-4105-47a0-992e-7fc731524340)
-
+<img width="400" src="https://github.com/user-attachments/assets/bfe09794-12ee-4622-b77e-d8c7caaccb22">
+<img width="400" src="https://github.com/user-attachments/assets/26f31878-c192-4eab-9f2a-818777b78ba6">
+<img width="400" src="https://github.com/user-attachments/assets/491a79e5-e841-4e65-a472-e426d1672813">
+<img width="400" src="https://github.com/user-attachments/assets/dd8c2733-bfed-45b7-a95f-c3d8567bd9c9">
+<img width="400" src="https://github.com/user-attachments/assets/f8295edb-4c9b-4961-ae18-d4b26ecc699d">
+<img width="400" src="https://github.com/user-attachments/assets/b0068da0-4105-47a0-992e-7fc731524340">
 
 7.2 Cart
 
@@ -496,9 +493,8 @@ On Stopped Order Worker fucntion:
 
 7.4 Images
 
-![image](https://github.com/user-attachments/assets/8bcc58ee-c753-41b7-8b69-cdb8216f7e26)
-![image](https://github.com/user-attachments/assets/4a479df3-cb6e-4acb-83e1-00848d8c49bc)
-
+<img width="400" src="https://github.com/user-attachments/assets/8bcc58ee-c753-41b7-8b69-cdb8216f7e26">
+<img width="400" src="https://github.com/user-attachments/assets/4a479df3-cb6e-4acb-83e1-00848d8c49bc">
 
 ## **8. Explanations in Viva Voce**
 
