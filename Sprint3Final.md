@@ -167,12 +167,12 @@ It is Type 4 because it provides valuable information about user behavior that c
 Order Placement in Firebase: When a user places an order, the order details, including information about the food item (such as item_name, item_cost, item_quantity), are stored in a Firebase collection. Each order typically includes a user ID and other relevant information.
 
 Exporting Data to Google Cloud Platform (GCP):Firebase data is exported to GCP. This was done using Firebase’s integration features that transfer data to BigQuery.
-<img width="1026" alt="Captura de pantalla 2024-11-03 a las 7 54 15 a  m" src="https://github.com/user-attachments/assets/10060fda-81fc-49ff-98a5-6ceb58ae0899">
+<img width="400" alt="Captura de pantalla 2024-11-03 a las 7 54 15 a  m" src="https://github.com/user-attachments/assets/10060fda-81fc-49ff-98a5-6ceb58ae0899">
 
 Data in BigQuery:The exported data is loaded into a BigQuery table, where it can be analyzed using SQL queries. In this case, the ordered_food field contains information about each food item, including the item_name, which represents the restaurant.
 
 Analysis Using SQL Query:To find the most ordered restaurant, I used an SQL query that counts how many times each restaurant appears in the ordered_food field and then selects the one with the highest count.
-<img width="712" alt="Captura de pantalla 2024-11-03 a las 7 55 47 a  m" src="https://github.com/user-attachments/assets/220bbe0f-c405-4415-bdef-29203fca798c">
+<img width="400" alt="Captura de pantalla 2024-11-03 a las 7 55 47 a  m" src="https://github.com/user-attachments/assets/220bbe0f-c405-4415-bdef-29203fca798c">
 
 ### 3.3  In the last month what was the time time slot with the most amount of orders? Type 4
 
@@ -200,9 +200,10 @@ The users that use the filter, are registered in a collection with their id and 
 
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 05 35 p  m" src="https://github.com/user-attachments/assets/664ec10d-99d7-4c60-92fd-ff707d0cdbea">
 
-### 3.5 Which is the cheapest mistery box offered on the market?
+### 3.5 Which is the cheapest mistery box offered on the market? Type 2
 
 3.5.1 Why this type?
+
 Is a Type 2 business question because it seeks specific information about the pricing of a product category (mystery boxes) in the market. The benefit of this question is that can be answer to each user, through the app interface.
 
 3.5.2 Functioning of the feature
@@ -235,36 +236,43 @@ The users that use the filter, are registered in a collection with their id and 
 The items showed in the main page are the boxes available. These boxes change all the time as they depend on the restaurants' offer. Therefore, the boxes from Firebase should be fetched all the time. In order to avoid performance bugs, a thread in background would be executed nested to a thread of type user interactive, this to paint the boxes in the UI. 
 
 SS from Swift
+
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 26 16 p  m" src="https://github.com/user-attachments/assets/337a696d-9d49-472e-9d8e-bd58d3c09e61">
 
 SS from Kotlin
-<img width="982" alt="Captura de pantalla 2024-11-03 a las 9 11 59 a  m" src="https://github.com/user-attachments/assets/4ed2100f-2abc-41b2-aa70-7a99905fee1b">
-<img width="1000" alt="Captura de pantalla 2024-11-03 a las 9 12 12 a  m" src="https://github.com/user-attachments/assets/6bf1e275-97d2-4b1b-871f-ec5c3f415075">
+
+<img width="400" alt="Captura de pantalla 2024-11-03 a las 9 11 59 a  m" src="https://github.com/user-attachments/assets/4ed2100f-2abc-41b2-aa70-7a99905fee1b">
+<img width="400" alt="Captura de pantalla 2024-11-03 a las 9 12 12 a  m" src="https://github.com/user-attachments/assets/6bf1e275-97d2-4b1b-871f-ec5c3f415075">
 
 
 4.2 For CAS features
 The context aware feature is to check the user's location all the time, so if the user is 5km or less close to a Foodies restaurant, he/she would receive a notification indicating him/her this. In order to do this, there is a thread in background running every 5 minutes.
 
 SS from Swift
+
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 29 35 p  m" src="https://github.com/user-attachments/assets/2c40345a-15f3-4374-98cd-85d6b811c5fb">
 
 SS from Kotlin
-<img width="1010" alt="Captura de pantalla 2024-11-03 a las 9 12 38 a  m" src="https://github.com/user-attachments/assets/9ea255d5-91a7-4ff2-95ba-221ac5c616c9">
-<img width="989" alt="Captura de pantalla 2024-11-03 a las 9 12 51 a  m" src="https://github.com/user-attachments/assets/a68bb808-91d2-41ac-9b41-3e2fbf2f693b">
+
+<img width="400" alt="Captura de pantalla 2024-11-03 a las 9 12 38 a  m" src="https://github.com/user-attachments/assets/9ea255d5-91a7-4ff2-95ba-221ac5c616c9">
+<img width="400" alt="Captura de pantalla 2024-11-03 a las 9 12 51 a  m" src="https://github.com/user-attachments/assets/a68bb808-91d2-41ac-9b41-3e2fbf2f693b">
 
 
-4.3 For checking connection status
+4.3 For checking connection status * Just in Swift
+
 To check for the connection status, there is a thread that checks this all the time. When the connection status changes, it fetches data and restores the cart. Also, when there is connection, the location is updated.
 
 SS from Swift
+
 <img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 4 32 00 p  m" src="https://github.com/user-attachments/assets/a5cef028-2f8d-47f3-91c4-5bb155045fe8">
 
-4.4 Not order create check
+4.4 Not order create check *Just in Kotlin
+
 To check if the the user haven't make an order when it have items on the shopping cart. This execution runs every 15 minutes, and if the user have items in their cart without completing an order, the app will send a push notification to remind them to place their order. 
 
 SS from Kotlin
-<img width="995" alt="Captura de pantalla 2024-11-03 a las 9 13 10 a  m" src="https://github.com/user-attachments/assets/ff60fd81-6fe9-40b9-80ee-815d21286ff1">
-<img width="1013" alt="Captura de pantalla 2024-11-03 a las 9 13 20 a  m" src="https://github.com/user-attachments/assets/569efc30-b8cc-4ec9-ab31-d133ddba5b22">
+<img width="400" alt="Captura de pantalla 2024-11-03 a las 9 13 10 a  m" src="https://github.com/user-attachments/assets/ff60fd81-6fe9-40b9-80ee-815d21286ff1">
+<img width="400" alt="Captura de pantalla 2024-11-03 a las 9 13 20 a  m" src="https://github.com/user-attachments/assets/569efc30-b8cc-4ec9-ab31-d133ddba5b22">
 
 
 ## **5. Local storage**
@@ -362,7 +370,7 @@ Managing of lack of connectivity: the user can type in the view but cannot regis
 
 ## **7. Caching strategy**
 
-Swift
+### Swift
 
 In the first place, a CacheManager class is built for controlling everything related to caching in the application. The class is instantiated following a singleton pattern, enforced by a static access to the instance and a private initialization.
 
@@ -452,7 +460,7 @@ Image cache in use in ItemView:
 
 ![Captura de pantalla 2024-10-31 a la(s) 12 51 02 p  m](https://github.com/user-attachments/assets/21a72c08-d8a8-4a5e-a3d4-910b719adfe0)
 
-Kotlin
+### Kotlin
 
 7.1 Firebase
 
@@ -471,7 +479,6 @@ LRU Cache Manager as singleton:
 
 ![image](https://github.com/user-attachments/assets/db2f6d13-fdf2-445b-8de0-7c75dfee567c)
 
-
 _cart Mutable Live Data object configuration for being observed constantly:
 
 ![image](https://github.com/user-attachments/assets/fea0d4dc-d198-4ce2-b269-6bfd781c5eba)
@@ -487,7 +494,6 @@ Order worker access to cart state:
 On Stopped Order Worker fucntion: 
 
 ![image](https://github.com/user-attachments/assets/44f1af56-2032-4dba-939e-2bac6fa14e0a)
-
 
 7.4 Images
 
@@ -614,10 +620,9 @@ Swift
 
 Kotlin
 
-<img width="600" alt="Captura de pantalla 2024-10-30 a la(s) 5 24 55 p  m" src="https://github.com/user-attachments/assets/8ed9e166-ba3a-44fc-b629-6360f409fa78">
+<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 5 24 55 p  m" src="https://github.com/user-attachments/assets/8ed9e166-ba3a-44fc-b629-6360f409fa78">
 
-
-<img width="600" alt="Captura de pantalla 2024-10-30 a la(s) 5 24 55 p  m" src="https://github.com/user-attachments/assets/39bb7c8e-611d-4da9-8239-851432a7b11f">
+<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 5 24 55 p  m" src="https://github.com/user-attachments/assets/39bb7c8e-611d-4da9-8239-851432a7b11f">
 
 
 
