@@ -609,7 +609,7 @@ Swift
 
 Kotlin
 
-<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 5 23 40 p  m" src="https://github.com/user-attachments/assets/aed22f4c-f494-4056-a616-709c4e9dd0c4">
+<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 5 23 40 p  m" src="https://github.com/user-attachments/assets/f669b0e9-e710-458a-8d7d-942228d8dd14">
 
 
 ### 14.2 Boards
