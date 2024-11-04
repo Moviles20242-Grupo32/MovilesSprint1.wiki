@@ -597,7 +597,10 @@ Swift
 Kotlin
 
 Issues
-When a pull request is send, an issue and a milestone is associated. Also, the reviewers are associated.
+When a pull request is send a milestone is associated. Also, the reviewers are associated.
+
+<img width="400" alt="Captura de pantalla 2024-10-30 a la(s) 5 15 55 p  m" src="https://github.com/user-attachments/assets/e4a3d7dc-725f-4a70-87f2-85ad12fea824">
+
 
 ## **14. Individual**
 
