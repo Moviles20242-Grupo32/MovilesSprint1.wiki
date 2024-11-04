@@ -62,7 +62,7 @@ o Storage type: Cache and local storage
 
 o Stored data type:
 Swift-> NSCache (objects) and SQLite (elements)
-Kotlin-> TODO
+Kotlin-> LRUCache (shopping cart) and MySQL (items)
 
 
 3. Title/ID: The user shouldn't be allowed to log in or register under no connection
@@ -97,7 +97,7 @@ o Stored data type: not used for the previous explained reason
 
 5. Title/ID: Cart functioning
 
-o Event description: The items of the cart and the state of the cart isn't lost when there i no connection.
+o Event description: The items of the cart and the state of the cart isn't lost when there is no connection.
 
 o System response: The system keeps the items in the cart, the user can add or remove items of the cart and when the connection is recovered, the state of the cart remains the same. 
 
@@ -118,14 +118,14 @@ Swift
 2. https://github.com/user-attachments/assets/35f1ac65-5d4a-4705-9768-368e4b45a525
 3. https://github.com/user-attachments/assets/3aaf8a88-25e2-44cb-b536-438f0d77640b
 4. https://github.com/user-attachments/assets/49dd478e-07fe-44e1-ad9b-91baf6642100
-5.
+
 
 Kotlin
-1.
-2.
-3.
-4.
-5.
+1. https://github.com/user-attachments/assets/022fbf6d-bee8-463b-9158-a535ed6ad9e0
+2. https://github.com/user-attachments/assets/8e76162d-5aa9-4f57-aae2-e49d969f4b8a
+3. https://github.com/user-attachments/assets/87a91044-689c-4558-986c-ac40a33d42d6
+4. https://github.com/user-attachments/assets/c846f168-1cab-4d97-8bef-37b3873b6bc0 
+
 
 ## **3. Business questions**
 
