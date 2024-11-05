@@ -586,6 +586,8 @@ SS Kotlin
 
 ## **12. Ethics component**
 
+https://www.youtube.com/watch?v=i4MWCMJGxdE
+
 ## **13. Collaboration**
 
 Gitflow
