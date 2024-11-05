@@ -8,6 +8,8 @@ Swift project and kanvan board: https://github.com/orgs/Moviles20242-Grupo32/pro
 
 Kotlin project and kanvan board: https://github.com/orgs/Moviles20242-Grupo32/projects/7
 
+Kotlin apk file: https://github.com/Moviles20242-Grupo32/KotlinSprint2/blob/main/foodies.apk
+
 ## **1. Correction of Sprint 2**
 
 Analytics pipeline
