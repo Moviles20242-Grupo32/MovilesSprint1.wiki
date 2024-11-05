@@ -67,19 +67,19 @@ Avoid creating unnecessary objects
 
 # 4. New features
 
-## 4.a Multi threading -> Notification of no placed order   Mari &
+## 4.a Multi threading -> Notification of no placed order   Dani &
 
 Swift
 
 Kotlin
 
-## 4.b Local storage -> Save the last order, last order button  Juan &
+## 4.b Local storage -> Save the last order, last order button  Mari &
 
 Swift
 
 Kotlin
 
-## 4.c Caching -> Save the last order, last order button  Juan &
+## 4.c Caching -> Save the last order, last order button  Mari &
 
 Swift
 
