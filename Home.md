@@ -13,3 +13,6 @@ Welcome to the MovilesApp wiki!
 
 # Sprint 3:
 ## [Final](https://github.com/DanielaUribe2001/MovilesApp/wiki/Sprint3Final)
+
+# Sprint 4:
+## [Final](https://github.com/DanielaUribe2001/MovilesApp/wiki/Sprint4Final)
