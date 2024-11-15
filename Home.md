@@ -16,3 +16,6 @@ Welcome to the MovilesApp wiki!
 
 # Sprint 4:
 ## [Final](https://github.com/DanielaUribe2001/MovilesApp/wiki/Sprint4Final)
+
+# App report4:
+## [Final](https://github.com/DanielaUribe2001/MovilesApp/wiki/AppReport4)
