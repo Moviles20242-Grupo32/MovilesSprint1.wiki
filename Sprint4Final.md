@@ -125,15 +125,15 @@ Total business questions: Type 1: 0 Type2: 4 Type3: 6 Type4: 4  Type 5: 2
 
 Looker studio dashboard link: https://lookerstudio.google.com/reporting/39517ad3-1145-4436-b807-8f79cbf5265b
 
-## 6.1 In the last month, what was the most searched term ? Type 4 Villota
+## 6.1 In the last month, what was the most searched term ? Type 4 Vale
 
 ## 6.2 In the last month, how many users received a notification indicating that they were close to a Foodies restaurant? Type 5 Dani
 
 ## 6.3 In the last month, what percentage of users received a notification indicating they hadn't completed an order ? Type 5 Mari
 
-## 6.4 In the last month, what percentage of users used the last order feature ? Type 3 Arevalo
+## 6.4 In the last month, what percentage of users used the last order feature ? Type 3 Villota
 
-## 6.5 In the last month, what was the most searched term ? Type 4 Villota
+## 6.5 In the last month, what percentage of users looked at the detail of a product ? Type 4 Arévalo
 
 ## 6.6 In the last month, what percentage of users used the track the order feature ? Type 3 Juan
 
