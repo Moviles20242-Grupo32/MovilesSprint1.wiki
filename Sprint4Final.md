@@ -16,13 +16,120 @@ Kotlin apk file: https://github.com/Moviles20242-Grupo32/KotlinSprint2/blob/main
 
 # 2. Value proposition
 
+We explain the value proposition in terms of the following criteria.
+
 ## 2.1 Features
+
+Feature-Driven User Experience
+Personalized Location Awareness: Notifications are sent to users when they are within a 2km radius of a participating restaurant, ensuring they never miss out on nearby deals.
+Smart Box Discovery: Highlight the most-ordered surprise box from the past month as a banner to guide users toward popular choices.
+Voice-Enabled Interaction: A text-to-speech feature reads out available boxes and cart contents when users activate the megaphone button, enhancing accessibility and convenience.
+
+Enhanced Shopping & Order Management
+Dynamic Cart Control: Users can add, remove, increase, or decrease items in their cart directly from the Home or Cart views.
+Quick Reorders: Add all items from the last order to the cart with a single tap, simplifying repeat purchases.
+Detailed Insights: View item details to make informed decisions about surprise box purchases.
+Real-Time Order Tracking: Access current orders and their locations on an integrated map for easy pickup coordination.
+
+Intelligent Search & Filtering
+Smart Filtering: Users can filter by top-rated (5-star) boxes or based on their latest search query.
+Customized Query Search: Tailor results to specific preferences, making box discovery faster and more intuitive.
+
+Seamless Account Management & Authentication
+Secure Firebase Authentication: Log in, log out, and register effortlessly while keeping user data secure.
+Profile Management: Users can view and manage their profiles with ease.
+
+Business Intelligence & Data Insights
+Actionable Metrics: Firebase tracks and registers user interactions to provide insights for continuous business improvement and customer satisfaction.
+Order Records & Trends: Understand user preferences by tracking orders, ranking boxes, and identifying popular choices.
+
+Sustainability & Value
+Support for Zero Waste: Foodies bridges the gap between surplus food and eco-conscious users by offering discounted surprise boxes, driving sustainability efforts.
+Affordable Dining: Customers enjoy 50% off delicious meals while helping businesses reduce food waste.
 
 ## 2.2 Business questions
 
+Foodies App empowers decision-making and enhances user engagement by systematically collecting and analyzing data through key business questions. These insights enable the app to continuously evolve and deliver value to both users and partner establishments.
+
+Understanding User Behavior
+Search Trends and Interactions: Analyzing the most searched terms and average daily interactions with filters allows the app to refine search functionality, making it more intuitive and aligned with user preferences.
+Time Efficiency: Tracking the time it takes for users to complete an order journey helps optimize the app's interface for quicker transactions.
+
+Enhancing Notifications & Engagement
+Location-Based Notifications: Insights on how many users received proximity notifications ensure the system's effectiveness in driving foot traffic to participating restaurants.
+Order Completion Reminders: Evaluating the percentage of users notified about incomplete orders highlights opportunities to convert potential drop-offs into completed transactions.
+
+Promoting Key Features
+Feature Adoption Metrics: Tracking the usage of functionalities like last-order reordering, product detail views, and order tracking informs feature prioritization and improvement.
+Filter Efficiency: Measuring the use of advanced filters (e.g., 5-star boxes, recent searches) ensures that these tools meet user needs and drive satisfaction.
+
+Driving Restaurant and Box Optimization
+Box Popularity and Ordering Trends: Identifying the most ordered boxes, restaurants, and cost-effective options provides data to refine offerings and pricing strategies.
+Order Timing Insights: Knowing peak order times helps participating establishments optimize their inventory postings for maximum impact.
+
+Financial and Historical Insights
+Spending Analysis: Understanding the historical average spent by users helps tailor promotions and loyalty rewards.
+Participation Metrics: Monitoring total orders and percentage usage of app features helps measure growth and customer retention.
+
+Actionable Data for Continuous Improvement
+User-Centric Evolution: By analyzing feature usage percentages and trends, the app evolves to match user expectations, creating a more engaging and efficient experience.
+Enhanced Restaurant Collaboration: Insights from business questions empower partner establishments to align their surplus food strategies with user demand.
+
 ## 2.3 Proposed revenue model
+Foodies' value proposition is rooted in creating a win-win ecosystem for users and partner establishments while maintaining a sustainable and competitive revenue model inspired by proven industry benchmarks.
+
+Revenue-Generating Model
+Commission-Based Profitability: By retaining 30% of the price shown to consumers, Foodies aligns with industry standards, ensuring profitability while offering affordable surplus food. This approach leverages the success of Food Tech giants like Uber Eats.
+Efficient Cost Management: A gross profit margin of 7.8% on the commission translates to a 26.1% margin relative to the consumer price, providing a competitive edge while sustaining operational health.
+
+Controlled Costs of Goods Sold (COGS)
+Packaging and Logistics: With COGS at 22.2%, the model ensures high-quality packaging and efficient logistics while minimizing waste and retaining profitability. This focus reinforces the app’s commitment to food sustainability.
+
+Net Profit Optimization
+Strategic Expense Management: Based on Uber Eats’ operational metrics, Foodies anticipates a net profit margin of 5.4%, factoring in delivery compensation, marketing, vehicle maintenance, technology upkeep, and administrative costs.
+Focused Marketing Investment: Initial marketing efforts will represent a significant but controlled expenditure to boost visibility and user acquisition, mirroring industry best practices where marketing accounts for the majority of operational costs.
+
+Value for Partner Establishments
+Revenue Sharing: The 70% share for participating restaurants and bakeries incentivizes collaboration, turning potential food waste into a revenue stream.
+Increased Foot Traffic: Push notifications and location-based alerts drive customers to physical locations, offering an additional upselling opportunity for establishments.
+
+Affordable, Sustainable Options for Consumers
+Cost-Effective Pricing: Consumers enjoy surprise boxes at 50% off regular prices, creating a unique value proposition that aligns with the app’s goal to reduce food waste and support eco-conscious consumption.
+
+Market Position and Scalability
+Sustainable Growth: By balancing competitive commission rates with controlled operational expenses, Foodies is positioned to achieve sustainable growth and profitability while scaling its operations.
+Proven Success Metrics: Emulating industry leaders ensures the app’s revenue model is robust, with a focus on long-term value for users, partners, and stakeholders.
 
 ## 2.4 Collected data
+
+Foodies' value proposition leverages robust data collection and analytics to optimize operations, enhance user experiences, and empower decision-making for both consumers and partner establishments. The data collected serves as the backbone of the platform's functionality and growth, enabling smarter and more sustainable solutions.
+
+User Behavior Insights
+Search Patterns: Data on the most searched terms, filters, and categories helps identify user preferences and tailor the app’s offerings. For example, tracking which filters (e.g., 5-star ranked boxes) are most used provides actionable insights for marketing and partner engagement.
+Engagement Metrics: Monitoring daily interactions with filters and the average time users take to complete an order provides valuable data for improving app usability and streamlining the order process.
+
+Operational Optimization
+Order Data: Collecting information about the most ordered boxes and the time slots with the highest activity allows Foodies to recommend optimal posting times to partners, improving their sales performance.
+Notification Effectiveness: Data on the percentage of users who respond to location-based or incomplete-order notifications enables refinement of these features to maximize engagement and conversions.
+
+Customer Experience Enhancement
+Feature Usage: Insights into how users interact with features like “Last Order,” product detail views, and order tracking enable Foodies to prioritize enhancements and add new features that align with user needs.
+Proximity Awareness: Tracking when users are near partner establishments allows for personalized, real-time notifications, increasing the likelihood of purchase while fostering convenience.
+
+Business Intelligence for Partners
+Demand Trends: By analyzing the top-performing mystery boxes and restaurants, Foodies equips partners with data to optimize their offerings and pricing strategies.
+Consumer Behavior: Reports on purchase frequency, average spending, and peak activity periods empower restaurants to adjust inventory and marketing tactics effectively.
+
+Sustainability Metrics
+Impact Tracking: Data on the number of boxes sold and food items saved from waste provides measurable insights into Foodies' environmental impact, appealing to eco-conscious users and stakeholders.
+
+Growth and Revenue Insights
+Monetization Analysis: By tracking average spending per user and the effectiveness of marketing campaigns, Foodies ensures sustained revenue growth while optimizing customer acquisition costs.
+Trend Identification: Historical data on user spending and order patterns enables long-term planning and expansion into new markets.
+
+Actionable Analytics for Marketing
+Targeted Campaigns: Understanding user preferences, such as the popularity of specific restaurants or boxes, allows Foodies to create highly targeted marketing campaigns, maximizing ROI.
+User Retention: Data on incomplete orders or feature usage helps identify areas to reduce churn and improve user retention strategies.
 
 
 # 3. Micro optimization   Dani & 
@@ -177,6 +284,14 @@ Filter by the 5 star ranked boxes
 Filter by the the latest search
 
 Sprint 4
+
+Add all the items of the last order to the cart
+
+View the detail of an item
+
+View all the current orders
+
+View in the map the order
 
 ## 7.b Referred in literal 6
 
