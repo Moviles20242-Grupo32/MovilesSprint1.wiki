@@ -140,13 +140,20 @@ Swift
 Use indexed loops instead of iterator and for-each loop
 Use the lifecycle methods properly to avoid memory/energy leaks
 
-3.1.1 Profiling before
+3.1.1 Profiling before and after
 
-3.1.2 Code before
+<img width="400" alt="MemoryProfilingBefore" src="https://github.com/user-attachments/assets/311c43b8-09b0-44ab-9065-88c480eb9194">
+<img width="400" alt="MemoryProfilingAfter" src="https://github.com/user-attachments/assets/57122dc5-a9b1-4fb1-8428-e4c2ed63a86f">
 
-3.1.3 Profiling after
+<img width="1009" alt="NoMemoryLeaks" src="https://github.com/user-attachments/assets/fe18d55d-078f-4ac3-93e1-7ed9042dc777">
 
-3.1.14 Code after
+
+3.1.2 Code before and after
+
+Usage of loops
+<img width="400" alt="UsageLoopsBefore" src="https://github.com/user-attachments/assets/451242d0-a045-4542-b82a-5878cce953a6">
+
+
 
 
 ## 3.2 Unused resources
