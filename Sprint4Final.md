@@ -153,6 +153,7 @@ Use the lifecycle methods properly to avoid memory/energy leaks
 Remove unused resource
 
 3.2.1 Profiling before and after
+
 <img width="400" alt="CrashaliticsProfilingBefore" src="https://github.com/user-attachments/assets/8310d85b-6f97-427e-bfd8-1ad2ef63b2f5">
 <img width="400" alt="CrashaliticsProfilingAfter" src="https://github.com/user-attachments/assets/28917c0a-21a6-4931-9c3b-7f95b3a97f96">
 
@@ -163,18 +164,22 @@ Remove unused resource
 3.2.2 Code before and after
 
 Remove import of Firebase analytics in the CartView.swift file
+
 <img width="400" alt="AnalyticsCartBefore" src="https://github.com/user-attachments/assets/efbbdb77-d349-4613-9e0d-ddd18df2465b">
 <img width="400" alt="AnalyticsCartAfter" src="https://github.com/user-attachments/assets/b0f24a33-3316-467f-a20d-7f76ed30d2c4">
 
 Remove usage of Firebase analytics to load events in the CartView.swift file
+
 <img width="400" alt="AnalyticsCartBefore1" src="https://github.com/user-attachments/assets/5e45da16-5f60-4c72-9192-314dcab1c5b4">
 <img width="400" alt="AnalyticsCartAfter1" src="https://github.com/user-attachments/assets/6c1ab532-8dba-4440-8126-9934e58ea21f">
 
 Remove import of Firebase analytics in the Home.swift file
+
 <img width="400" alt="AnalyticsHomeBefore" src="https://github.com/user-attachments/assets/c880e23e-ae32-4644-bb14-e7b9f35ec4d9">
 <img width="400" alt="AnalyticsHomeAfter" src="https://github.com/user-attachments/assets/2eca9bbf-4ab6-4641-ab00-8b2f259e5eca">
 
 Remove usage of Firebase analytics to load events in theHome.swift file
+
 <img width="400" alt="AnalyticsHomeBefore1" src="https://github.com/user-attachments/assets/dbf8ac61-c2bd-4d0e-9444-738643b70746">
 <img width="400" alt="AnalyticsHomeAfter1" src="https://github.com/user-attachments/assets/f2bc1f78-fb1d-4cc0-a54e-4c4a2a622322">
 
@@ -182,10 +187,12 @@ Remove usage of Firebase analytics to load events in theHome.swift file
 <img width="400" alt="AnalyticsHomeAfter2" src="https://github.com/user-attachments/assets/2fd3475d-1c98-49f1-9d13-c8099a3e7682">
 
 Remove unnecessary file of AnalyticsView.swift
+
 <img width="400" alt="AnalyticsViewBefore" src="https://github.com/user-attachments/assets/c7778b91-88bb-4d44-8b3b-d958ccfe23a1">
 <img width="400" alt="AnalyticsViewAfter" src="https://github.com/user-attachments/assets/9cb29b84-91a6-4ac3-8896-d5da54980875">
 
 Eliminate unused packages and dependencies
+
 <img width="400" alt="CrashaliticsBefore" src="https://github.com/user-attachments/assets/29c95f67-e7a5-4392-948f-7165b78a461c">
 <img width="400" alt="FirebaseDependenciesAfter" src="https://github.com/user-attachments/assets/a34fa2ab-92bf-4e0c-bb35-3c8cedafc17f">
 
