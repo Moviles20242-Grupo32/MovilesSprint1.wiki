@@ -198,19 +198,32 @@ Eliminate unused packages and dependencies
 
 
 
-
-
 ## 3.3 Unnecessary objects
 
 Avoid creating unnecessary objects
 
-3.3.1 Profiling before
+3.3.1 Profiling before and after
 
-3.3.2 Code before
+<img width="400" alt="ColorProfiling" src="https://github.com/user-attachments/assets/39462458-8413-4627-90f6-da866b51976e">
+<img width="400" alt="ColorProfilingAfter" src="https://github.com/user-attachments/assets/2ac6d457-de2b-4b9b-b2d2-3a213a55a848">
 
-3.3.3 Profiling after
 
-3.3.14 Code after
+3.3.2 Code before and after
+
+Using color objects
+
+<img width="400" alt="Captura de pantalla 2024-11-21 a la(s) 5 45 34 p  m" src="https://github.com/user-attachments/assets/26e5790b-4a31-462e-a996-05be9f354775">
+
+Using attributes and foreground
+
+<img width="400" alt="UseAttributes" src="https://github.com/user-attachments/assets/17404d56-86ba-4e18-a66a-c76ae60e9a40">
+<img width="400" alt="UseForegorund" src="https://github.com/user-attachments/assets/5c3c49d2-1c36-4fa7-b96c-787019b8d8b9">
+
+Off screen rendering
+
+<img width="400" alt="Before-offscreenrendering" src="https://github.com/user-attachments/assets/9df4d926-173c-4eb8-9162-7bd94c9110f8">
+<img width="400" alt="AfterNooffsecreenrender" src="https://github.com/user-attachments/assets/93f926df-9ed7-44ae-a413-3d04c57c2fb1">
+<img width="400" alt="Result-Nooffscreenrender" src="https://github.com/user-attachments/assets/3c4866f0-843a-4b6a-a3a2-ae4d96ba8e4f">
 
 
 # 4. New features
