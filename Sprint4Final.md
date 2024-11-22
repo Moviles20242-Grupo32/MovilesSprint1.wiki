@@ -238,6 +238,10 @@ Off screen rendering
 ## 4.a Multi threading -> Notification of no placed order   Dani &
 
 Swift
+Notification of no placed order
+
+
+Notification of promotion
 
 Kotlin
 
