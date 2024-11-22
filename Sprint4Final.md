@@ -365,6 +365,9 @@ This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it
 
 ## 6.6 In the last month, what percentage of users used the track the order feature ? Type 3 Juan
 
+6.6.1 Type justification: This question is type 3 because it evaluates the utilization of a feature, indicating the developers how it is used and how could they make the app features better.
+
+
 
 # 7. List functionalities
 
