@@ -238,10 +238,15 @@ Off screen rendering
 ## 4.a Multi threading -> Notification of no placed order   Dani &
 
 Swift
+
 Notification of no placed order
+
+<img width="400" alt="Captura de pantalla 2024-11-21 a la(s) 7 51 44 p  m" src="https://github.com/user-attachments/assets/b0cb88c8-1ca2-4c3f-9c6a-79372a1af48c">
 
 
 Notification of promotion
+
+<img width="400" alt="Captura de pantalla 2024-11-21 a la(s) 7 51 19 p  m" src="https://github.com/user-attachments/assets/a56f3660-6442-448a-8b3d-bf0201b9a332">
 
 Kotlin
 
