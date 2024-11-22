@@ -321,9 +321,12 @@ Total business questions: Type 1: 0 Type2: 4 Type3: 6 Type4: 4  Type 5: 2
 
 Looker studio dashboard link: https://lookerstudio.google.com/reporting/39517ad3-1145-4436-b807-8f79cbf5265b
 
+SS of the dashboard
+
 ## 6.1 In the last month, what was the most searched term ? Type 4 Vale
 
-## 6.2 In the last month, how many users received a notification indicating that they were close to a Foodies restaurant? Type 5 Dani
+## 6.2 In the last month, how many users received a notification indicating that they were close to a Foodies restaurant?
+This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it indicates developers how many notification are actually sent, measuring the usage of this feature. Finally, it is type 4 as it indicates Foodies and even the establishments how well they are placed, if they are near where the users are located.
 
 ## 6.3 In the last month, what percentage of users received a notification indicating they hadn't completed an order ? Type 5 Mari
 
