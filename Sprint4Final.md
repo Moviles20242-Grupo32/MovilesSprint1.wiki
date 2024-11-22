@@ -299,7 +299,13 @@ No track orders when no internet
 
 <img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 19 49 14" src="https://github.com/user-attachments/assets/a8cba163-721d-4367-aff1-4949e8b0f970">
 
+No use of star filter when no internet
 
+<img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 20 22 38" src="https://github.com/user-attachments/assets/e8be3121-aeb8-4f74-8bfd-8281bd85b99e">
+
+No use of latest search filter when no internet
+
+<img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 20 22 41" src="https://github.com/user-attachments/assets/58bab55d-5653-4adc-a2f6-b3c69b8be1ef">
 
 Kotlin
 
