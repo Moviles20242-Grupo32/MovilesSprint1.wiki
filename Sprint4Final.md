@@ -137,6 +137,7 @@ User Retention: Data on incomplete orders or feature usage helps identify areas 
 Swift
 
 ## 3.1 Loops & Commented code & Lifecycle
+
 Use indexed loops instead of iterator and for-each loop
 Use the lifecycle methods properly to avoid memory/energy leaks
 
@@ -151,8 +152,30 @@ Use the lifecycle methods properly to avoid memory/energy leaks
 3.1.2 Code before and after
 
 Usage of loops
+
 <img width="400" alt="UsageLoopsBefore" src="https://github.com/user-attachments/assets/451242d0-a045-4542-b82a-5878cce953a6">
 
+<img width="582" alt="UsageLoopsAfter" src="https://github.com/user-attachments/assets/19895efe-9aa2-46dc-81f7-30c701e80af6">
+
+<img width="400" alt="UsageLoopsBefore1" src="https://github.com/user-attachments/assets/d0464af5-2c5f-4226-86ea-8ec36186cf40">
+
+<img width="400" alt="UsageLoopsAfter1" src="https://github.com/user-attachments/assets/9b0b2f2e-ce96-46b7-8b7b-192eca3dbb76">
+
+Commented code
+
+<img width="400" alt="EliminateExcessCommentedCode" src="https://github.com/user-attachments/assets/c92661a9-3ed9-4a46-b461-5ee8deb77b11">
+
+Deleting previews
+
+<img width="400" alt="DeletingPreviews" src="https://github.com/user-attachments/assets/0f39cd07-302e-4619-abfb-77daa47decc5">
+
+Eliminate unused objects
+
+<img width="400" alt="EliminateUnsedObjects" src="https://github.com/user-attachments/assets/526e9650-4313-4da3-a0f2-14f857a51ab0">
+
+State to observable
+
+<img width="400" alt="StateToObservable" src="https://github.com/user-attachments/assets/aae74754-491f-4285-996a-ac6c6630ac84">
 
 
 
