@@ -283,21 +283,28 @@ Kotlin
 
 # 5. New views
 
-## 5.1 Log in
+## 5.1 Detail
 
 Swift
+
+<img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 20 03 42" src="https://github.com/user-attachments/assets/c7a40ccc-a939-48b6-883f-44727a8d1e20">
 
 Kotlin
 
-## 5.2 Register
+## 5.2 Orders
 
 Swift
+
+<img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 20 03 24" src="https://github.com/user-attachments/assets/74549a16-8e62-4ba3-bf2f-c18ca974dda4">
 
 Kotlin
 
-## 5.3 Track order state   Juan
+
+## 5.3 Track orders
 
 Swift
+
+<img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 20 03 34" src="https://github.com/user-attachments/assets/60d37603-27ee-47b9-931e-b0c7f7b04405">
 
 Kotlin
 
