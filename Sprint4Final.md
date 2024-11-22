@@ -260,9 +260,13 @@ Kotlin
 ## 4.d Eventual connectivity strategy
 
 Swift
+
 No track orders when no internet
+
 <img width="400" alt="Captura de pantalla 2024-11-21 a la(s) 7 49 00 p  m" src="https://github.com/user-attachments/assets/488d2369-ac86-49e5-9443-362aa57bc8b4">
-![Simulator Screenshot - iPhone 15 - 2024-11-21 at 19 49 14](https://github.com/user-attachments/assets/a8cba163-721d-4367-aff1-4949e8b0f970)
+
+<img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 19 49 14" src="https://github.com/user-attachments/assets/a8cba163-721d-4367-aff1-4949e8b0f970">
+
 
 
 Kotlin
