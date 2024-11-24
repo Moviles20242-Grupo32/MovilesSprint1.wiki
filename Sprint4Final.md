@@ -149,12 +149,13 @@ In the before memory profiling scenario, that the in total 116.23 MiB were consu
 <img width="400" alt="MemoryProfilingBefore" src="https://github.com/user-attachments/assets/311c43b8-09b0-44ab-9065-88c480eb9194">
 <img width="400" alt="MemoryProfilingAfter" src="https://github.com/user-attachments/assets/57122dc5-a9b1-4fb1-8428-e4c2ed63a86f">
 
-<img width="1009" alt="NoMemoryLeaks" src="https://github.com/user-attachments/assets/fe18d55d-078f-4ac3-93e1-7ed9042dc777">
+Also, in this image, you can see there aren't any memory leaks anymore.
+<img width="400" alt="NoMemoryLeaks" src="https://github.com/user-attachments/assets/fe18d55d-078f-4ac3-93e1-7ed9042dc777">
 
 
 3.1.2 Code before and after
 
-Usage of loops
+Usage of loops: In this images you can see an example of how 2 frequently used methods were transformed from using for eachs loops to indexed loops.
 
 <img width="400" alt="UsageLoopsBefore" src="https://github.com/user-attachments/assets/451242d0-a045-4542-b82a-5878cce953a6">
 
@@ -164,19 +165,20 @@ Usage of loops
 
 <img width="400" alt="UsageLoopsAfter1" src="https://github.com/user-attachments/assets/9b0b2f2e-ce96-46b7-8b7b-192eca3dbb76">
 
-Commented code
+
+Commented code: In the following image you can see an example on how big chunks of commented code were deleted.
 
 <img width="400" alt="EliminateExcessCommentedCode" src="https://github.com/user-attachments/assets/c92661a9-3ed9-4a46-b461-5ee8deb77b11">
 
-Deleting previews
+Deleting previews:  In the following image you can see an example on how previews were eliminated as they are of no use now, so that code was not running at all.
 
 <img width="400" alt="DeletingPreviews" src="https://github.com/user-attachments/assets/0f39cd07-302e-4619-abfb-77daa47decc5">
 
-Eliminate unused objects
+Eliminate unused objects: In the following image you can see an example on how we eliminated various objects that were not being used.
 
 <img width="400" alt="EliminateUnsedObjects" src="https://github.com/user-attachments/assets/526e9650-4313-4da3-a0f2-14f857a51ab0">
 
-State to observable
+State to observable: In the following image you can see an example on how we corrected the lifecycle of many objects that was incorrect, in this case from State to observable.
 
 <img width="400" alt="StateToObservable" src="https://github.com/user-attachments/assets/aae74754-491f-4285-996a-ac6c6630ac84">
 
