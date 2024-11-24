@@ -14,6 +14,8 @@ Kotlin apk file:
 
 # 1. Implementation of features Sprint2 and Sprint 3
 
+Everything is implemented
+
 # 2. Value proposition
 
 We explain the value proposition in terms of the following criteria.
@@ -138,10 +140,11 @@ Swift
 
 ## 3.1 Loops & Commented code & Lifecycle
 
-Use indexed loops instead of iterator and for-each loop
-Use the lifecycle methods properly to avoid memory/energy leaks
+In this first micro optimization part, we focused on the usage of for eachs, the elimination of commented code and the lifecyle of the objects. We grouped these 3 items as implementing this micro optimizations has specially an effect over the memory consumption. Therefore, including or using them would show a decrease in the usage of memory. In general what we did was use indexed loops instead of iterator and for-each loop, use the lifecycle methods properly to avoid memory/energy leaks and eliminate commented code that wasn't necessary to decrease the compilation time.
 
 3.1.1 Profiling before and after
+
+In the before memory profiling scenario, that the in total 116.23 MiB were consumed, that heaps and allocations used 79.27 MiB and that all anonymous Vm used 36.96 MiB. These numbers decreased to 78.28MiB, 51.05MiB and 27.23 MiB accordingly. Specially, there is a decrease in CoreServices, CoreAnimation, Malloc and SQLite. Indexed loops reduce memory overhead by avoiding iterator creation, leading to fewer heap allocations (79.27 MiB to 51.05 MiB). Deleting commented-out code minimizes unnecessary metadata parsing, reducing CoreServices and CoreAnimation memory usage. Efficient use of lifecycle methods ensures resources are initialized, used, and disposed of appropriately, decreasing memory consumption by avoiding redundant or lingering objects. These changes collectively contribute to lower total memory usage (116.23 MiB to 78.28 MiB) and improved performance.
 
 <img width="400" alt="MemoryProfilingBefore" src="https://github.com/user-attachments/assets/311c43b8-09b0-44ab-9065-88c480eb9194">
 <img width="400" alt="MemoryProfilingAfter" src="https://github.com/user-attachments/assets/57122dc5-a9b1-4fb1-8428-e4c2ed63a86f">
@@ -155,7 +158,7 @@ Usage of loops
 
 <img width="400" alt="UsageLoopsBefore" src="https://github.com/user-attachments/assets/451242d0-a045-4542-b82a-5878cce953a6">
 
-<img width="582" alt="UsageLoopsAfter" src="https://github.com/user-attachments/assets/19895efe-9aa2-46dc-81f7-30c701e80af6">
+<img width="400" alt="UsageLoopsAfter" src="https://github.com/user-attachments/assets/19895efe-9aa2-46dc-81f7-30c701e80af6">
 
 <img width="400" alt="UsageLoopsBefore1" src="https://github.com/user-attachments/assets/d0464af5-2c5f-4226-86ea-8ec36186cf40">
 
