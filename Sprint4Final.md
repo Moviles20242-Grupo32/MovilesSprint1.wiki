@@ -186,7 +186,7 @@ State to observed: In the following image you can see an example on how we corre
 
 ## 3.2 Unused resources
 
-We also did an extensive elimination of unused resources including libraries and dependencies. We did a profiling in CPU usage for 2 different scenarios, when we deleted everything regarding Firebase crashalitics and regarding Firebase analytics. In the case of crashalitics, you can see that there was initially a thread that consumed 33.8% of all the CPU 2.14s and specially, a FIRCLSBinaryImageRecordSlice that lasted 1.81s. All of the elements that consumed CPU in that deployment or detail of that thread, come from FirebaseCrashalitics that wasn't actually being used. In the after image, you can see that that thread disappeared entirely and that the CPU consumption related to it as well. It was installed as a library for future usage but as it was not used, it was eliminated. In the case of analytics, there was a thread that was 5.2% of CPU. Almost every element related to that consumption comes from using Firebase Analytics. We used that in the first sprint for business questions but we changed of strategy. Therefore, the libraries and the code related to it should be eliminated. By doing so, you can see in the after image that the thread in charged of managing events related to analytics disappeared. 
+We also did an extensive elimination of unused resources including libraries and dependencies. We did a profiling in CPU usage for 2 different scenarios, when we deleted everything regarding Firebase crashalitics and regarding Firebase analytics. In the case of crashalitics, you can see that there was initially a thread that consumed 33.8% of all the CPU 2.14s and specially, a FIRCLSBinaryImageRecordSlice that lasted 1.81s. All of the elements that consumed CPU in that deployment or detail of that thread, come from FirebaseCrashalitics that wasn't actually being used. In the after image, you can see that that thread disappeared entirely and that the CPU consumption related to it as well. It was installed as a library for future usage but as it was not used, it was eliminated. In the case of analytics, there was a thread that was 5.2% of CPU. Almost every element related to that consumption comes from using Firebase Analytics. We used that in the first sprint for business questions but we changed of strategy. Therefore, the libraries and the code related to it should be eliminated. By doing so, you can see in the after image that the thread in charged of managing events related to analytics disappeared. In conclusion, the observed improvements are a direct result of eliminating unused libraries and dependencies, such as Firebase Crashlytics and Firebase Analytics. These libraries, even when not actively used in the application, spawn background threads and consume CPU resources to handle their respective tasks.
 
 3.2.1 Profiling before and after
 
@@ -236,7 +236,7 @@ Eliminate unused packages and dependencies
 
 ## 3.3 Unnecessary objects
 
-Avoid creating unnecessary objects
+This last case of micro optimizations focused on avoid creating unnecessary objects. One of the things that our app uses constantly was colors and not the pre defined in XCode but from a color palette that we decided. Therefore, we were using specific RGB codes for the color. The problem was even though we only used 4 different color, every time that we needed to use one, we created an object. This resulted in having more than a 100 objects related to colors. What we did was define a color class and it's attributed were the 4 colors that we constantly used and we just called this class every time we needed to add a color. As you can see in the image, everything related to color in the memory profiling decreased.
 
 3.3.1 Profiling before and after
 
@@ -246,16 +246,16 @@ Avoid creating unnecessary objects
 
 3.3.2 Code before and after
 
-Using color objects
+This first image shows the using color objects before the micro optimization.
 
 <img width="400" alt="Captura de pantalla 2024-11-21 a la(s) 5 45 34 p  m" src="https://github.com/user-attachments/assets/26e5790b-4a31-462e-a996-05be9f354775">
 
-Using attributes and foreground
+This image shows that for default color we used foreground and the usage of attributes (from the color class)
 
 <img width="400" alt="UseAttributes" src="https://github.com/user-attachments/assets/17404d56-86ba-4e18-a66a-c76ae60e9a40">
 <img width="400" alt="UseForegorund" src="https://github.com/user-attachments/assets/5c3c49d2-1c36-4fa7-b96c-787019b8d8b9">
 
-Off screen rendering
+We also corrected things related to off screen rendering, in this case the initial banner was generating a great consumption, so we adjusted it and simplified it.
 
 <img width="400" alt="Before-offscreenrendering" src="https://github.com/user-attachments/assets/9df4d926-173c-4eb8-9162-7bd94c9110f8">
 <img width="400" alt="AfterNooffsecreenrender" src="https://github.com/user-attachments/assets/93f926df-9ed7-44ae-a413-3d04c57c2fb1">
