@@ -166,26 +166,27 @@ Usage of loops: In this images you can see an example of how 2 frequently used m
 <img width="400" alt="UsageLoopsAfter1" src="https://github.com/user-attachments/assets/9b0b2f2e-ce96-46b7-8b7b-192eca3dbb76">
 
 
-Commented code: In the following image you can see an example on how big chunks of commented code were deleted.
+Commented code: In the following image you can see an example on how big chunks of commented code were deleted. In this case, we just eliminated the code, that's why it wasn't necessary showing an after image.
 
 <img width="400" alt="EliminateExcessCommentedCode" src="https://github.com/user-attachments/assets/c92661a9-3ed9-4a46-b461-5ee8deb77b11">
 
-Deleting previews:  In the following image you can see an example on how previews were eliminated as they are of no use now, so that code was not running at all.
+Deleting previews:  In the following image you can see an example on how previews were eliminated as they are of no use now, so that code was not running at all. In this case, we just eliminated the code, that's why it wasn't necessary showing an after image.
 
 <img width="400" alt="DeletingPreviews" src="https://github.com/user-attachments/assets/0f39cd07-302e-4619-abfb-77daa47decc5">
 
-Eliminate unused objects: In the following image you can see an example on how we eliminated various objects that were not being used.
+Eliminate unused objects: In the following image you can see an example on how we eliminated various objects that were not being used. In this case, we just eliminated the code, that's why it wasn't necessary showing an after image.
 
 <img width="400" alt="EliminateUnsedObjects" src="https://github.com/user-attachments/assets/526e9650-4313-4da3-a0f2-14f857a51ab0">
 
-State to observable: In the following image you can see an example on how we corrected the lifecycle of many objects that was incorrect, in this case from State to observable.
+State to observed: In the following image you can see an example on how we corrected the lifecycle of many objects that was incorrect, in this case from State to observable.
 
 <img width="400" alt="StateToObservable" src="https://github.com/user-attachments/assets/aae74754-491f-4285-996a-ac6c6630ac84">
 
 
 
 ## 3.2 Unused resources
-Remove unused resource
+
+We also did an extensive elimination of unused resources including libraries and dependencies. We did a profiling in CPU usage for 2 different scenarios, when we deleted everything regarding Firebase crashalitics and regarding Firebase analytics. In the case of crashalitics, you can see that there was initially a thread that consumed 33.8% of all the CPU 2.14s and specially, a FIRCLSBinaryImageRecordSlice that lasted 1.81s. All of the elements that consumed CPU in that deployment or detail of that thread, come from FirebaseCrashalitics that wasn't actually being used. In the after image, you can see that that thread disappeared entirely and that the CPU consumption related to it as well. It was installed as a library for future usage but as it was not used, it was eliminated. In the case of analytics, there was a thread that was 5.2% of CPU. Almost every element related to that consumption comes from using Firebase Analytics. We used that in the first sprint for business questions but we changed of strategy. Therefore, the libraries and the code related to it should be eliminated. By doing so, you can see in the after image that the thread in charged of managing events related to analytics disappeared. 
 
 3.2.1 Profiling before and after
 
