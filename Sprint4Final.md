@@ -360,6 +360,16 @@ SS of the dashboard
 
 ## 6.1 In the last month, what was the most searched term ? Type 4 Vale
 
+Is a Type 4 question as it leverages internal data (search terms) to generate insights that primarily benefit the business or third parties rather than the users directly. The business can use this data to identify trending food items, restaurants, or categories, enabling collaboration with third-party stakeholders such as advertisers or supermarkets, monetizing trends, and developing targeted marketing strategies.
+
+To implement this, a debounce mechanism in the ViewModel prevents redundant writes to Firebase by delaying term registration until 800 ms of inactivity. Filtered search terms are stored in the searchUse collection using batch writes in the ServiceAdapter, including details like the term, timestamp, and user ID. 
+
+In GCP, BigQuery processes this data, extracting terms (finalValue) from the JSON structure in the DATA column, counting occurrences (COUNT(*)), grouping by term, and ordering by frequency. The query ultimately returns the most searched term and its frequency, empowering the business to capitalize on search trends for strategic decisions.
+
+<img width="632" alt="Captura de pantalla 2024-11-28 a las 2 04 32 p  m" src="https://github.com/user-attachments/assets/0c679afb-3f50-408b-a93f-35112dd551ca">
+
+
+
 ## 6.2 In the last month, how many users received a notification indicating that they were close to a Foodies restaurant?
 This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it indicates developers how many notification are actually sent, measuring the usage of this feature. Finally, it is type 4 as it indicates Foodies and even the establishments how well they are placed, if they are near where the users are located.
 
