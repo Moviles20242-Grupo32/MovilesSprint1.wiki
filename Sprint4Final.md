@@ -325,6 +325,13 @@ Swift
 <img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 20 03 42" src="https://github.com/user-attachments/assets/c7a40ccc-a939-48b6-883f-44727a8d1e20">
 
 Kotlin
+<div style="display: flex; justify-content: center; align-items: center; gap: 10px;">
+  <img width="284" alt="Captura de pantalla 2024-11-28 a las 2 26 49 p  m" src="https://github.com/user-attachments/assets/db67b6f8-c11e-4910-b3c4-2b743890037a">
+  <img width="286" alt="Captura de pantalla 2024-11-28 a las 2 28 38 p  m" src="https://github.com/user-attachments/assets/e4658b9c-80e2-4909-b4f6-26079bb3488f">
+  <img width="289" alt="Captura de pantalla 2024-11-28 a las 2 29 18 p  m" src="https://github.com/user-attachments/assets/a2252396-d183-4fc1-943d-f13f42f77a0e">
+</div>
+
+
 
 ## 5.2 Orders
 
