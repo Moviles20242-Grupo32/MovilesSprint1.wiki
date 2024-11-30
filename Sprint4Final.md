@@ -283,13 +283,15 @@ Notification of promotion
 
 Kotlin
 
-## 4.b Local storage -> Save the last order, last order button  Mari &
+## 4.b Caching -> Save the last order, last order button  Mari &
 
 Swift
+Save last order in the cache, and add the items from that last order to the cart
+
 
 Kotlin
 
-## 4.c Caching -> Save the last order, last order button  Mari &
+## 4.c Local storage -> Save the last order, last order button  Mari &
 
 Swift
 
