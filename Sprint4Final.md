@@ -421,6 +421,7 @@ In GCP, BigQuery processes this data, extracting terms (finalValue) from the JSO
 This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it indicates developers how many notification are actually sent, measuring the usage of this feature. Finally, it is type 4 as it indicates Foodies and even the establishments how well they are placed, if they are near where the users are located.
 
 ## 6.3 In the last month, what percentage of users received a notification indicating they hadn't completed an order ? Type 5 Mari
+This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it indicates developers how many notification are actually sent, measuring the usage of this feature. Finally, it is type 4 as it indicates Foodies and even the establishments how likable their products are as less notifications the fastest are the users placing an order without they being reminded of it.
 
 ## 6.4 In the last month, what percentage of users used the last order feature ? Type 3 Villota
 
