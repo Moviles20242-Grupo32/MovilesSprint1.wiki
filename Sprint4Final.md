@@ -390,6 +390,27 @@ This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it
 
 6.6.1 Type justification: This question is type 3 because it evaluates the utilization of a feature, indicating the developers how it is used and how could they make the app features better.
 
+6.6.2 Development:
+
+In the first place, the logic for the business question was implemented in the app. The logic was first added to the singleton DatabaseManager class, then to the HomeViewModel class, and finally to the OrdersHistoryView. The following three images show the changes made in each file.
+
+Changes to the DatabaseManagar:
+
+<img width="791" alt="Captura de pantalla 2024-11-30 a la(s) 12 49 22 p  m" src="https://github.com/user-attachments/assets/5fa6d07c-7a5a-4dca-9628-f7c30008f88f">
+
+Changes to the HomeViewModel:
+
+<img width="611" alt="Captura de pantalla 2024-11-30 a la(s) 1 13 13 p  m" src="https://github.com/user-attachments/assets/d36eba12-2339-4c2c-89d1-98a225154150">
+
+Changes to the OrdersHistoryView:
+
+<img width="744" alt="Captura de pantalla 2024-11-30 a la(s) 12 51 19 p  m" src="https://github.com/user-attachments/assets/825fe72e-6649-4f0b-8755-f03070910600">
+
+After the implementation of the business question logic, we proceeded to create a collection to store the BQ data in our Firestore Database. We then connected this collection with big query through a firebase extension for the automatic streaming of the data.
+
+Finally, we wrote and executed the following sql query to obtain the answer for our business question:
+
+<img width="663" alt="Captura de pantalla 2024-11-30 a la(s) 12 57 09 p  m" src="https://github.com/user-attachments/assets/83cfd2cf-501c-4489-8322-296d874bb1d8">
 
 
 # 7. List functionalities
