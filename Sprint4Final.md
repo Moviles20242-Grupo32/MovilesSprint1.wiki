@@ -283,6 +283,14 @@ During the app development process, several libraries were tested or temporarily
 
 3.2.1 Code before and after
 
+<img src="https://github.com/user-attachments/assets/7fa6794b-4be1-40ec-86f9-98097fbe3648" width="300">
+<img src="https://github.com/user-attachments/assets/973a500f-cada-44ef-b578-820eec9fbba6" width="300">
+<img src="https://github.com/user-attachments/assets/547410ec-1c4e-4ca8-8fff-61fd07abdcce" width="300">
+
+<img src="https://github.com/user-attachments/assets/4a5f2446-7e33-4e93-8f53-26a3c49966eb" width="200">
+<img src="https://github.com/user-attachments/assets/5d76f7b8-c914-41dd-9ec8-738c51b2ee3a" width="200">
+<img src="https://github.com/user-attachments/assets/1b2282ab-08e6-44e5-913c-bfc735f8ef0a" width="200">
+<img src="https://github.com/user-attachments/assets/e0c8a327-ef39-43ed-8385-a6227646ce42" width="200">
 
 
 
