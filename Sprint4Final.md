@@ -318,7 +318,7 @@ Kotlin
 ![image](https://github.com/user-attachments/assets/46e3fd42-dad9-4abf-8d04-413c7f419624)
 
 
-## 4.c Local storage -> Save the last order, last order button  Mari &
+## 4.c Local storage -> Save the last order, last order button. Save active order Mari &
 
 Swift
 Save last order in SQLite, and restore the cache with it in case the cache is deleted
@@ -340,6 +340,13 @@ This function retrieves the last order from the local storage
 
 
 Kotlin
+If there is an active order it is stored in shared preferences in order to show the track the order button.
+
+![image](https://github.com/user-attachments/assets/d7dff74d-dd62-46b3-988d-3939ba468ad6)
+![image](https://github.com/user-attachments/assets/781cec46-cd81-492c-aaee-808cacd2bb4e)
+![image](https://github.com/user-attachments/assets/0063a1b2-679b-4f37-af37-d629f219b9a3)
+![image](https://github.com/user-attachments/assets/a2ca666b-cf13-45d9-ac8f-fc64e5744855)
+
 
 
 
@@ -399,6 +406,7 @@ Swift
 
 Kotlin
 
+![image](https://github.com/user-attachments/assets/c85baeb4-5698-4d41-9e27-8703ef2be8ec)
 
 # 6. Business questions
 
