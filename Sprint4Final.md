@@ -312,6 +312,10 @@ When the button for adding the order is pressed the items saved on the cache fro
 
 Kotlin
 
+![image](https://github.com/user-attachments/assets/05e8a61d-c33e-4553-b8db-9f9680dbfd95)
+![image](https://github.com/user-attachments/assets/ca237e0c-baa1-4af1-91da-84af3c8fc5d5)
+![image](https://github.com/user-attachments/assets/f4c5dad2-96e0-4873-ad14-3dd72da62f26)
+
 ## 4.c Local storage -> Save the last order, last order button  Mari &
 
 Swift
@@ -335,9 +339,7 @@ This function retrieves the last order from the local storage
 
 Kotlin
 
-![image](https://github.com/user-attachments/assets/05e8a61d-c33e-4553-b8db-9f9680dbfd95)
-![image](https://github.com/user-attachments/assets/ca237e0c-baa1-4af1-91da-84af3c8fc5d5)
-![image](https://github.com/user-attachments/assets/f4c5dad2-96e0-4873-ad14-3dd72da62f26)
+
 
 
 ## 4.d Eventual connectivity strategy
