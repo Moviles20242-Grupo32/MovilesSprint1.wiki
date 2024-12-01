@@ -578,17 +578,27 @@ View all the current orders
 
 View in the map the order
 
-## 7.b Referred in literal 6
+## 7.b Business questions
+
+Referred in literal 6
 
 * The dashboard has a page for the questions of each sprint
 
 ## 7.c Eventual connectivity strategies
 
+Referred in literal 4.d
+
 ## 7.d Local storage
+
+Referred in literal 4.c
 
 ## 7.e Multithreading
 
+Referred in literal 4.a
+
 ## 7.f Cache 
+
+Referred in literal 4.b
 
 
 # 8. Real devices
