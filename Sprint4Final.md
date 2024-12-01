@@ -136,7 +136,7 @@ User Retention: Data on incomplete orders or feature usage helps identify areas 
 
 # 3. Micro optimization 
 
-Swift
+## Swift
 
 ## 3.1 Loops & Commented code & Lifecycle
 
@@ -262,7 +262,7 @@ We also corrected things related to off screen rendering, in this case the initi
 <img width="400" alt="Result-Nooffscreenrender" src="https://github.com/user-attachments/assets/3c4866f0-843a-4b6a-a3a2-ae4d96ba8e4f">
 
 
-Kotlin
+## Kotlin
 
 
 ## 3.1 Middle objects iterations & recyling references
