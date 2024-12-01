@@ -439,7 +439,10 @@ This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it
 ## 6.3 In the last month, what percentage of users received a notification indicating they hadn't completed an order ? Type 5 Mari
 This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it indicates developers how many notification are actually sent, measuring the usage of this feature. Finally, it is type 4 as it indicates Foodies and even the establishments how likable their products are as less notifications the fastest are the users placing an order without they being reminded of it.
 
-## 6.4 In the last month, what percentage of users used the last order feature ? Type 3 Villota
+## 6.4 In the last month, how many of users have used the last order feature ?
+This is a tyoe 3 question because is directly related to a feature from the app. Based on the answer to this question developers can decide whether to keep or remove the feature depending on how many users have used it. 
+
+<img width="400" src="https://github.com/user-attachments/assets/10fde462-4813-46d9-a7b8-9b5b40057ca6">
 
 ## 6.5 In the last month, what percentage of users looked at the detail of a product ? Type 4 Arévalo
 
@@ -451,7 +454,7 @@ This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it
 
 In the first place, the logic for the business question was implemented in the app. The logic was first added to the singleton DatabaseManager class, then to the HomeViewModel class, and finally to the OrdersHistoryView. The following three images show the changes made in each file.
 
-Changes to the DatabaseManagar:
+Changes to the DatabaseManager:
 
 <img width="791" alt="Captura de pantalla 2024-11-30 a la(s) 12 49 22 p  m" src="https://github.com/user-attachments/assets/5fa6d07c-7a5a-4dca-9628-f7c30008f88f">
 
