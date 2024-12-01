@@ -338,26 +338,32 @@ Notification of promotion
 ### Swift
 Save last order in the cache, and add the items from that last order to the cart.
 
-Button to add the items from the last order to the cart
-![Simulator Screenshot - iPhone 16 Pro - 2024-11-30 at 16 12 17](https://github.com/user-attachments/assets/d1f2cfc3-7e0b-4889-ac98-939dc9fdf6a6)
+Button to add the items from the last order to the cart:
+
+<img width="200" alt="Simulator Screenshot - iPhone 16 Pro - 2024-11-30 at 16 12 17" src="https://github.com/user-attachments/assets/d1f2cfc3-7e0b-4889-ac98-939dc9fdf6a6">
 
 When an order is made the order is saved in the cache:
 
-> The home view model calls the cache manager
+> The home view model calls the cache manager:
+
 > <img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 4 24 57 p m" src="https://github.com/user-attachments/assets/c9b99a8c-511d-4ed0-8089-c5d539c4b1e5">
 
 > In the cache manager the order is saved in the cache:
+
 > <img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 4 26 16 p m" src="https://github.com/user-attachments/assets/b8eb37fa-cfbc-4fae-8ad1-a2927cdad4b9">
 
 When the button for adding the order is pressed the items saved on the cache from the last order are added to the cart:
 
-> The home view model gets the items calling the function to get the last order and adds them to the cart
+> The home view model gets the items calling the function to get the last order and adds them to the cart:
+
 > <img width="643" alt="Captura de pantalla 2024-11-30 a la(s) 4 30 27 p m" src="https://github.com/user-attachments/assets/03bf0ea1-8c07-4bce-a5a8-1052c7739eff">
 
-> The getLastOrder function gets the items form the last order from the cache manager
+> The getLastOrder function gets the items form the last order from the cache manager:
+
 > <img width="658" alt="Captura de pantalla 2024-11-30 a la(s) 4 34 16 p m" src="https://github.com/user-attachments/assets/f7ad104d-31e4-4371-baf0-a6173e92a194">
 
-> In the cache manager the last order is retrieved from the cache
+> In the cache manager the last order is retrieved from the cache:
+
 > <img width="707" alt="Captura de pantalla 2024-11-30 a la(s) 4 34 47 p m" src="https://github.com/user-attachments/assets/f764515e-a381-48cd-9d02-1bcda864d087">
 
 ### Kotlin
@@ -377,18 +383,23 @@ When the user places the order, the items are saved in cache for future use and 
 Save last order in SQLite, and restore the cache with it in case the cache is deleted
 
 In the cache manager when an order is saved on the cache its is set also in SQLite:
+
 <img width="641" alt="Captura de pantalla 2024-11-30 a la(s) 4 39 26 p m" src="https://github.com/user-attachments/assets/bc6d4c45-0005-4d29-a356-3b077a079f5a">
 
-When the order is being set first the database is cleared so there is only the register of the last order.
+When the order is being set first the database is cleared so there is only the register of the last order:
+
 <img width="738" alt="Captura de pantalla 2024-11-30 a la(s) 4 40 14 p m" src="https://github.com/user-attachments/assets/3f1695f7-cd4a-45b2-8226-bca4f52d2c49">
 
-When the home view model tries to get the last order from the cache and it is empty it tries to restore it from the local storage
+When the home view model tries to get the last order from the cache and it is empty it tries to restore it from the local storage:
+
 <img width="661" alt="Captura de pantalla 2024-11-30 a la(s) 4 43 00 p m" src="https://github.com/user-attachments/assets/9d555081-878a-47e9-8139-43c37a1d9931">
 
-The cache manager restores the cache with the last order in the local storage
+The cache manager restores the cache with the last order in the local storage:
+
 <img width="665" alt="Captura de pantalla 2024-11-30 a la(s) 4 43 30 p m" src="https://github.com/user-attachments/assets/20c49db2-7e7b-4e16-a97e-c834dce5daa7">
 
-This function retrieves the last order from the local storage
+This function retrieves the last order from the local storage:
+
 <img width="691" alt="Captura de pantalla 2024-11-30 a la(s) 4 46 10 p m" src="https://github.com/user-attachments/assets/f872cefa-40cd-41a9-854a-065757364853">
 
 ### Kotlin
