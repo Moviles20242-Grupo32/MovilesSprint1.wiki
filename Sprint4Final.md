@@ -134,7 +134,7 @@ Targeted Campaigns: Understanding user preferences, such as the popularity of sp
 User Retention: Data on incomplete orders or feature usage helps identify areas to reduce churn and improve user retention strategies.
 
 
-# 3. Micro optimization   Dani & 
+# 3. Micro optimization 
 
 Swift
 
@@ -260,6 +260,25 @@ We also corrected things related to off screen rendering, in this case the initi
 <img width="400" alt="Before-offscreenrendering" src="https://github.com/user-attachments/assets/9df4d926-173c-4eb8-9162-7bd94c9110f8">
 <img width="400" alt="AfterNooffsecreenrender" src="https://github.com/user-attachments/assets/93f926df-9ed7-44ae-a413-3d04c57c2fb1">
 <img width="400" alt="Result-Nooffscreenrender" src="https://github.com/user-attachments/assets/3c4866f0-843a-4b6a-a3a2-ae4d96ba8e4f">
+
+
+Kotlin
+
+
+## 3.1 Loops & Commented code & recyling references
+
+In Kotlin, the **ShoppingViewModel** is critical for managing key user interactions within the GUI, but it faced performance issues related to object creation during iterations. High-level methods like `forEach`, `find`, `none`, and `filter` were generating unnecessary intermediate objects, so the first optimization replaced these methods with index-based loops to reduce overhead. Additionally, many temporary objects were created during iterations instead of reusing references, leading to increased memory usage. The second optimization addressed this by recycling temporary references wherever possible, improving efficiency and reducing resource consumption in the app.
+
+3.1.2 Code before and after
+
+Remove for each and similar methods and replace it with index iterations
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e736319f-5b33-4f0e-95c5-c00731893366" width="200">
+  <img src="https://github.com/user-attachments/assets/390b9dd4-ef8f-493b-acfb-42d92b9cb118" width="200">
+  <img src="https://github.com/user-attachments/assets/0ffc74f1-7cbd-4f6a-9695-8166b85380dd" width="200">
+</p>
 
 
 # 4. New features
