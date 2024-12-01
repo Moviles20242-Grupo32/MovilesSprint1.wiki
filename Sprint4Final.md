@@ -312,11 +312,13 @@ When the button for adding the order is pressed the items saved on the cache fro
 
 Kotlin
 
-<img width="400" src="https://github.com/user-attachments/assets/05e8a61d-c33e-4553-b8db-9f9680dbfd95">
+When the user uses the button, the last order is loaded from the cache using lruCaching and added to the cart.
 <img width="400" src="https://github.com/user-attachments/assets/ca237e0c-baa1-4af1-91da-84af3c8fc5d5">
-<img width="400" src="https://github.com/user-attachments/assets/f4c5dad2-96e0-4873-ad14-3dd72da62f26">
-<img width="400" src="https://github.com/user-attachments/assets/46e3fd42-dad9-4abf-8d04-413c7f419624">
+<img width="400" src="https://github.com/user-attachments/assets/05e8a61d-c33e-4553-b8db-9f9680dbfd95">
 
+When the user places the order, the items are saved in cache for future use and then loaded.
+<img width="400" src="https://github.com/user-attachments/assets/46e3fd42-dad9-4abf-8d04-413c7f419624">
+<img width="400" src="https://github.com/user-attachments/assets/f4c5dad2-96e0-4873-ad14-3dd72da62f26">
 ## 4.c Local storage -> Save the last order, last order button. Save active order Mari &
 
 Swift
