@@ -312,11 +312,10 @@ When the button for adding the order is pressed the items saved on the cache fro
 
 Kotlin
 
-![image](https://github.com/user-attachments/assets/05e8a61d-c33e-4553-b8db-9f9680dbfd95)
-![image](https://github.com/user-attachments/assets/ca237e0c-baa1-4af1-91da-84af3c8fc5d5)
-![image](https://github.com/user-attachments/assets/f4c5dad2-96e0-4873-ad14-3dd72da62f26)
-![image](https://github.com/user-attachments/assets/46e3fd42-dad9-4abf-8d04-413c7f419624)
-
+<img width="400" src="https://github.com/user-attachments/assets/05e8a61d-c33e-4553-b8db-9f9680dbfd95">
+<img width="400" src="https://github.com/user-attachments/assets/ca237e0c-baa1-4af1-91da-84af3c8fc5d5">
+<img width="400" src="https://github.com/user-attachments/assets/f4c5dad2-96e0-4873-ad14-3dd72da62f26">
+<img width="400" src="https://github.com/user-attachments/assets/46e3fd42-dad9-4abf-8d04-413c7f419624">
 
 ## 4.c Local storage -> Save the last order, last order button. Save active order Mari &
 
@@ -340,15 +339,13 @@ This function retrieves the last order from the local storage
 
 
 Kotlin
+
 If there is an active order it is stored in shared preferences in order to show the track the order button.
 
-![image](https://github.com/user-attachments/assets/d7dff74d-dd62-46b3-988d-3939ba468ad6)
-![image](https://github.com/user-attachments/assets/781cec46-cd81-492c-aaee-808cacd2bb4e)
-![image](https://github.com/user-attachments/assets/0063a1b2-679b-4f37-af37-d629f219b9a3)
-![image](https://github.com/user-attachments/assets/a2ca666b-cf13-45d9-ac8f-fc64e5744855)
-
-
-
+<img width="400" src="https://github.com/user-attachments/assets/d7dff74d-dd62-46b3-988d-3939ba468ad6">
+<img width="400" src="https://github.com/user-attachments/assets/781cec46-cd81-492c-aaee-808cacd2bb4e">
+<img width="400" src="https://github.com/user-attachments/assets/0063a1b2-679b-4f37-af37-d629f219b9a3">
+<img width="400" src="https://github.com/user-attachments/assets/a2ca666b-cf13-45d9-ac8f-fc64e5744855">
 
 
 ## 4.d Eventual connectivity strategy
@@ -406,7 +403,7 @@ Swift
 
 Kotlin
 
-![image](https://github.com/user-attachments/assets/c85baeb4-5698-4d41-9e27-8703ef2be8ec)
+<img width="400" src="https://github.com/user-attachments/assets/c85baeb4-5698-4d41-9e27-8703ef2be8ec">
 
 # 6. Business questions
 
