@@ -283,6 +283,9 @@ During the app development process, several libraries were tested or temporarily
 
 3.2.1 Code before and after
 
+
+
+
 View modesl and model modifications
 
 <img src="https://github.com/user-attachments/assets/f0130e0a-d5a5-4b5b-a62e-366e8c4bb9ec" width="300">
