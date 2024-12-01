@@ -344,10 +344,10 @@ Button to add the items from the last order to the cart
 When an order is made the order is saved in the cache:
 
 > The home view model calls the cache manager
-> <img width="608" alt="Captura de pantalla 2024-11-30 a la(s) 4 24 57 p m" src="https://github.com/user-attachments/assets/c9b99a8c-511d-4ed0-8089-c5d539c4b1e5">
+> <img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 4 24 57 p m" src="https://github.com/user-attachments/assets/c9b99a8c-511d-4ed0-8089-c5d539c4b1e5">
 
 > In the cache manager the order is saved in the cache:
-> <img width="554" alt="Captura de pantalla 2024-11-30 a la(s) 4 26 16 p m" src="https://github.com/user-attachments/assets/b8eb37fa-cfbc-4fae-8ad1-a2927cdad4b9">
+> <img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 4 26 16 p m" src="https://github.com/user-attachments/assets/b8eb37fa-cfbc-4fae-8ad1-a2927cdad4b9">
 
 When the button for adding the order is pressed the items saved on the cache from the last order are added to the cart:
 
