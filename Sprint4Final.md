@@ -273,12 +273,10 @@ In Kotlin, the **ShoppingViewModel** is critical for managing key user interacti
 
 Remove for each and similar methods and replace it with index iterations
 
+<img src="https://github.com/user-attachments/assets/e736319f-5b33-4f0e-95c5-c00731893366" width="200">
+<img src="https://github.com/user-attachments/assets/390b9dd4-ef8f-493b-acfb-42d92b9cb118" width="200">
+<img src="https://github.com/user-attachments/assets/0ffc74f1-7cbd-4f6a-9695-8166b85380dd" width="200">
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/e736319f-5b33-4f0e-95c5-c00731893366" width="200">
-  <img src="https://github.com/user-attachments/assets/390b9dd4-ef8f-493b-acfb-42d92b9cb118" width="200">
-  <img src="https://github.com/user-attachments/assets/0ffc74f1-7cbd-4f6a-9695-8166b85380dd" width="200">
-</p>
 
 
 # 4. New features
