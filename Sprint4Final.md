@@ -314,9 +314,9 @@ View modesl and model modifications
 
 # 4. New features
 
-## 4.a Multi threading -> Notification of no placed order   Dani &
+## 4.a Multi threading -> Notification of no placed order
 
-Swift
+### Swift
 
 Notification of no placed order
 
@@ -330,12 +330,12 @@ Notification of promotion
 
 <img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 19 54 57" src="https://github.com/user-attachments/assets/6b9c648e-1e93-4b5a-b813-7b118d6debdd">
 
+### Kotlin
 
-Kotlin
 
-## 4.b Caching -> Save the last order, last order button  Mari &
+## 4.b Caching
 
-Swift
+### Swift
 Save last order in the cache, and add the items from that last order to the cart.
 
 Button to add the items from the last order to the cart
@@ -360,7 +360,7 @@ When the button for adding the order is pressed the items saved on the cache fro
 > In the cache manager the last order is retrieved from the cache
 > <img width="707" alt="Captura de pantalla 2024-11-30 a la(s) 4 34 47 p m" src="https://github.com/user-attachments/assets/f764515e-a381-48cd-9d02-1bcda864d087">
 
-Kotlin
+### Kotlin
 
 When the user uses the button, the last order is loaded from the cache using lruCaching and added to the cart.
 <img width="400" src="https://github.com/user-attachments/assets/ca237e0c-baa1-4af1-91da-84af3c8fc5d5">
@@ -369,9 +369,11 @@ When the user uses the button, the last order is loaded from the cache using lru
 When the user places the order, the items are saved in cache for future use and then loaded.
 <img width="400" src="https://github.com/user-attachments/assets/46e3fd42-dad9-4abf-8d04-413c7f419624">
 <img width="400" src="https://github.com/user-attachments/assets/f4c5dad2-96e0-4873-ad14-3dd72da62f26">
-## 4.c Local storage -> Save the last order, last order button. Save active order Mari &
 
-Swift
+## 4.c Local storage -> Save the last order
+
+### Swift
+
 Save last order in SQLite, and restore the cache with it in case the cache is deleted
 
 In the cache manager when an order is saved on the cache its is set also in SQLite:
@@ -389,8 +391,7 @@ The cache manager restores the cache with the last order in the local storage
 This function retrieves the last order from the local storage
 <img width="691" alt="Captura de pantalla 2024-11-30 a la(s) 4 46 10 p m" src="https://github.com/user-attachments/assets/f872cefa-40cd-41a9-854a-065757364853">
 
-
-Kotlin
+### Kotlin
 
 If there is an active order it is stored in shared preferences in order to show the track the order button.
 
@@ -402,7 +403,7 @@ If there is an active order it is stored in shared preferences in order to show 
 
 ## 4.d Eventual connectivity strategy
 
-Swift
+### Swift
 
 No track orders when no internet
 
@@ -418,42 +419,39 @@ No use of latest search filter when no internet
 
 <img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 20 22 41" src="https://github.com/user-attachments/assets/58bab55d-5653-4adc-a2f6-b3c69b8be1ef">
 
-Kotlin
+### Kotlin
 
 
 # 5. New views
 
 ## 5.1 Detail
 
-Swift
+### Swift
 
 <img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 20 03 42" src="https://github.com/user-attachments/assets/c7a40ccc-a939-48b6-883f-44727a8d1e20">
 
-Kotlin
+### Kotlin
 <div style="display: flex; justify-content: center; align-items: center; gap: 10px;">
   <img width="284" alt="Captura de pantalla 2024-11-28 a las 2 26 49 p  m" src="https://github.com/user-attachments/assets/db67b6f8-c11e-4910-b3c4-2b743890037a">
   <img width="286" alt="Captura de pantalla 2024-11-28 a las 2 28 38 p  m" src="https://github.com/user-attachments/assets/e4658b9c-80e2-4909-b4f6-26079bb3488f">
   <img width="289" alt="Captura de pantalla 2024-11-28 a las 2 29 18 p  m" src="https://github.com/user-attachments/assets/a2252396-d183-4fc1-943d-f13f42f77a0e">
 </div>
 
-
-
 ## 5.2 Orders
 
-Swift
+### Swift
 
 <img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 20 03 24" src="https://github.com/user-attachments/assets/74549a16-8e62-4ba3-bf2f-c18ca974dda4">
 
-Kotlin
-
+### Kotlin
 
 ## 5.3 Track orders
 
-Swift
+### Swift
 
 <img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 20 03 34" src="https://github.com/user-attachments/assets/60d37603-27ee-47b9-931e-b0c7f7b04405">
 
-Kotlin
+### Kotlin
 
 <img width="400" src="https://github.com/user-attachments/assets/c85baeb4-5698-4d41-9e27-8703ef2be8ec">
 
@@ -471,7 +469,7 @@ Looker studio dashboard link: https://lookerstudio.google.com/reporting/39517ad3
 
 SS of the dashboard
 
-## 6.1 In the last month, what was the most searched term ? Type 4 Vale
+## 6.1 In the last month, what was the most searched term ?
 
 Is a Type 4 question as it leverages internal data (search terms) to generate insights that primarily benefit the business or third parties rather than the users directly. The business can use this data to identify trending food items, restaurants, or categories, enabling collaboration with third-party stakeholders such as advertisers or supermarkets, monetizing trends, and developing targeted marketing strategies.
 
@@ -481,12 +479,10 @@ In GCP, BigQuery processes this data, extracting terms (finalValue) from the JSO
 
 <img width="632" alt="Captura de pantalla 2024-11-28 a las 2 04 32 p  m" src="https://github.com/user-attachments/assets/0c679afb-3f50-408b-a93f-35112dd551ca">
 
-
-
 ## 6.2 In the last month, how many users received a notification indicating that they were close to a Foodies restaurant?
 This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it indicates developers how many notification are actually sent, measuring the usage of this feature. Finally, it is type 4 as it indicates Foodies and even the establishments how well they are placed, if they are near where the users are located.
 
-## 6.3 In the last month, what percentage of users received a notification indicating they hadn't completed an order ? Type 5 Mari
+## 6.3 In the last month, what percentage of users received a notification indicating they hadn't completed an order ?
 This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it indicates developers how many notification are actually sent, measuring the usage of this feature. Finally, it is type 4 as it indicates Foodies and even the establishments how likable their products are as less notifications the fastest are the users placing an order without they being reminded of it.
 
 ## 6.4 In the last month, how many of users have used the last order feature ?
@@ -494,9 +490,9 @@ This is a tyoe 3 question because is directly related to a feature from the app.
 
 <img width="400" src="https://github.com/user-attachments/assets/10fde462-4813-46d9-a7b8-9b5b40057ca6">
 
-## 6.5 In the last month, what percentage of users looked at the detail of a product ? Type 4 Arévalo
+## 6.5 In the last month, what percentage of users looked at the detail of a product ?
 
-## 6.6 In the last month, what percentage of users used the track the order feature ? Type 3 Juan
+## 6.6 In the last month, what percentage of users used the track the order feature ?
 
 6.6.1 Type justification: This question is type 3 because it evaluates the utilization of a feature, indicating the developers how it is used and how could they make the app features better.
 
@@ -592,7 +588,7 @@ APK file:
 
 # 10. Ethics
 
-11. Collaboration
+# 11. Collaboration
 
 Gitflow
 
