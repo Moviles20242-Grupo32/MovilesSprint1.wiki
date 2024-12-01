@@ -269,7 +269,7 @@ Kotlin
 
 In Kotlin, the **ShoppingViewModel** is critical for managing key user interactions within the GUI, but it faced performance issues related to object creation during iterations. High-level methods like `forEach`, `find`, `none`, and `filter` were generating unnecessary intermediate objects, so the first optimization replaced these methods with index-based loops to reduce overhead. Additionally, many temporary objects were created during iterations instead of reusing references, leading to increased memory usage. The second optimization addressed this by recycling temporary references wherever possible, improving efficiency and reducing resource consumption in the app.
 
-3.1.2 Code before and after
+3.1.1 Code before and after
 
 Remove for each and similar methods and replace it with index iterations
 
@@ -277,6 +277,22 @@ Remove for each and similar methods and replace it with index iterations
 <img src="https://github.com/user-attachments/assets/390b9dd4-ef8f-493b-acfb-42d92b9cb118" width="200">
 <img src="https://github.com/user-attachments/assets/0ffc74f1-7cbd-4f6a-9695-8166b85380dd" width="200">
 
+## 3.2 Deprecated importations
+
+During the app development process, several libraries were tested or temporarily integrated, and some were later replaced with better alternatives. However, traces of these unused libraries often remained as imports in the codebase, inadvertently increasing the size of the APK. To address this, a second micro-optimization focused on identifying and removing these redundant imports and unused dependencies. By carefully auditing the project and eliminating unnecessary references, the APK size was significantly reduced, improving app performance, reducing download times, and optimizing storage usage for end-users. This cleanup also streamlined the codebase, making it easier to maintain and less prone to dependency-related issues in the future.
+
+3.2.1 Code before and after
+
+View modesl and model modifications
+
+<img src="https://github.com/user-attachments/assets/f0130e0a-d5a5-4b5b-a62e-366e8c4bb9ec" width="300">
+<img src="https://github.com/user-attachments/assets/2ad423c6-8eb8-4941-8eb5-6618379ee277" width="300">
+<img src="https://github.com/user-attachments/assets/d7dd5a33-11cf-4199-a5a6-1476e2439a3d" width="300">
+
+<img src="https://github.com/user-attachments/assets/1c5f476b-6b9c-4fba-bc3b-02db895f021a" width="200">
+<img src="https://github.com/user-attachments/assets/032713e5-612c-4852-a400-50f1a3e10eb5" width="200">
+<img src="https://github.com/user-attachments/assets/b785e825-02f9-448f-8a6e-fc54ef0e5430" width="200">
+<img src="https://github.com/user-attachments/assets/415479c3-94de-4835-bdf2-a4602318c16a" width="200">
 
 
 # 4. New features
