@@ -382,7 +382,7 @@ Promotion notification
 
 use of workers to send the notification assited with the notification manager implemented on lastest sprints
 
-<img width="400" src="https://github.com/user-attachments/assets/3d25bb70-2562-4e8d-a6b8-c295886958b5">
+<img width="736" alt="Captura de pantalla 2024-12-02 a las 11 17 59 a  m" src="https://github.com/user-attachments/assets/2a3707dc-3e42-4bfe-99cf-264e19ef73cd">
 
 
 ## 4.b Caching
