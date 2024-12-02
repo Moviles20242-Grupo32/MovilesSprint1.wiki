@@ -684,10 +684,11 @@ Kotlin
 Swift
 
 Kotlin
-<div style="display: flex; justify-content: center; align-items: center;">
-  <img src="https://github.com/user-attachments/assets/ced47b06-fe0c-45a0-b5e6-d7e2f0a794c9" alt="Imagen 1" style="margin-right: 10px; width: 45%;">
-  <img src="https://github.com/user-attachments/assets/688f53b4-8581-4e48-bcac-7503620e2a73" alt="Imagen 2" style="width: 45%;">
+<div style="display: flex; justify-content: center; align-items: center; gap: 10px;">
+  <img width="284" alt="Captura de pantalla 2024-12-01 a las 9 44 14 p  m" src="https://github.com/user-attachments/assets/ced47b06-fe0c-45a0-b5e6-d7e2f0a794c9">
+  <img width="286" alt="Captura de pantalla 2024-12-01 a las 9 44 24 p  m" src="https://github.com/user-attachments/assets/688f53b4-8581-4e48-bcac-7503620e2a73">
 </div>
+
 
 
 12.2 Boards
