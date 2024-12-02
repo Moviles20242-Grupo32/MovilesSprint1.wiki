@@ -376,6 +376,14 @@ Notification of promotion
 
 ### Kotlin
 
+Promotion notification
+
+<img width="400" src="https://github.com/user-attachments/assets/6deff75d-53c3-4ad4-b178-cd4c29661efb">
+
+use of workers to send the notification assited with the notification manager implemented on lastest sprints
+
+<img width="400" src="https://github.com/user-attachments/assets/3d25bb70-2562-4e8d-a6b8-c295886958b5">
+
 
 ## 4.b Caching
 
