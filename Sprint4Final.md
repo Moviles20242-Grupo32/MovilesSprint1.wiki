@@ -312,6 +312,24 @@ View modesl and model modifications
 <img src="https://github.com/user-attachments/assets/415479c3-94de-4835-bdf2-a4602318c16a" width="200">
 
 
+## 3.3  Redundant objects
+
+The optimization in the ViewModel involved exposing MutableLiveData directly to the views, eliminating the need for separate LiveData objects for data transformation and presentation. This change reduced memory allocations, as it removed the redundancy of maintaining two objects per attribute—one for modification (MutableLiveData) and one for observation (LiveData). The direct exposure of MutableLiveData simplified the codebase, improved performance by reducing object creation, and maintained functionality by allowing the views to observe data changes. However, careful attention is required to ensure that the data is not unintentionally modified by the views, preserving the intended data flow and logic.
+
+3.3.1 Code before and after
+
+<img width="300" src="https://github.com/user-attachments/assets/735349b9-1795-45d2-9f12-f2852561acb6" alt="image1">
+<img width="300" src="https://github.com/user-attachments/assets/7e3ef755-d816-4f10-81ec-2b7411da9f43" alt="image2">
+<img width="300" src="https://github.com/user-attachments/assets/39a51b5a-b5e3-489f-86f3-5b66fca29733" alt="image3">
+
+
+View models modified
+
+<img width="300" src="https://github.com/user-attachments/assets/9dc169dc-d8b9-4457-a101-841b83b0b6ea" alt="image1">
+<img width="300" src="https://github.com/user-attachments/assets/0812c731-0d4f-4f1e-ae66-f2304369c3c2" alt="image2">
+<img width="300" src="https://github.com/user-attachments/assets/9f964176-e3a6-4f92-b36e-a0b98cc1294c" alt="image3">
+
+
 # 4. New features
 
 ## 4.a Multi threading -> Notification of no placed order
