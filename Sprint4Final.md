@@ -547,6 +547,16 @@ This is a tyoe 3 question because is directly related to a feature from the app.
 
 ## 6.5 In the last month, what percentage of users looked at the detail of a product ?
 
+
+This is a Type 4 question because it allows restaurants to see what percentage of users are viewing the details of their products. This information helps them understand if their products are getting significant attention from users, which they can then compare with the sales figures of those products. It provides valuable insights for the restaurants to assess product engagement and make more informed decisions.
+
+
+To estimate the percentage of users who looked at the details of a product, the data from Firebase Firestore (stored in the "item_detail" collection) can be analyzed through SQL queries in BigQuery. This collection captures user interactions, specifically when a user clicks to view the details of a product, and records which product has been reviewed.
+
+Below is an example of an SQL query that calculates the percentage of users who have viewed the product details:
+
+<img width="400" src="https://github.com/user-attachments/assets/ae79e073-bc74-45d9-882d-0dd433c3deaa">
+
 ## 6.6 In the last month, what percentage of users used the track the order feature ?
 
 6.6.1 Type justification: This question is type 3 because it evaluates the utilization of a feature, indicating the developers how it is used and how could they make the app features better.
