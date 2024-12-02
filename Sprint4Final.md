@@ -546,6 +546,8 @@ This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it
 ## 6.3 In the last month, what percentage of users received a notification indicating they hadn't completed an order ?
 This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it indicates developers how many notification are actually sent, measuring the usage of this feature. Finally, it is type 4 as it indicates Foodies and even the establishments how likable their products are as less notifications the fastest are the users placing an order without they being reminded of it.
 
+<img width="500" alt="Captura de pantalla 2024-12-01 a la(s) 10 21 39 p m" src="https://github.com/user-attachments/assets/e72facf8-d586-4fcb-a4e6-5f80915513ea">
+
 ## 6.4 In the last month, how many of users have used the last order feature ?
 This is a tyoe 3 question because is directly related to a feature from the app. Based on the answer to this question developers can decide whether to keep or remove the feature depending on how many users have used it. 
 
