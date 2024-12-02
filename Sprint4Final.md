@@ -329,6 +329,32 @@ View models modified
 <img width="300" src="https://github.com/user-attachments/assets/0812c731-0d4f-4f1e-ae66-f2304369c3c2" alt="image2">
 <img width="300" src="https://github.com/user-attachments/assets/9f964176-e3a6-4f92-b36e-a0b98cc1294c" alt="image3">
 
+## 3.4  Profiling
+
+The microoptimizations implemented in the code primarily targeted memory usage to enhance performance by reducing unnecessary memory consumption, minimizing memory allocations, and lowering the frequency of garbage collector events. These optimizations led to significant improvements in several performance metrics. First, memory consumption was reduced by 20MB, with Java heap allocations dropping from 53MB to 28.4MB. This reduction in memory usage helps ensure that the app runs more efficiently, with less strain on system resources. Secondly, the frequency of garbage collection events was reduced, which is critical for avoiding performance degradation caused by frequent memory clean-up cycles. The number of garbage collection events decreased from 13 to 9, indicating fewer interruptions in the app's execution. Finally, the number of memory allocations was also optimized, leading to approximately 300,000 fewer allocations. The total allocations reduced from 916K to 613K, minimizing the overhead of object creation and helping to maintain smoother app performance. Overall, these optimizations contributed to better memory management, less strain on the garbage collector, and improved application responsiveness.
+
+3.4.1 Profiling before the optimizations
+
+Memory conssumption:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8eb6ff3a-48d8-43fd-9193-7e53a084fbbd">
+
+
+Memory usage:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b3fdff3e-5215-4a70-8e30-74e70cf9c693">
+
+
+3.4.2 Profiling after the optimizations
+
+Memory conssumption:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ba0a5031-7efb-4d6d-8794-8431e1fae55c">
+
+
+Memory usage:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b0319d27-52c8-4d48-97e7-91ff52aade94">
 
 # 4. New features
 
