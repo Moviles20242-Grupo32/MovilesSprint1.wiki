@@ -475,7 +475,11 @@ No use of latest search filter when no internet
 <img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 20 22 41" src="https://github.com/user-attachments/assets/58bab55d-5653-4adc-a2f6-b3c69b8be1ef">
 
 ### Kotlin
+This feature is designed to handle scenarios where users lose internet connectivity, ensuring a smooth and intuitive experience. It dynamically adjusts the user interface based on the current connectivity state. When the app detects a loss of internet connection, it provides fallback visuals, such as a placeholder shimmer effect (ShimmerEffectMap), to inform users that certain functionalities are temporarily unavailable.
 
+By proactively addressing connectivity interruptions, the feature ensures that users are never presented with blank or unresponsive screens. Instead, they are provided with clear feedback, maintaining confidence in the app’s reliability. This real-time responsiveness enhances the user experience, ensuring usability even during periods of network disruption.
+
+<img width="328" alt="Captura de pantalla 2024-12-01 a las 10 32 30 p  m" src="https://github.com/user-attachments/assets/a0cab508-c930-4e55-8d16-c6cc081995ad">
 
 # 5. New views
 
