@@ -498,8 +498,6 @@ No use of latest search filter when no internet
 
 <img width="400" alt="Simulator Screenshot - iPhone 15 - 2024-11-21 at 20 03 24" src="https://github.com/user-attachments/assets/74549a16-8e62-4ba3-bf2f-c18ca974dda4">
 
-### Kotlin
-
 ## 5.3 Track orders
 
 ### Swift
@@ -509,6 +507,14 @@ No use of latest search filter when no internet
 ### Kotlin
 
 <img width="400" src="https://github.com/user-attachments/assets/c85baeb4-5698-4d41-9e27-8703ef2be8ec">
+
+
+## 5.4 confirm order
+
+### Kotlin
+
+<img width="400" src="https://github.com/user-attachments/assets/0e09b582-8239-44ce-8e3a-903f4de3aa47">
+
 
 # 6. Business questions
 
