@@ -555,7 +555,7 @@ To estimate the percentage of users who looked at the details of a product, the 
 
 Below is an example of an SQL query that calculates the percentage of users who have viewed the product details:
 
-<img width="400" src="https://github.com/user-attachments/assets/ae79e073-bc74-45d9-882d-0dd433c3deaa">
+<img width="700" src="https://github.com/user-attachments/assets/ae79e073-bc74-45d9-882d-0dd433c3deaa">
 
 ## 6.6 In the last month, what percentage of users used the track the order feature ?
 
