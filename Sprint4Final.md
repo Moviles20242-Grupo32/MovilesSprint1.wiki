@@ -539,7 +539,10 @@ Total business questions: Type 1: 0 Type2: 4 Type3: 6 Type4: 4  Type 5: 2
 
 Looker studio dashboard link: https://lookerstudio.google.com/reporting/39517ad3-1145-4436-b807-8f79cbf5265b
 
-SS of the dashboard
+SS of the dashboard:
+
+<img width="400" alt="Captura de pantalla 2024-12-02 a la(s) 8 31 16 p  m" src="https://github.com/user-attachments/assets/c9a9c48a-29c6-449d-92c1-576569163dd5">
+
 
 ## 6.1 In the last month, what was the most searched term ?
 
