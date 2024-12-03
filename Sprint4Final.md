@@ -686,15 +686,22 @@ APK file:
 
 Gitflow
 
+<img width="400" alt="Captura de pantalla 2024-12-02 a la(s) 7 58 20 p  m" src="https://github.com/user-attachments/assets/c39af32e-08de-47d1-9dc2-af336265434d">
+
 Swift
 
+<img width="400" alt="Captura de pantalla 2024-12-02 a la(s) 7 58 38 p  m" src="https://github.com/user-attachments/assets/68386697-b92f-4f65-bd6f-e538b4fb9523">
+
 Kotlin
+
+<img width="400" alt="Captura de pantalla 2024-12-02 a la(s) 7 59 06 p  m" src="https://github.com/user-attachments/assets/1a58d1b7-7f8e-42f1-a641-357ce342af5a">
 
 12. Individual
 
 12.1 Milestones
 
 Swift
+<img width="400" alt="Captura de pantalla 2024-12-02 a la(s) 8 00 05 p  m" src="https://github.com/user-attachments/assets/5876ef30-0f47-4c4c-a8d7-710262a41b70">
 
 Kotlin
 <div style="display: flex; justify-content: center; align-items: center; gap: 10px;">
@@ -703,11 +710,14 @@ Kotlin
 </div>
 
 
-
 12.2 Boards
+
+An issue is always assigned to a milestone and a team member.
 
 Swift
 
+<img width="400" alt="Captura de pantalla 2024-12-02 a la(s) 8 00 34 p  m" src="https://github.com/user-attachments/assets/5f2963dd-3aed-41ed-9798-4608c8475b68">
+
 Kotlin
 
-<img width="1116" alt="Captura de pantalla 2024-12-01 a las 9 42 19 p  m" src="https://github.com/user-attachments/assets/9848f369-9911-44a8-9eaf-c559386a852c">
+<img width="400" alt="Captura de pantalla 2024-12-01 a las 9 42 19 p  m" src="https://github.com/user-attachments/assets/9848f369-9911-44a8-9eaf-c559386a852c">
