@@ -520,7 +520,6 @@ By proactively addressing connectivity interruptions, the feature ensures that u
 
 <img width="400" src="https://github.com/user-attachments/assets/c85baeb4-5698-4d41-9e27-8703ef2be8ec">
 
-
 ## 5.4 confirm order
 
 ### Kotlin
