@@ -8,7 +8,7 @@ Swift project and kanvan board: https://github.com/orgs/Moviles20242-Grupo32/pro
 
 Kotlin project and kanvan board: https://github.com/orgs/Moviles20242-Grupo32/projects/11
 
-Kotlin apk file: 
+Kotlin apk file: https://appdistribution.firebase.dev/i/f0f5861a9c2e82ef
 
 
 
