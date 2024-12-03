@@ -685,6 +685,8 @@ APK file:
 
 # 10. Ethics
 
+https://www.youtube.com/watch?v=JCSVVWBfTH4
+
 # 11. Collaboration
 
 Gitflow
