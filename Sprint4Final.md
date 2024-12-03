@@ -273,15 +273,15 @@ In Kotlin, the **ShoppingViewModel** is critical for managing key user interacti
 
 Some of the modify codes are presented bellow
 
-<img src="https://github.com/user-attachments/assets/e736319f-5b33-4f0e-95c5-c00731893366" width="300">
-<img src="https://github.com/user-attachments/assets/390b9dd4-ef8f-493b-acfb-42d92b9cb118" width="300">
-<img src="https://github.com/user-attachments/assets/0ffc74f1-7cbd-4f6a-9695-8166b85380dd" width="300">
+<img src="https://github.com/user-attachments/assets/e736319f-5b33-4f0e-95c5-c00731893366" width="400">
+<img src="https://github.com/user-attachments/assets/390b9dd4-ef8f-493b-acfb-42d92b9cb118" width="400">
+<img src="https://github.com/user-attachments/assets/0ffc74f1-7cbd-4f6a-9695-8166b85380dd" width="400">
 
 Remove for each and similar methods and replace it with index iterations
 
-<img src="https://github.com/user-attachments/assets/80e2adef-3e9f-4a57-b1c5-cefc2b7da38d" width="300">
-<img src="https://github.com/user-attachments/assets/2e9f9879-b679-4727-83d0-2476beb99872" width="300">
-<img src="https://github.com/user-attachments/assets/f3b4bf8e-9cf2-4a8b-a59c-47132ec71e83" width="300">
+<img src="https://github.com/user-attachments/assets/80e2adef-3e9f-4a57-b1c5-cefc2b7da38d" width="400">
+<img src="https://github.com/user-attachments/assets/2e9f9879-b679-4727-83d0-2476beb99872" width="400">
+<img src="https://github.com/user-attachments/assets/f3b4bf8e-9cf2-4a8b-a59c-47132ec71e83" width="400">
 
 ## 3.2 Deprecated importations
 
@@ -289,27 +289,27 @@ During the app development process, several libraries were tested or temporarily
 
 3.2.1 Code before and after
 
-<img src="https://github.com/user-attachments/assets/7fa6794b-4be1-40ec-86f9-98097fbe3648" width="300">
-<img src="https://github.com/user-attachments/assets/973a500f-cada-44ef-b578-820eec9fbba6" width="300">
-<img src="https://github.com/user-attachments/assets/547410ec-1c4e-4ca8-8fff-61fd07abdcce" width="300">
+<img src="https://github.com/user-attachments/assets/7fa6794b-4be1-40ec-86f9-98097fbe3648" width="400">
+<img src="https://github.com/user-attachments/assets/973a500f-cada-44ef-b578-820eec9fbba6" width="400">
+<img src="https://github.com/user-attachments/assets/547410ec-1c4e-4ca8-8fff-61fd07abdcce" width="400">
 
-<img src="https://github.com/user-attachments/assets/4a5f2446-7e33-4e93-8f53-26a3c49966eb" width="200">
-<img src="https://github.com/user-attachments/assets/5d76f7b8-c914-41dd-9ec8-738c51b2ee3a" width="200">
-<img src="https://github.com/user-attachments/assets/1b2282ab-08e6-44e5-913c-bfc735f8ef0a" width="200">
-<img src="https://github.com/user-attachments/assets/e0c8a327-ef39-43ed-8385-a6227646ce42" width="200">
+<img src="https://github.com/user-attachments/assets/4a5f2446-7e33-4e93-8f53-26a3c49966eb" width="400">
+<img src="https://github.com/user-attachments/assets/5d76f7b8-c914-41dd-9ec8-738c51b2ee3a" width="400">
+<img src="https://github.com/user-attachments/assets/1b2282ab-08e6-44e5-913c-bfc735f8ef0a" width="400">
+<img src="https://github.com/user-attachments/assets/e0c8a327-ef39-43ed-8385-a6227646ce42" width="400">
 
 
 
 View modesl and model modifications
 
-<img src="https://github.com/user-attachments/assets/f0130e0a-d5a5-4b5b-a62e-366e8c4bb9ec" width="300">
-<img src="https://github.com/user-attachments/assets/2ad423c6-8eb8-4941-8eb5-6618379ee277" width="300">
-<img src="https://github.com/user-attachments/assets/d7dd5a33-11cf-4199-a5a6-1476e2439a3d" width="300">
+<img src="https://github.com/user-attachments/assets/f0130e0a-d5a5-4b5b-a62e-366e8c4bb9ec" width="400">
+<img src="https://github.com/user-attachments/assets/2ad423c6-8eb8-4941-8eb5-6618379ee277" width="400">
+<img src="https://github.com/user-attachments/assets/d7dd5a33-11cf-4199-a5a6-1476e2439a3d" width="400">
 
-<img src="https://github.com/user-attachments/assets/1c5f476b-6b9c-4fba-bc3b-02db895f021a" width="200">
-<img src="https://github.com/user-attachments/assets/032713e5-612c-4852-a400-50f1a3e10eb5" width="200">
-<img src="https://github.com/user-attachments/assets/b785e825-02f9-448f-8a6e-fc54ef0e5430" width="200">
-<img src="https://github.com/user-attachments/assets/415479c3-94de-4835-bdf2-a4602318c16a" width="200">
+<img src="https://github.com/user-attachments/assets/1c5f476b-6b9c-4fba-bc3b-02db895f021a" width="400">
+<img src="https://github.com/user-attachments/assets/032713e5-612c-4852-a400-50f1a3e10eb5" width="400">
+<img src="https://github.com/user-attachments/assets/b785e825-02f9-448f-8a6e-fc54ef0e5430" width="400">
+<img src="https://github.com/user-attachments/assets/415479c3-94de-4835-bdf2-a4602318c16a" width="400">
 
 
 ## 3.3  Redundant objects
@@ -318,9 +318,9 @@ The optimization in the ViewModel involved exposing MutableLiveData directly to 
 
 3.3.1 Code before and after
 
-<img width="300" src="https://github.com/user-attachments/assets/735349b9-1795-45d2-9f12-f2852561acb6" alt="image1">
-<img width="300" src="https://github.com/user-attachments/assets/7e3ef755-d816-4f10-81ec-2b7411da9f43" alt="image2">
-<img width="300" src="https://github.com/user-attachments/assets/39a51b5a-b5e3-489f-86f3-5b66fca29733" alt="image3">
+<img width="400" src="https://github.com/user-attachments/assets/735349b9-1795-45d2-9f12-f2852561acb6" alt="image1">
+<img width="400" src="https://github.com/user-attachments/assets/7e3ef755-d816-4f10-81ec-2b7411da9f43" alt="image2">
+<img width="400" src="https://github.com/user-attachments/assets/39a51b5a-b5e3-489f-86f3-5b66fca29733" alt="image3">
 
 
 View models modified
@@ -337,24 +337,24 @@ The microoptimizations implemented in the code primarily targeted memory usage t
 
 Memory conssumption:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/8eb6ff3a-48d8-43fd-9193-7e53a084fbbd">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/8eb6ff3a-48d8-43fd-9193-7e53a084fbbd">
 
 
 Memory usage:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/b3fdff3e-5215-4a70-8e30-74e70cf9c693">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/b3fdff3e-5215-4a70-8e30-74e70cf9c693">
 
 
 3.4.2 Profiling after the optimizations
 
 Memory conssumption:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/ba0a5031-7efb-4d6d-8794-8431e1fae55c">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/ba0a5031-7efb-4d6d-8794-8431e1fae55c">
 
 
 Memory usage:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/b0319d27-52c8-4d48-97e7-91ff52aade94">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/b0319d27-52c8-4d48-97e7-91ff52aade94">
 
 # 4. New features
 
@@ -392,7 +392,7 @@ Save last order in the cache, and add the items from that last order to the cart
 
 Button to add the items from the last order to the cart:
 
-<img width="200" alt="Simulator Screenshot - iPhone 16 Pro - 2024-11-30 at 16 12 17" src="https://github.com/user-attachments/assets/d1f2cfc3-7e0b-4889-ac98-939dc9fdf6a6">
+<img width="400" alt="Simulator Screenshot - iPhone 16 Pro - 2024-11-30 at 16 12 17" src="https://github.com/user-attachments/assets/d1f2cfc3-7e0b-4889-ac98-939dc9fdf6a6">
 
 When an order is made the order is saved in the cache:
 
@@ -408,15 +408,15 @@ When the button for adding the order is pressed the items saved on the cache fro
 
 > The home view model gets the items calling the function to get the last order and adds them to the cart:
 
-> <img width="643" alt="Captura de pantalla 2024-11-30 a la(s) 4 30 27 p m" src="https://github.com/user-attachments/assets/03bf0ea1-8c07-4bce-a5a8-1052c7739eff">
+> <img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 4 30 27 p m" src="https://github.com/user-attachments/assets/03bf0ea1-8c07-4bce-a5a8-1052c7739eff">
 
 > The getLastOrder function gets the items form the last order from the cache manager:
 
-> <img width="658" alt="Captura de pantalla 2024-11-30 a la(s) 4 34 16 p m" src="https://github.com/user-attachments/assets/f7ad104d-31e4-4371-baf0-a6173e92a194">
+> <img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 4 34 16 p m" src="https://github.com/user-attachments/assets/f7ad104d-31e4-4371-baf0-a6173e92a194">
 
 > In the cache manager the last order is retrieved from the cache:
 
-> <img width="707" alt="Captura de pantalla 2024-11-30 a la(s) 4 34 47 p m" src="https://github.com/user-attachments/assets/f764515e-a381-48cd-9d02-1bcda864d087">
+> <img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 4 34 47 p m" src="https://github.com/user-attachments/assets/f764515e-a381-48cd-9d02-1bcda864d087">
 
 ### Kotlin
 
@@ -436,23 +436,23 @@ Save last order in SQLite, and restore the cache with it in case the cache is de
 
 In the cache manager when an order is saved on the cache its is set also in SQLite:
 
-<img width="641" alt="Captura de pantalla 2024-11-30 a la(s) 4 39 26 p m" src="https://github.com/user-attachments/assets/bc6d4c45-0005-4d29-a356-3b077a079f5a">
+<img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 4 39 26 p m" src="https://github.com/user-attachments/assets/bc6d4c45-0005-4d29-a356-3b077a079f5a">
 
 When the order is being set first the database is cleared so there is only the register of the last order:
 
-<img width="738" alt="Captura de pantalla 2024-11-30 a la(s) 4 40 14 p m" src="https://github.com/user-attachments/assets/3f1695f7-cd4a-45b2-8226-bca4f52d2c49">
+<img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 4 40 14 p m" src="https://github.com/user-attachments/assets/3f1695f7-cd4a-45b2-8226-bca4f52d2c49">
 
 When the home view model tries to get the last order from the cache and it is empty it tries to restore it from the local storage:
 
-<img width="661" alt="Captura de pantalla 2024-11-30 a la(s) 4 43 00 p m" src="https://github.com/user-attachments/assets/9d555081-878a-47e9-8139-43c37a1d9931">
+<img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 4 43 00 p m" src="https://github.com/user-attachments/assets/9d555081-878a-47e9-8139-43c37a1d9931">
 
 The cache manager restores the cache with the last order in the local storage:
 
-<img width="665" alt="Captura de pantalla 2024-11-30 a la(s) 4 43 30 p m" src="https://github.com/user-attachments/assets/20c49db2-7e7b-4e16-a97e-c834dce5daa7">
+<img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 4 43 30 p m" src="https://github.com/user-attachments/assets/20c49db2-7e7b-4e16-a97e-c834dce5daa7">
 
 This function retrieves the last order from the local storage:
 
-<img width="691" alt="Captura de pantalla 2024-11-30 a la(s) 4 46 10 p m" src="https://github.com/user-attachments/assets/f872cefa-40cd-41a9-854a-065757364853">
+<img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 4 46 10 p m" src="https://github.com/user-attachments/assets/f872cefa-40cd-41a9-854a-065757364853">
 
 ### Kotlin
 
@@ -499,9 +499,9 @@ By proactively addressing connectivity interruptions, the feature ensures that u
 
 ### Kotlin
 <div style="display: flex; justify-content: center; align-items: center; gap: 10px;">
-  <img width="284" alt="Captura de pantalla 2024-11-28 a las 2 26 49 p  m" src="https://github.com/user-attachments/assets/db67b6f8-c11e-4910-b3c4-2b743890037a">
-  <img width="286" alt="Captura de pantalla 2024-11-28 a las 2 28 38 p  m" src="https://github.com/user-attachments/assets/e4658b9c-80e2-4909-b4f6-26079bb3488f">
-  <img width="289" alt="Captura de pantalla 2024-11-28 a las 2 29 18 p  m" src="https://github.com/user-attachments/assets/a2252396-d183-4fc1-943d-f13f42f77a0e">
+  <img width="400" alt="Captura de pantalla 2024-11-28 a las 2 26 49 p  m" src="https://github.com/user-attachments/assets/db67b6f8-c11e-4910-b3c4-2b743890037a">
+  <img width="400" alt="Captura de pantalla 2024-11-28 a las 2 28 38 p  m" src="https://github.com/user-attachments/assets/e4658b9c-80e2-4909-b4f6-26079bb3488f">
+  <img width="400" alt="Captura de pantalla 2024-11-28 a las 2 29 18 p  m" src="https://github.com/user-attachments/assets/a2252396-d183-4fc1-943d-f13f42f77a0e">
 </div>
 
 ## 5.2 Orders
@@ -549,15 +549,17 @@ To implement this, a debounce mechanism in the ViewModel prevents redundant writ
 
 In GCP, BigQuery processes this data, extracting terms (finalValue) from the JSON structure in the DATA column, counting occurrences (COUNT(*)), grouping by term, and ordering by frequency. The query ultimately returns the most searched term and its frequency, empowering the business to capitalize on search trends for strategic decisions.
 
-<img width="632" alt="Captura de pantalla 2024-11-28 a las 2 04 32 p  m" src="https://github.com/user-attachments/assets/0c679afb-3f50-408b-a93f-35112dd551ca">
+<img width="400" alt="Captura de pantalla 2024-11-28 a las 2 04 32 p  m" src="https://github.com/user-attachments/assets/0c679afb-3f50-408b-a93f-35112dd551ca">
 
 ## 6.2 In the last month, how many users received a notification indicating that they were close to a Foodies restaurant?
 This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it indicates developers how many notification are actually sent, measuring the usage of this feature. Finally, it is type 4 as it indicates Foodies and even the establishments how well they are placed, if they are near where the users are located.
 
+<img width="400" alt="Captura de pantalla 2024-12-02 a la(s) 7 53 45 p  m" src="https://github.com/user-attachments/assets/2d720307-2110-4edf-98b4-b73f1dc27f58">
+
 ## 6.3 In the last month, what percentage of users received a notification indicating they hadn't completed an order ?
 This is a business question type 5 as it mixes type 3 and 4. First, type 3 as it indicates developers how many notification are actually sent, measuring the usage of this feature. Finally, it is type 4 as it indicates Foodies and even the establishments how likable their products are as less notifications the fastest are the users placing an order without they being reminded of it.
 
-<img width="500" alt="Captura de pantalla 2024-12-01 a la(s) 10 21 39 p m" src="https://github.com/user-attachments/assets/e72facf8-d586-4fcb-a4e6-5f80915513ea">
+<img width="400" alt="Captura de pantalla 2024-12-01 a la(s) 10 21 39 p m" src="https://github.com/user-attachments/assets/e72facf8-d586-4fcb-a4e6-5f80915513ea">
 
 ## 6.4 In the last month, how many of users have used the last order feature ?
 This is a tyoe 3 question because is directly related to a feature from the app. Based on the answer to this question developers can decide whether to keep or remove the feature depending on how many users have used it. 
@@ -566,15 +568,13 @@ This is a tyoe 3 question because is directly related to a feature from the app.
 
 ## 6.5 In the last month, what percentage of users looked at the detail of a product ?
 
-
 This is a Type 4 question because it allows restaurants to see what percentage of users are viewing the details of their products. This information helps them understand if their products are getting significant attention from users, which they can then compare with the sales figures of those products. It provides valuable insights for the restaurants to assess product engagement and make more informed decisions.
-
 
 To estimate the percentage of users who looked at the details of a product, the data from Firebase Firestore (stored in the "item_detail" collection) can be analyzed through SQL queries in BigQuery. This collection captures user interactions, specifically when a user clicks to view the details of a product, and records which product has been reviewed.
 
 Below is an example of an SQL query that calculates the percentage of users who have viewed the product details:
 
-<img width="700" src="https://github.com/user-attachments/assets/ae79e073-bc74-45d9-882d-0dd433c3deaa">
+<img width="400" src="https://github.com/user-attachments/assets/ae79e073-bc74-45d9-882d-0dd433c3deaa">
 
 ## 6.6 In the last month, what percentage of users used the track the order feature ?
 
@@ -586,21 +586,21 @@ In the first place, the logic for the business question was implemented in the a
 
 Changes to the DatabaseManager:
 
-<img width="791" alt="Captura de pantalla 2024-11-30 a la(s) 12 49 22 p  m" src="https://github.com/user-attachments/assets/5fa6d07c-7a5a-4dca-9628-f7c30008f88f">
+<img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 12 49 22 p  m" src="https://github.com/user-attachments/assets/5fa6d07c-7a5a-4dca-9628-f7c30008f88f">
 
 Changes to the HomeViewModel:
 
-<img width="611" alt="Captura de pantalla 2024-11-30 a la(s) 1 13 13 p  m" src="https://github.com/user-attachments/assets/d36eba12-2339-4c2c-89d1-98a225154150">
+<img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 1 13 13 p  m" src="https://github.com/user-attachments/assets/d36eba12-2339-4c2c-89d1-98a225154150">
 
 Changes to the OrdersHistoryView:
 
-<img width="744" alt="Captura de pantalla 2024-11-30 a la(s) 12 51 19 p  m" src="https://github.com/user-attachments/assets/825fe72e-6649-4f0b-8755-f03070910600">
+<img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 12 51 19 p  m" src="https://github.com/user-attachments/assets/825fe72e-6649-4f0b-8755-f03070910600">
 
 After the implementation of the business question logic, we proceeded to create a collection to store the BQ data in our Firestore Database. We then connected this collection with big query through a firebase extension for the automatic streaming of the data.
 
 Finally, we wrote and executed the following sql query to obtain the answer for our business question:
 
-<img width="663" alt="Captura de pantalla 2024-11-30 a la(s) 12 57 09 p  m" src="https://github.com/user-attachments/assets/83cfd2cf-501c-4489-8322-296d874bb1d8">
+<img width="400" alt="Captura de pantalla 2024-11-30 a la(s) 12 57 09 p  m" src="https://github.com/user-attachments/assets/83cfd2cf-501c-4489-8322-296d874bb1d8">
 
 
 # 7. List functionalities
